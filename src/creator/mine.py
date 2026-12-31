@@ -54,17 +54,25 @@ Rules for every answer:
   a competition, a title, an object, a role, an action. Avoid personal surnames, first names,
   initials and niche institutional terms unless the person or body is the whole story;
 - prefer 4 to 7 letters, and mix short and long answers, because the grid has to interlock them;
-- the fact must be one sentence that could be turned into a clue on its own.
+- the fact must be one sentence that could be turned into a clue on its own;
+- the answer must come from the news event itself, never from the author's biography, the
+  publication's name, a section label, or a page description.
 Give {count} candidates, most cluable first."""
+
+
+ABSTRACT = ("TION", "SION", "MENT", "ANCE", "ENCE", "ITY", "NESS", "ISM", "SHIP")
 
 
 def _valid(word, max_len):
     if not re.fullmatch(r"[A-Z]{3,%d}" % max_len, word or ""):
         return False
-    return word not in STOP and word not in GENERIC
+    if word in STOP or word in GENERIC:
+        return False
+    # Abstract nouns make bad crossword answers: hard to clue cleanly and hard to guess.
+    return not word.endswith(ABSTRACT)
 
 
-def candidates(corpus, policy, per_desk=22, target=26):
+def candidates(corpus, policy, per_desk=24, target=30):
     """All usable candidates for the day, each with the source it came from."""
     max_len = policy.get("max_word_length", 9)
     prominence_rank = {"headline": 0, "standfirst": 1, "body": 2}
@@ -103,6 +111,7 @@ def candidates(corpus, policy, per_desk=22, target=26):
                     "prominence": item.get("prominence", "body"),
                     "prominence_rank": prominence_rank.get(item.get("prominence", "body"), 2),
                     "source": source,
+                    "in_headline": _in_headline(corpus, word),
                 }
             )
     # Top up: a small pool cannot interlock eight answers, so ask again for different ones.
@@ -139,6 +148,7 @@ def candidates(corpus, policy, per_desk=22, target=26):
                         "prominence": item.get("prominence", "body"),
                         "prominence_rank": prominence_rank.get(item.get("prominence", "body"), 2),
                         "source": source,
+                        "in_headline": _in_headline(corpus, word),
                     }
                 )
 
@@ -152,23 +162,30 @@ def candidates(corpus, policy, per_desk=22, target=26):
     for candidate in out:
         candidate["df"] = sum(1 for text in haystack if candidate["word"] in text)
 
-    # Policy: prominence decides whether easy, headline-level answers are allowed at all.
-    # "headline" keeps everything, "standfirst" drops deep-body words, "body" keeps only
-    # words that are not in the headline, because a headline word is solvable by anyone.
+    # A crossword needs both kinds: a few words anyone could get from a headline, and a
+    # few that only a reader of that desk's article could get. The policy sets the split.
+    share = {"headline": 0.7, "standfirst": 0.5, "body": 0.25}.get(wanted, 0.5)
+    shared_cap = max(2, round(8 * share))
+    headline_words = [c for c in out if c["in_headline"]]
+    body_words = [c for c in out if not c["in_headline"]]
+    if len(body_words) >= 6 and len(headline_words) >= 2:
+        out = body_words + headline_words[:shared_cap]
+
+    # Body-only words first when the policy asks for a harder puzzle, shared ones first otherwise.
     if wanted == "body":
-        hard = [c for c in out if c["prominence_rank"] >= 2]
-        if len(hard) >= 14:
-            out = hard
-    elif wanted == "standfirst":
-        mid = [c for c in out if c["prominence_rank"] <= 1]
-        if len(mid) >= 14:
-            out = mid
-    # Rarer words first when the policy asks for obscurity, prominent ones first otherwise.
-    if wanted == "body":
-        out.sort(key=lambda c: (c["df"], -c["prominence_rank"]))
+        out.sort(key=lambda c: (c["in_headline"], c["df"]))
     else:
-        out.sort(key=lambda c: (c["prominence_rank"], c["df"]))
+        out.sort(key=lambda c: (not c["in_headline"], c["df"]))
     return out
+
+
+def _in_headline(corpus, word):
+    """True when the answer is visible in a headline, so anyone skimming could guess it."""
+    for desk in ("sports", "entertainment", "current_affairs"):
+        for article in corpus["articles"].get(desk, []):
+            if word in (article.get("title") or "").upper():
+                return True
+    return False
 
 
 def _source(corpus, desk, index):
