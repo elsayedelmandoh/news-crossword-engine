@@ -32,9 +32,15 @@ Rules for every clue:
 - never say "starts with", "ends with", "sounds like", or give the letter count;
 - it must be solvable by someone who read that day's coverage of the event;
 - no quotation marks, no semicolons, no trailing ellipsis;
-- name the thing that happened, not the outlet and not the article's structure.
+- name the thing that happened, not the outlet and not the article's structure;
+- never name the person, club, film, city or company the answer refers to: describe it instead,
+  because a proper name in the clue hands the answer over.
 
-Return JSON: {{"clues": [{{"index": 0, "clue": "..."}}]}}"""
+For each clue also decide whether it could be solved by someone who had not read that day's news.
+A clue like "a direction on a compass" for NORTH is solvable without the news, so it is useless
+here: set needs_news to false for those.
+
+Return JSON: {{"clues": [{{"index": 0, "clue": "...", "needs_news": true}}]}}"""
 
 
 def _clean(clue, answer):
@@ -44,6 +50,10 @@ def _clean(clue, answer):
     letters = re.sub(r"[^a-z]", "", clue.lower())
     if answer.lower() in letters:
         return None
+    # A proper name in the clue that shares the answer's opening is a giveaway.
+    for name in re.findall(r"\b[A-Z][a-z]{2,}\b", clue)[1:]:
+        if len(name) >= 4 and answer.lower().startswith(name.lower()[:4]):
+            return None
     words = len(clue.split())
     if words < 3 or words > 22:
         return None
@@ -67,7 +77,7 @@ def write(placed, policy, date):
             continue
         answer = placed[index]["answer"]
         cleaned = _clean(item.get("clue"), answer)
-        if cleaned:
+        if cleaned and item.get("needs_news", True) is not False:
             clues[answer] = cleaned
     missing = [word for word in placed if word["answer"] not in clues]
     if missing:
