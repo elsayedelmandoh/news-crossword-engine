@@ -89,12 +89,26 @@ def run(dates, out_dir="runs", start_policy=None, label="round", first_round=1, 
     for number, date in enumerate(dates, first_round):
         print(f"[{label} {number}] {date}")
         corpus = intake.fetch_day(date)
-        puzzle, placed = build_puzzle(date, corpus, policy, puzzle_id=f"{label}-{number}")
         round_dir = os.path.join(out_dir, f"{label}-{number}")
         os.makedirs(round_dir, exist_ok=True)
-        with open(os.path.join(round_dir, "puzzle.json"), "w", encoding="utf-8") as handle:
-            json.dump(puzzle, handle, indent=1)
-        plays = play_all(puzzle, corpus)
+        puzzle_path = os.path.join(round_dir, "puzzle.json")
+        plays_path = os.path.join(round_dir, "plays.json")
+        if os.path.exists(puzzle_path):
+            # Resumable: a round that was cut off after the puzzle was built continues here.
+            with open(puzzle_path, encoding="utf-8") as handle:
+                puzzle = json.load(handle)
+            placed = []
+            print(f"  resuming from {puzzle_path}")
+        else:
+            puzzle, placed = build_puzzle(date, corpus, policy, puzzle_id=f"{label}-{number}")
+            with open(puzzle_path, "w", encoding="utf-8") as handle:
+                json.dump(puzzle, handle, indent=1)
+        if os.path.exists(plays_path):
+            with open(plays_path, encoding="utf-8") as handle:
+                plays = json.load(handle)["plays"]
+            print(f"  resuming plays from {plays_path}")
+        else:
+            plays = play_all(puzzle, corpus)
         puzzle["plays"] = plays
         validate.require_valid(puzzle, label=f"{label}-{number}")
         result = reflect.reflect(puzzle, plays, policy, number, previous_note)
