@@ -2,9 +2,9 @@
  "round": 1,
  "news_date": "2026-12-26",
  "solved": {
-  "sports_fan": 7,
-  "entertainment_fan": 7,
-  "current_affairs_fan": 7
+  "sports_fan": 8,
+  "entertainment_fan": 8,
+  "current_affairs_fan": 8
  },
  "target": [
   5,
@@ -12,11 +12,32 @@
  ],
  "changes": [
   {
+   "knob": "crossing_density",
+   "from": "high",
+   "to": "medium"
+  },
+  {
+   "knob": "max_word_length",
+   "from": 9,
+   "to": 7
+  },
+  {
    "knob": "version",
    "from": 1,
    "to": 2
   }
  ],
- "proposed": [],
- "notes": "reflection failed, policy unchanged"
+ "proposed": [
+  {
+   "knob": "crossing_density",
+   "to": "medium",
+   "why": "Lowering crossing density reduces letter reveals from intersecting answers, increasing difficulty towards the 5-6 target range."
+  },
+  {
+   "knob": "max_word_length",
+   "to": 7,
+   "why": "Shorter maximum word length limits clue length and available letter hints across the grid."
+  }
+ ],
+ "notes": "Left clue_style as oblique and answer_obscurity prominence as body because they are already set to the hardest available settings."
 }
