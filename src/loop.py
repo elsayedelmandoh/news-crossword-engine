@@ -18,7 +18,9 @@ PERSONA_ORDER = ("sports_fan", "entertainment_fan", "current_affairs_fan")
 
 def build_puzzle(date, corpus, policy, puzzle_id, seed=0, attempts=4):
     """Mine, solve the grid, write the clues, and make sure every word has one."""
-    pool = mine.candidates(corpus, policy)
+    pool = mine.candidates_single(corpus, policy)
+    if len(pool) < layout.WORD_COUNT:
+        pool = mine.candidates(corpus, policy)
     if len(pool) < layout.WORD_COUNT:
         raise RuntimeError(f"{date}: only {len(pool)} candidates")
     for attempt in range(attempts):
@@ -69,8 +71,7 @@ def build_puzzle(date, corpus, policy, puzzle_id, seed=0, attempts=4):
 
 
 def play_all(puzzle, corpus):
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        return list(pool.map(lambda persona: solve.play(puzzle, corpus, persona), PERSONA_ORDER))
+    return [solve.play(puzzle, corpus, persona) for persona in PERSONA_ORDER]
 
 
 def run(dates, out_dir="runs", start_policy=None, label="round", first_round=1, save_puzzles=True):
