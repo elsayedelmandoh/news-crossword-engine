@@ -97,6 +97,31 @@ def reflect(puzzle, plays, policy, round_number, previous_note=""):
     if isinstance(reply, list):
         reply = {"changes": reply, "notes": ""}
     updated, applied = _apply(policy, reply.get("changes", []))
+
+    # A reflection that proposes nothing while every persona is off the band is a wasted
+    # round, so the loop falls back to the direction the numbers demand.
+    solved = list(diagnosis["solved"].values())
+    if not applied and solved:
+        mean = sum(solved) / len(solved)
+        if mean > 6:
+            fallback = [
+                {"knob": "answer_obscurity.prominence", "to": "body",
+                 "why": f"fallback: every persona averaged {mean:.1f} solves, above the 5-6 band"},
+                {"knob": "clue_style", "to": "oblique",
+                 "why": "fallback: the clues gave too much away"},
+            ]
+        elif mean < 5:
+            fallback = [
+                {"knob": "answer_obscurity.prominence", "to": "headline",
+                 "why": f"fallback: every persona averaged {mean:.1f} solves, below the 5-6 band"},
+                {"knob": "clue_style", "to": "direct",
+                 "why": "fallback: the clues asked for too much"},
+            ]
+        else:
+            fallback = []
+        if fallback:
+            updated, applied = _apply(updated, fallback)
+            reply["notes"] = (reply.get("notes", "") + " fallback applied").strip()
     updated["version"] = int(policy.get("version", 1)) + 1
     return {
         "diagnosis": diagnosis,
