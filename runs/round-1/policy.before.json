@@ -1,7 +1,7 @@
 {
  "version": 1,
  "answer_obscurity": {
-  "prominence": "standfirst",
+  "prominence": "body",
   "min_articles": 1
  },
  "max_word_length": 9,
@@ -19,7 +19,7 @@
    3
   ]
  },
- "clue_style": "mixed",
- "crossing_density": "medium",
+ "clue_style": "oblique",
+ "crossing_density": "high",
  "persona_floor": 2
 }
