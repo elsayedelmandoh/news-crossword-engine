@@ -19,6 +19,18 @@ MAX_PER_DESK = 5
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122 Safari/537.36"}
 
 
+BIO = (
+    "is a journalist", "is an assistant editor", "writes about", "covers bollywood",
+    "journalism graduate", "based in the indian capital", "correspondent for",
+    "sub-editor", "senior editor at",
+)
+
+
+def _is_bio(text):
+    lowered = text.lower()
+    return sum(1 for marker in BIO if marker in lowered) >= 1
+
+
 def _fetch(item):
     """Resolve the link and pull the body. Returns the item with body (maybe empty)."""
     url = discover.resolve(item["url"])
@@ -31,7 +43,7 @@ def _fetch(item):
         pass
     item = dict(item)
     item["url"] = url
-    item["body"] = body[:4000]
+    item["body"] = "" if _is_bio(body[:1200]) else body[:4000]
     return item
 
 
