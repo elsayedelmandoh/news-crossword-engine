@@ -126,5 +126,199 @@
    }
   }
  ],
- "plays": []
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "MAYO"
+    },
+    {
+     "word": "5A",
+     "guess": "PORTAL"
+    },
+    {
+     "word": "4D",
+     "guess": "CACTUS"
+    },
+    {
+     "word": "2A",
+     "guess": "JUMANJI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": "BOND"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "KANSAS"
+    },
+    {
+     "word": "6A",
+     "guess": "SERBIA"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "MAYO"
+    },
+    {
+     "word": "5A",
+     "guess": "PORTAL"
+    },
+    {
+     "word": "4D",
+     "guess": "CACTUS"
+    },
+    {
+     "word": "2A",
+     "guess": "JUMANJI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": "BOND"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "SERBIA"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "KANSAS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "MAYO"
+    },
+    {
+     "word": "5A",
+     "guess": "PORTAL"
+    },
+    {
+     "word": "4D",
+     "guess": "CACTUS"
+    },
+    {
+     "word": "2A",
+     "guess": "JUMANJI"
+    },
+    {
+     "word": "8A",
+     "guess": "AVENGERSS"
+    },
+    {
+     "word": "7D",
+     "guess": "BOND"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "SERBIA"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "KANSAS"
+    },
+    {
+     "word": "8A",
+     "guess": "AVENGERSD"
+    },
+    {
+     "word": "8A",
+     "guess": "AVENGERSS"
+    },
+    {
+     "word": "8A",
+     "guess": "AVENGERSS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "AVENGERSS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 7
+  }
+ ]
 }
