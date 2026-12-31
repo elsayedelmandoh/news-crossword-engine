@@ -152,7 +152,9 @@ def _candidates(grid, placements, pool, used, policy, rng, limit):
                         if not placements_ok(new_grid, trial):
                             continue
                         lo = desk_quota.get(entry["topic"], [0, 8])[0]
-                        balance = 3.0 if counts.get(entry["topic"], 0) < lo else 0.0
+                        # Desk balance is a hard preference, not a tie-breaker: a persona can
+                        # only solve words from the desk it actually reads in full.
+                        balance = 40.0 if counts.get(entry["topic"], 0) < lo else 0.0
                         score = crossings * 6 + balance + rng.random() * 4 - abs(len(word) - 5) * 0.2
                         out.append((score, new_grid, trial, word))
     out.sort(key=lambda item: item[0], reverse=True)
