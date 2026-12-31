@@ -9,10 +9,10 @@ DESKS = ("sports", "entertainment", "current_affairs")
 
 DEFAULT_POLICY = {
     "version": 1,
-    "answer_obscurity": {"prominence": "headline", "min_articles": 1},
+    "answer_obscurity": {"prominence": "body", "min_articles": 1},
     "max_word_length": 9,
     "desk_mix": {"sports": [2, 3], "entertainment": [2, 3], "current_affairs": [2, 3]},
-    "clue_style": "direct",
+    "clue_style": "oblique",
     "crossing_density": "high",
     "persona_floor": 2,
 }
