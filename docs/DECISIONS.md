@@ -40,7 +40,11 @@ What was chosen, what was rejected, and what is still open. The one-page submiss
 
 ## 6. Where the news comes from
 
-**Chosen: Wikipedia's per-day Current Events page as the day's spine, GDELT's dated article search for real urls from that day, and article bodies extracted and cached per date.** The loop runs on past days, so the source has to answer "what happened on 26 December" months later, not "what is happening now". The Wikipedia page gives the events per desk with the outlet that reported them; GDELT turns that into articles with a date the puzzle can cite. Both are free and keyless, and the cache makes a round reproducible.
+**Chosen: Google News' dated search for the day's headlines per desk, Wikipedia's per-day Current Events page for the day's events, and the article body fetched from the publisher for every item.** The loop runs on past days, so the source has to answer "what was published on 26 December" later, not "what is happening now". Google News accepts `after:` and `before:` operators and returns real headlines with a publication date; each link is decoded to the publisher's own url, so the puzzle cites the article itself, and the body is extracted and cached per date.
+
+**Rejected: GDELT for the article search.** It answers the same question and it works, but it allows one request every five seconds and it rate-limited a single day's intake past two minutes, which makes a five-round run unreliable. It was built, measured and dropped.
+
+**Rejected: RSS feeds as the source of a past day.** They carry the latest items, not a chosen date. A five-round run on past days would have quietly produced today's news five times, which is the kind of failure that looks fine until someone reads the clues.
 
 **Rejected: RSS feeds as the source of a past day.** Tested, and they carry the latest items, not a chosen date. A five-round run on past days would have quietly produced today's news five times, which is the kind of failure that looks fine until someone reads the clues.
 
@@ -48,7 +52,9 @@ What was chosen, what was rejected, and what is still open. The one-page submiss
 
 ## 7. Model provider
 
-**Chosen: provider-agnostic client, one environment variable.** Whichever of Gemini, Groq or OpenAI is configured is used, with an OpenAI-compatible override for anything else.
+**Chosen: Gemini, with a fallback chain inside the client.** The engine runs on `gemini-3.1-flash-lite-preview`; when a model returns a quota error the client moves to the next name in its chain for that call instead of failing the round. The newest flash model is capped at 20 requests on the free tier and ran out on the first round, which is why the default is the lite model.
+
+**Rejected: one hard-coded model.** A single 429 would have stopped a five-round run mid-way; the chain plus the per-call log makes the cost visible instead.
 
 **Rejected: hard-coding one provider.** The reviewer should be able to run this with whatever key they already have.
 
