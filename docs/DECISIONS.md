@@ -40,7 +40,9 @@ What was chosen, what was rejected, and what is still open. The one-page submiss
 
 ## 6. Where the news comes from
 
-**Chosen: RSS feeds per desk, article bodies extracted and cached per date.** Free, stable, no key, and the cache makes a round reproducible.
+**Chosen: Wikipedia's per-day Current Events page as the day's spine, GDELT's dated article search for real urls from that day, and article bodies extracted and cached per date.** The loop runs on past days, so the source has to answer "what happened on 26 December" months later, not "what is happening now". The Wikipedia page gives the events per desk with the outlet that reported them; GDELT turns that into articles with a date the puzzle can cite. Both are free and keyless, and the cache makes a round reproducible.
+
+**Rejected: RSS feeds as the source of a past day.** Tested, and they carry the latest items, not a chosen date. A five-round run on past days would have quietly produced today's news five times, which is the kind of failure that looks fine until someone reads the clues.
 
 **Rejected: a news API.** A key the reviewer does not have, and rate limits in the middle of a five-round run.
 
