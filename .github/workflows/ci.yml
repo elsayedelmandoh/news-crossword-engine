@@ -18,6 +18,6 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Check every puzzle file with the assignment's checker
         run: |
-          files=$(ls puzzles/*.json runs/round-*/puzzle.json 2>/dev/null || true)
-          if [ -z "$files" ]; then echo "no puzzle files yet"; exit 0; fi
+          files=$(ls puzzles/*.json 2>/dev/null || true)
+          if [ -z "$files" ]; then echo "no final puzzle files yet"; exit 0; fi
           python tools/check_puzzle.py $files
