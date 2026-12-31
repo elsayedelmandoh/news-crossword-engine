@@ -5,203 +5,127 @@
    "attempts": [
     {
      "word": "3D",
-     "guess": "MAYO"
-    },
-    {
-     "word": "5A",
-     "guess": "PORTAL"
-    },
-    {
-     "word": "4D",
-     "guess": "CACTUS"
-    },
-    {
-     "word": "2A",
-     "guess": "JUMANJI"
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "7D",
-     "guess": "BOND"
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "6A",
-     "guess": ""
+     "guess": "SONY"
     },
     {
      "word": "1D",
-     "guess": "KANSAS"
+     "guess": "GROSS"
     },
     {
-     "word": "6A",
-     "guess": "SERBIA"
+     "word": "6D",
+     "guess": "NORTH"
+    },
+    {
+     "word": "5D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "7A",
+     "guess": "DRIVES"
+    },
+    {
+     "word": "4A",
+     "guess": "CINEMAS"
+    },
+    {
+     "word": "2A",
+     "guess": "CEASEFIRE"
     },
     {
      "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
+     "guess": "HEZBOLLAH"
     }
    ],
-   "gave_up": true,
-   "words_solved": 7
+   "gave_up": false,
+   "words_solved": 8
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
      "word": "3D",
-     "guess": "MAYO"
-    },
-    {
-     "word": "5A",
-     "guess": "PORTAL"
-    },
-    {
-     "word": "4D",
-     "guess": "CACTUS"
-    },
-    {
-     "word": "2A",
-     "guess": "JUMANJI"
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "7D",
-     "guess": "BOND"
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "6A",
-     "guess": "SERBIA"
-    },
-    {
-     "word": "8A",
-     "guess": ""
+     "guess": "SONY"
     },
     {
      "word": "1D",
-     "guess": "KANSAS"
+     "guess": "GROSS"
+    },
+    {
+     "word": "6D",
+     "guess": "NORTH"
+    },
+    {
+     "word": "5D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "7A",
+     "guess": "DRIVES"
+    },
+    {
+     "word": "4A",
+     "guess": "CINEMAS"
+    },
+    {
+     "word": "2A",
+     "guess": "CEASEFIRE"
     },
     {
      "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
+     "guess": "HEZBOLLAH"
     }
    ],
-   "gave_up": true,
-   "words_solved": 7
+   "gave_up": false,
+   "words_solved": 8
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
      "word": "3D",
-     "guess": "MAYO"
-    },
-    {
-     "word": "5A",
-     "guess": "PORTAL"
-    },
-    {
-     "word": "4D",
-     "guess": "CACTUS"
-    },
-    {
-     "word": "2A",
-     "guess": "JUMANJI"
-    },
-    {
-     "word": "8A",
-     "guess": "AVENGERSS"
-    },
-    {
-     "word": "7D",
-     "guess": "BOND"
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "6A",
-     "guess": "SERBIA"
-    },
-    {
-     "word": "8A",
-     "guess": ""
+     "guess": "SONY"
     },
     {
      "word": "1D",
-     "guess": "KANSAS"
+     "guess": "GROSS"
+    },
+    {
+     "word": "6D",
+     "guess": "NORTH"
+    },
+    {
+     "word": "5D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "7A",
+     "guess": "DRIVES"
+    },
+    {
+     "word": "4A",
+     "guess": "CINEMAS"
+    },
+    {
+     "word": "2A",
+     "guess": "CEASEFIRE"
     },
     {
      "word": "8A",
-     "guess": "AVENGERSD"
-    },
-    {
-     "word": "8A",
-     "guess": "AVENGERSS"
-    },
-    {
-     "word": "8A",
-     "guess": "AVENGERSS"
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": "AVENGERSS"
-    },
-    {
-     "word": "8A",
-     "guess": ""
+     "guess": "HEZBOLLAH"
     }
    ],
-   "gave_up": true,
-   "words_solved": 7
+   "gave_up": false,
+   "words_solved": 8
   }
  ],
  "diagnosis": {
   "words": [
    {
     "id": "1D",
-    "answer": "KANSAS",
-    "topic": "sports",
-    "length": 6,
-    "clue": "Lance Leipold added a new wide receivers coach to his staff in this midwestern state",
+    "answer": "GROSS",
+    "topic": "entertainment",
+    "length": 5,
+    "clue": "Bring in total revenue like the 56 million dollars earned by Jumanji",
     "solved_by": [
      "sports_fan",
      "entertainment_fan",
@@ -210,10 +134,10 @@
    },
    {
     "id": "2A",
-    "answer": "JUMANJI",
-    "topic": "entertainment",
-    "length": 7,
-    "clue": "This board game inspired film sequel opened to fifty six million dollars on Christmas day",
+    "answer": "CEASEFIRE",
+    "topic": "current_affairs",
+    "length": 9,
+    "clue": "Holiday truce whose expiration was followed by lethal Russian strikes on Ukrainian cities",
     "solved_by": [
      "sports_fan",
      "entertainment_fan",
@@ -222,10 +146,10 @@
    },
    {
     "id": "3D",
-    "answer": "MAYO",
-    "topic": "sports",
+    "answer": "SONY",
+    "topic": "entertainment",
     "length": 4,
-    "clue": "Illinois dominated North Carolina in a postseason game named after this popular sandwich condiment",
+    "clue": "Studio that launched the final Jumanji trilogy entry across thousands of theaters",
     "solved_by": [
      "sports_fan",
      "entertainment_fan",
@@ -233,47 +157,47 @@
     ]
    },
    {
-    "id": "4D",
-    "answer": "CACTUS",
+    "id": "4A",
+    "answer": "CINEMAS",
+    "topic": "entertainment",
+    "length": 7,
+    "clue": "Movie venues enjoying record holiday crowds for the latest Avengers blockbuster release",
+    "solved_by": [
+     "sports_fan",
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "5D",
+    "answer": "MARVEL",
+    "topic": "entertainment",
+    "length": 6,
+    "clue": "Comic brand behind the holiday blockbuster that earned 40 million dollars on Friday",
+    "solved_by": [
+     "sports_fan",
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "6D",
+    "answer": "NORTH",
+    "topic": "entertainment",
+    "length": 5,
+    "clue": "Direction paired with America in reports covering over four thousand movie locations",
+    "solved_by": [
+     "sports_fan",
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "7A",
+    "answer": "DRIVES",
     "topic": "sports",
     "length": 6,
-    "clue": "UCF defeated Minnesota in a postseason game held at Mountain America Stadium this past Saturday",
-    "solved_by": [
-     "sports_fan",
-     "entertainment_fan",
-     "current_affairs_fan"
-    ]
-   },
-   {
-    "id": "5A",
-    "answer": "PORTAL",
-    "topic": "sports",
-    "length": 6,
-    "clue": "Indiana starting cornerback AJ Harris plans to seek a new team through this digital mechanism",
-    "solved_by": [
-     "sports_fan",
-     "entertainment_fan",
-     "current_affairs_fan"
-    ]
-   },
-   {
-    "id": "6A",
-    "answer": "SERBIA",
-    "topic": "current_affairs",
-    "length": 6,
-    "clue": "Citizens of this European nation head to the polls this Sunday for a presidential vote",
-    "solved_by": [
-     "sports_fan",
-     "entertainment_fan",
-     "current_affairs_fan"
-    ]
-   },
-   {
-    "id": "7D",
-    "answer": "BOND",
-    "topic": "current_affairs",
-    "length": 4,
-    "clue": "Wall Street analysts fear this financial sector indicates that the Chinese economy is currently collapsing",
+    "clue": "Long offensive possessions like the five 70 yard marches Illinois posted on Saturday",
     "solved_by": [
      "sports_fan",
      "entertainment_fan",
@@ -282,40 +206,30 @@
    },
    {
     "id": "8A",
-    "answer": "FRANCHISE",
-    "topic": "entertainment",
+    "answer": "HEZBOLLAH",
+    "topic": "current_affairs",
     "length": 9,
-    "clue": "The latest film in this cinematic series achieved the second best opening for its brand",
-    "solved_by": []
+    "clue": "Militant group whose chief of staff Mohammad Ali Sharf died in an airstrike",
+    "solved_by": [
+     "sports_fan",
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
    }
   ],
   "solved": {
-   "sports_fan": 7,
-   "entertainment_fan": 7,
-   "current_affairs_fan": 7
+   "sports_fan": 8,
+   "entertainment_fan": 8,
+   "current_affairs_fan": 8
   },
   "by_id": {
    "1D": {
     "id": "1D",
     "direction": "down",
     "row": 1,
-    "col": 1,
-    "answer": "KANSAS",
-    "clue": "Lance Leipold added a new wide receivers coach to his staff in this midwestern state",
-    "topic": "sports",
-    "source": {
-     "title": "Kansas Football Announces Caleb Wilson as Wide Receivers Coach - University of Kansas",
-     "url": "https://kuathletics.com/news/2026/12/26/kansas-football-announces-caleb-wilson-as-wide-receivers-coach",
-     "published_date": "2026-12-26"
-    }
-   },
-   "2A": {
-    "id": "2A",
-    "direction": "across",
-    "row": 1,
-    "col": 3,
-    "answer": "JUMANJI",
-    "clue": "This board game inspired film sequel opened to fifty six million dollars on Christmas day",
+    "col": 8,
+    "answer": "GROSS",
+    "clue": "Bring in total revenue like the 56 million dollars earned by Jumanji",
     "topic": "entertainment",
     "source": {
      "title": "\u2018Jumanji\u2019 Devours Second-Best Franchise Opening With $56M as \u2018Doomsday\u2019 Hits $1.5B Globally",
@@ -323,13 +237,83 @@
      "published_date": "2026-12-26"
     }
    },
+   "2A": {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "CEASEFIRE",
+    "clue": "Holiday truce whose expiration was followed by lethal Russian strikes on Ukrainian cities",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+     "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+     "published_date": "2026-12-26"
+    }
+   },
    "3D": {
     "id": "3D",
     "direction": "down",
-    "row": 1,
-    "col": 5,
-    "answer": "MAYO",
-    "clue": "Illinois dominated North Carolina in a postseason game named after this popular sandwich condiment",
+    "row": 2,
+    "col": 4,
+    "answer": "SONY",
+    "clue": "Studio that launched the final Jumanji trilogy entry across thousands of theaters",
+    "topic": "entertainment",
+    "source": {
+     "title": "\u2018Jumanji\u2019 Devours Second-Best Franchise Opening With $56M as \u2018Doomsday\u2019 Hits $1.5B Globally",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+     "published_date": "2026-12-26"
+    }
+   },
+   "4A": {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 2,
+    "answer": "CINEMAS",
+    "clue": "Movie venues enjoying record holiday crowds for the latest Avengers blockbuster release",
+    "topic": "entertainment",
+    "source": {
+     "title": "Avengers: Doomsday leads one of the biggest Christmas Days in box office history",
+     "url": "https://www.forbes.com.au/news/lifestyle/avengers-doomsday-christmas-day-box-office/",
+     "published_date": "2026-12-26"
+    }
+   },
+   "5D": {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 6,
+    "answer": "MARVEL",
+    "clue": "Comic brand behind the holiday blockbuster that earned 40 million dollars on Friday",
+    "topic": "entertainment",
+    "source": {
+     "title": "Christmas Box Office: \u2018Avengers: Doomsday\u2019 Remains No. 1 as \u2018Jumanji 3\u2019 Powers to $25.8 Million Opening Day",
+     "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
+     "published_date": "2026-12-26"
+    }
+   },
+   "6D": {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 1,
+    "answer": "NORTH",
+    "clue": "Direction paired with America in reports covering over four thousand movie locations",
+    "topic": "entertainment",
+    "source": {
+     "title": "Christmas Box Office: \u2018Avengers: Doomsday\u2019 Remains No. 1 as \u2018Jumanji 3\u2019 Powers to $25.8 Million Opening Day",
+     "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
+     "published_date": "2026-12-26"
+    }
+   },
+   "7A": {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "answer": "DRIVES",
+    "clue": "Long offensive possessions like the five 70 yard marches Illinois posted on Saturday",
     "topic": "sports",
     "source": {
      "title": "Illinois Controls Tar Heels, 35-14, In Mayo Bowl",
@@ -337,73 +321,17 @@
      "published_date": "2026-12-26"
     }
    },
-   "4D": {
-    "id": "4D",
-    "direction": "down",
-    "row": 3,
-    "col": 8,
-    "answer": "CACTUS",
-    "clue": "UCF defeated Minnesota in a postseason game held at Mountain America Stadium this past Saturday",
-    "topic": "sports",
-    "source": {
-     "title": "UCF Football Wins Cactus Bowl in Dominant 24-3 Victory vs. Minnesota",
-     "url": "https://ucfknights.com/news/2026/12/26/ucf-football-wins-cactus-bowl-in-dominant-24-3-victory-vs-minnesota",
-     "published_date": "2026-12-26"
-    }
-   },
-   "5A": {
-    "id": "5A",
-    "direction": "across",
-    "row": 4,
-    "col": 4,
-    "answer": "PORTAL",
-    "clue": "Indiana starting cornerback AJ Harris plans to seek a new team through this digital mechanism",
-    "topic": "sports",
-    "source": {
-     "title": "IU football 2026 starting CB A.J. Harris to leave via transfer portal",
-     "url": "https://www.thedailyhoosier.com/iu-football-2026-starting-cb-a-j-harris-to-leave-via-transfer-portal/",
-     "published_date": "2026-12-26"
-    }
-   },
-   "6A": {
-    "id": "6A",
-    "direction": "across",
-    "row": 6,
-    "col": 1,
-    "answer": "SERBIA",
-    "clue": "Citizens of this European nation head to the polls this Sunday for a presidential vote",
-    "topic": "current_affairs",
-    "source": {
-     "title": "What to expect as Serbia heads to key presidential election?",
-     "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
-     "published_date": "2026-12-26"
-    }
-   },
-   "7D": {
-    "id": "7D",
-    "direction": "down",
-    "row": 6,
-    "col": 4,
-    "answer": "BOND",
-    "clue": "Wall Street analysts fear this financial sector indicates that the Chinese economy is currently collapsing",
-    "topic": "current_affairs",
-    "source": {
-     "title": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
-     "url": "https://fortune.com/2026/12/26/bond-market-record-low-yields-china-economy-freefall-recession-risk-central-bank/",
-     "published_date": "2026-12-26"
-    }
-   },
    "8A": {
     "id": "8A",
     "direction": "across",
-    "row": 8,
+    "row": 9,
     "col": 1,
-    "answer": "FRANCHISE",
-    "clue": "The latest film in this cinematic series achieved the second best opening for its brand",
-    "topic": "entertainment",
+    "answer": "HEZBOLLAH",
+    "clue": "Militant group whose chief of staff Mohammad Ali Sharf died in an airstrike",
+    "topic": "current_affairs",
     "source": {
-     "title": "\u2018Jumanji\u2019 Devours Second-Best Franchise Opening With $56M as \u2018Doomsday\u2019 Hits $1.5B Globally",
-     "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+     "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+     "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
      "published_date": "2026-12-26"
     }
    }
