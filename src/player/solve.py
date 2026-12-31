@@ -7,6 +7,13 @@ import re
 from .. import llm
 from . import personas
 
+STOP = set("""the a an and or but of to in on at for with from by as is are was were be been
+this that these those it its his her their they them he she you we not no than then
+after before over under into out up down more most less few many some any each every
+who whom which what when where why how can could would should will shall may might must
+have has had do does did done one two three first last next new old said says say year
+years day days week weeks time times about against between during within without""".split())
+
 
 def view(puzzle):
     """The puzzle as the player may see it: no answers anywhere."""
@@ -68,54 +75,73 @@ def _fits_pattern(guess, pattern):
     return all(p == "." or p == g for p, g in zip(pattern, guess))
 
 
+def _pass_prompt(persona, words, letters, material):
+    rows = []
+    for word in words:
+        rows.append(
+            f"- {word['id']}: clue: {word['clue']} | {word['length']} letters | pattern: {_pattern(word, letters)}"
+        )
+    return f"""You are {personas.PERSONAS[persona]['blurb']}.
+
+You are solving a crossword built from one day's news. You have not seen it before and you cannot see any answers. Work only from the material below and the clues: you have no other knowledge of these events.
+
+{_known_lines(letters, words)}
+
+{rows_text(rows)}
+
+Return JSON: {{"guesses": [{{"word": "1A", "guess": "WORD"}}]}} with one entry for every clue id above. A dot in the pattern is a letter you have not filled in; every letter shown is fixed and your answer must keep it in that position. Use "" for any clue you cannot work out. Never write a made-up word or a phrase."""
+
+
+def rows_text(rows):
+    return "\n".join(rows)
+
+
 def play(puzzle, corpus, persona, seed_note=""):
     """Play one puzzle as one persona. Returns the play object in the assignment's format."""
     persona_info = personas.PERSONAS[persona]
     material = personas.reading_material(corpus, persona)
     words = view(puzzle)["words"]
+    answers = {w["id"]: p["answer"] for w, p in zip(words, puzzle["words"])}
     letters = {}
     attempts = []
     solved = set()
-    blocked = set()
     streak = 0
     gave_up = False
+    rounds = 0
 
-    while len(solved) < len(words):
-        remaining = [w for w in words if w["id"] not in solved and w["id"] not in blocked]
-        if not remaining:
-            blocked.clear()
-            remaining = [w for w in words if w["id"] not in solved]
-        remaining.sort(key=lambda w: (-sum(1 for cell in _cells(w) if cell in letters), w["length"]))
-        word = remaining[0]
-        pattern = _pattern(word, letters)
-        known = material + "\n\n" + _known_lines(letters, words)
-        guess = ""
+    while len(solved) < len(words) and rounds < 3:
+        rounds += 1
+        pending = [w for w in words if w["id"] not in solved]
+        pending.sort(key=lambda w: (-sum(1 for cell in _cells(w) if cell in letters), w["length"]))
+        prompt = _pass_prompt(persona, pending, letters, material)
+        guesses = {}
         try:
-            reply = llm.generate(
-                _prompt(persona, word, pattern, known, material), purpose=f"play:{persona}", json_mode=True
-            )
-            if isinstance(reply, list):
-                reply = reply[0] if reply and isinstance(reply[0], dict) else {}
-            guess = re.sub(r"[^A-Za-z]", "", str(reply.get("guess", ""))).upper()
+            reply = llm.generate(prompt, purpose=f"play:{persona}", json_mode=True)
+            if isinstance(reply, dict):
+                for item in reply.get("guesses", []):
+                    guesses[str(item.get("word", ""))] = re.sub(r"[^A-Za-z]", "", str(item.get("guess", ""))).upper()
         except llm.LLMError as error:
             print(f"  play {persona}: {error}")
-            guess = ""
-        # A solver cannot write a word that contradicts letters already on the grid.
-        if guess and not _fits_pattern(guess, pattern):
-            guess = ""
-        attempts.append({"word": word["id"], "guess": guess})
-        if guess and guess == puzzle["words"][[w["id"] for w in words].index(word["id"])]["answer"]:
-            solved.add(word["id"])
-            for cell, letter in zip(_cells(word), guess):
-                letters[cell] = letter
-            streak = 0
-            blocked.clear()
-        else:
-            blocked.add(word["id"])
-            streak += 1
-            if streak >= persona_info["limit"]:
-                gave_up = True
-                break
+        for word in pending:
+            if word["id"] in solved:
+                continue
+            guess = guesses.get(word["id"], "")
+            pattern = _pattern(word, letters)
+            if guess and not _fits_pattern(guess, pattern):
+                guess = ""
+            attempts.append({"word": word["id"], "guess": guess})
+            if guess and guess == answers[word["id"]]:
+                solved.add(word["id"])
+                for cell, letter in zip(_cells(word), guess):
+                    letters[cell] = letter
+                streak = 0
+            else:
+                streak += 1
+                if streak >= persona_info["limit"]:
+                    gave_up = True
+                    break
+        if gave_up:
+            break
 
     return {
         "persona": persona,
