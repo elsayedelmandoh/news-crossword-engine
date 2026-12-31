@@ -100,6 +100,10 @@ def run(dates, out_dir="runs", start_policy=None, label="round", first_round=1, 
         result = reflect.reflect(puzzle, plays, policy, number, previous_note)
         previous_note = "Last round you changed: " + json.dumps(result["changes"]) + f" and the solved counts are now {json.dumps(result['diagnosis']['solved'])}."
 
+        # The puzzle file carries its own plays, exactly as the sample does, so the file
+        # passes the assignment's checker on its own.
+        with open(os.path.join(round_dir, "puzzle.json"), "w", encoding="utf-8") as handle:
+            json.dump(puzzle, handle, indent=1)
         with open(os.path.join(round_dir, "plays.json"), "w", encoding="utf-8") as handle:
             json.dump({"plays": plays, "diagnosis": result["diagnosis"]}, handle, indent=1)
         with open(os.path.join(round_dir, "policy.before.json"), "w", encoding="utf-8") as handle:
