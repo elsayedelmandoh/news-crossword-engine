@@ -151,9 +151,11 @@ def _candidates(grid, placements, pool, used, policy, rng, limit):
                         trial = placements + [placement]
                         if not placements_ok(new_grid, trial):
                             continue
-                        lo = desk_quota.get(entry["topic"], [0, 8])[0]
-                        # Desk balance is a hard preference, not a tie-breaker: a persona can
-                        # only solve words from the desk it actually reads in full.
+                        lo, hi = desk_quota.get(entry["topic"], [0, 8])
+                        # Desk balance is a constraint, not a preference: a persona can only
+                        # solve words from the desk it actually reads in full.
+                        if counts.get(entry["topic"], 0) >= hi:
+                            continue
                         balance = 40.0 if counts.get(entry["topic"], 0) < lo else 0.0
                         score = crossings * 6 + balance + rng.random() * 4 - abs(len(word) - 5) * 0.2
                         out.append((score, new_grid, trial, word))
@@ -234,6 +236,13 @@ def _dfs(grid, placements, pool, used, policy, rng, nodes, node_budget, branch, 
         if time.time() > deadline:
             return None
     if len(placements) == WORD_COUNT:
+        quota = policy.get("desk_mix", {})
+        counts = {}
+        for placed in placements:
+            counts[placed["topic"]] = counts.get(placed["topic"], 0) + 1
+        for desk, pair in quota.items():
+            if counts.get(desk, 0) < pair[0] or counts.get(desk, 0) > pair[1]:
+                return None
         return (grid, placements) if placements_ok(grid, placements) else None
     for score, new_grid, trial, word in _candidates(grid, placements, pool, used, policy, rng, branch):
         found = _dfs(new_grid, trial, pool, used | {word}, policy, rng, nodes, node_budget, branch, deadline)
