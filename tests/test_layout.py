@@ -49,5 +49,24 @@ class Solver(unittest.TestCase):
         self.assertTrue(layout.placements_ok(grid, placements))
 
 
+class DeskMix(unittest.TestCase):
+    def test_desk_mix_is_enforced(self):
+        pairs = [("CRICKET", "sports"), ("WICKET", "sports"), ("MEDAL", "sports"), ("STADIUM", "sports"),
+                 ("ALBUM", "entertainment"), ("SINGER", "entertainment"), ("TRAILER", "entertainment"),
+                 ("SCREEN", "entertainment"), ("ENCORE", "entertainment"), ("BUDGET", "current_affairs"),
+                 ("MERGER", "current_affairs"), ("SUMMIT", "current_affairs"), ("TREATY", "current_affairs"),
+                 ("VERDICT", "current_affairs")]
+        pool = [{"word": w, "topic": t} for w, t in pairs]
+        policy = {"max_word_length": 9, "desk_mix": {"sports": [2, 3], "entertainment": [2, 3], "current_affairs": [2, 3]}}
+        found = layout.solve(pool, policy, seed=1, seconds=20)
+        self.assertIsNotNone(found)
+        counts = {}
+        for placed in found[1]:
+            counts[placed["topic"]] = counts.get(placed["topic"], 0) + 1
+        for desk, (low, high) in policy["desk_mix"].items():
+            self.assertGreaterEqual(counts.get(desk, 0), low, desk)
+            self.assertLessEqual(counts.get(desk, 0), high, desk)
+
+
 if __name__ == "__main__":
     unittest.main()
