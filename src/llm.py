@@ -15,6 +15,7 @@ import requests
 BASE = os.environ.get("GEMINI_BASE", "https://generativelanguage.googleapis.com/v1beta")
 MIN_INTERVAL = float(os.environ.get("LLM_MIN_INTERVAL", "1.0"))
 LOG_PATH = os.environ.get("LLM_LOG", "runs/llm_calls.jsonl")
+CACHE_PATH = os.environ.get("LLM_CACHE", "runs/llm_cache.jsonl")
 
 _last_call = [0.0]
 _model_cache = [None]
@@ -92,8 +93,51 @@ def _log(record):
         pass
 
 
+_cache = {}
+
+
+def _cache_key(prompt, purpose, temperature):
+    import hashlib
+
+    digest = hashlib.sha256(f"{purpose}\x00{temperature}\x00{prompt}".encode("utf-8")).hexdigest()
+    return digest
+
+
+def _cache_load():
+    if _cache:
+        return
+    try:
+        with open(CACHE_PATH, encoding="utf-8") as handle:
+            for line in handle:
+                try:
+                    row = json.loads(line)
+                except ValueError:
+                    continue
+                _cache[row["key"]] = row["value"]
+    except OSError:
+        pass
+
+
+def _cache_store(key, value):
+    _cache[key] = value
+    try:
+        os.makedirs(os.path.dirname(CACHE_PATH) or ".", exist_ok=True)
+        with open(CACHE_PATH, "a", encoding="utf-8") as handle:
+            handle.write(json.dumps({"key": key, "value": value}) + "\n")
+    except OSError:
+        pass
+
+
 def generate(prompt, purpose="general", temperature=0.0, json_mode=True, max_retries=4):
-    """Return the model's text, or parsed JSON when json_mode is on."""
+    """Return the model's text, or parsed JSON when json_mode is on.
+
+    Answers are cached by prompt, so re-running a round costs nothing and a retry never
+    spends quota twice on the same question.
+    """
+    _cache_load()
+    key = _cache_key(prompt, purpose, temperature)
+    if key in _cache:
+        return _cache[key]
     model = resolve_model()
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -154,13 +198,18 @@ def generate(prompt, purpose="general", temperature=0.0, json_mode=True, max_ret
             attempt += 1
             continue
         if not json_mode:
+            _cache_store(key, text)
             return text
         try:
-            return json.loads(text)
+            parsed = json.loads(text)
+            _cache_store(key, parsed)
+            return parsed
         except json.JSONDecodeError:
             cleaned = text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
             try:
-                return json.loads(cleaned)
+                parsed = json.loads(cleaned)
+                _cache_store(key, parsed)
+                return parsed
             except json.JSONDecodeError as error:
                 last_error = f"bad json: {error}"
                 attempt += 1
