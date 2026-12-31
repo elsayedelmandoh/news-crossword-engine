@@ -9,8 +9,9 @@ src/
 ├── llm.py                 one client for every model call: provider pick, JSON mode, retries, cost log
 ├── config.py              policy schema: knobs, types, ranges, steps, defaults
 ├── news/
-│   ├── feeds.py           desk to feed list, backup feeds
-│   └── intake.py          fetch, date filter, body extraction, cache to data/news/<date>.json
+│   ├── wikipedia.py       the per-day Current Events spine, parsed per desk
+│   ├── gdelt.py           dated article search per desk, paced to the rate limit
+│   └── intake.py          merge, date filter, body extraction, cache to data/news/<date>.json
 ├── creator/
 │   ├── mine.py            candidate answers per desk, filters, letter coverage
 │   ├── layout.py          placement plus fill, run extraction, pruning, budget
