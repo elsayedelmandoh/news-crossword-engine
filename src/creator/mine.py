@@ -89,8 +89,7 @@ def candidates(corpus, policy, per_desk=24, target=30):
             print(f"  mine {desk}: {error}", flush=True)
             return desk, {"candidates": []}
 
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        replies = list(pool.map(ask, desks))
+    replies = [ask(desk) for desk in desks]  # sequential: a burst of parallel calls trips the quota
 
     for desk, reply in replies:
         if isinstance(reply, list):
@@ -127,8 +126,7 @@ def candidates(corpus, policy, per_desk=24, target=30):
             except llm.LLMError:
                 return desk, {"candidates": []}
 
-        with ThreadPoolExecutor(max_workers=3) as pool:
-            more = list(pool.map(again, desks))
+        more = [again(desk) for desk in desks]
         for desk, reply in more:
             if isinstance(reply, list):
                 reply = {"candidates": reply}
@@ -217,3 +215,74 @@ if __name__ == "__main__":
     corpus = intake.fetch_day(dt.date.fromisoformat(sys.argv[1]))
     found = candidates(corpus, config.DEFAULT_POLICY)
     print(json.dumps([(c["word"], c["topic"]) for c in found], indent=0)[:1500])
+
+
+def _one_prompt(corpus, count):
+    blocks = []
+    for desk in ("sports", "entertainment", "current_affairs"):
+        blocks.append(f"=== DESK: {desk} ===\n{_material(corpus, desk)}")
+    return f"""You are mining answer words for a newspaper crossword built from one day of news.
+
+Date: {corpus['date']}
+
+{chr(10).join(blocks)}
+
+Return JSON: {{"candidates": [{{"answer": "...", "desk": "sports|entertainment|current_affairs", "fact": "one sentence from that desk's material", "prominence": "headline|body", "source_index": 0}}]}}
+
+Rules for every answer:
+- one word, A to Z only, 3 to 9 letters, no spaces, no hyphens, no abbreviations;
+- specific to this day's event, not a general topic word;
+- something a reader of that desk's coverage could work out from a clue;
+- never a generic news word (MINISTER, MATCH, GAME, SEASON, REPORT, POLICE, YEAR);
+- prefer a word a general reader would recognise: a team, a place, a competition, a title, an object,
+  a role, an action. Avoid personal surnames, first names, initials and niche institutional terms;
+- prefer 4 to 7 letters, and mix short and long answers, because the grid has to interlock them;
+- the fact must be one sentence that could be turned into a clue on its own;
+- the answer must come from the news event itself, never from the author's biography, the
+  publication's name, a section label, or a page description.
+Give {count} candidates across the three desks, spread roughly evenly, most cluable first."""
+
+
+def candidates_single(corpus, policy, count=24):
+    """One model call for the whole day: cheaper on quota than one call per desk."""
+    max_len = policy.get("max_word_length", 9)
+    rank = {"headline": 0, "standfirst": 1, "body": 2}
+    wanted = policy.get("answer_obscurity", {}).get("prominence", "standfirst")
+    out, seen = [], set()
+    try:
+        reply = llm.generate(_one_prompt(corpus, count), purpose="mine:day")
+    except llm.LLMError as error:
+        print(f"  mine day: {error}")
+        return []
+    if isinstance(reply, list):
+        reply = {"candidates": reply}
+    for item in reply.get("candidates", []):
+        word = re.sub(r"[^A-Za-z]", "", str(item.get("answer", ""))).upper()
+        desk = str(item.get("desk", "")).strip()
+        if desk not in ("sports", "entertainment", "current_affairs"):
+            continue
+        if not _valid(word, max_len) or word in seen:
+            continue
+        source = _source(corpus, desk, item.get("source_index"))
+        if source is None:
+            continue
+        seen.add(word)
+        out.append(
+            {
+                "word": word,
+                "topic": desk,
+                "fact": str(item.get("fact", "")).strip()[:400],
+                "prominence": item.get("prominence", "body"),
+                "prominence_rank": rank.get(item.get("prominence", "body"), 2),
+                "source": source,
+                "in_headline": _in_headline(corpus, word),
+            }
+        )
+    share = {"headline": 0.7, "standfirst": 0.5, "body": 0.25}.get(wanted, 0.5)
+    shared_cap = max(2, round(8 * share))
+    headline_words = [c for c in out if c["in_headline"]]
+    body_words = [c for c in out if not c["in_headline"]]
+    if len(body_words) >= 6 and len(headline_words) >= 2:
+        out = body_words + headline_words[:shared_cap]
+    out.sort(key=lambda c: (c["in_headline"], c["prominence_rank"]))
+    return out
