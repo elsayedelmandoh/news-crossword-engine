@@ -4,3 +4,4 @@ __pycache__/
 .env
 runs/llm_calls.jsonl
 .DS_Store
+runs/llm_cache.jsonl
