@@ -63,9 +63,13 @@ Round `n` writes a puzzle, the player plays it three times, the reflection step 
 
 ### 4.1 News intake
 
-Each desk has a short list of feeds that publish full articles without a paywall: sport from general and cricket desks, entertainment from film, music and celebrity desks, current affairs from wire services and business desks. For a target date the intake keeps every entry whose published date is that date, in UTC, with desk, headline, standfirst, url, and the extracted article body.
+The five rounds run on past days, so the intake cannot depend on a feed that only carries the latest items. It works in three layers:
 
-Bodies are extracted and cached as `data/news/<date>.json` so that a re-run of the loop is reproducible and does not re-fetch. If a feed returns too little for a desk on a given day (holidays are real), the intake widens to the desk's backup feeds and records what it used. A day that cannot fill all three desks is a hard error, not a silently degraded puzzle.
+1. **The day's spine: Wikipedia's Current Events portal.** Each date has a page that groups the day's events by desk (armed conflicts and politics, business, sport, entertainment), each line citing the outlet that reported it. That gives the day's actual events, per desk, for any past date, and it is stable enough to cache.
+2. **Article discovery: GDELT's dated article list.** For each desk, a query returns real article urls published inside that day's window, paced to GDELT's one-request-per-five-seconds limit. This is what turns "an event happened" into "these articles covered it", with dates the puzzle can cite.
+3. **Bodies: extracted and cached.** Article text is pulled and cached as `data/news/<date>.json`, so a re-run of the loop is reproducible and does not re-fetch.
+
+RSS feeds are kept only as a freshness check for the current date, never as the source for a past round. If a desk comes back thin on a given day (holidays are real), the intake widens to the desk's backup queries and records what it used. A day that cannot fill all three desks is a hard error, not a silently degraded puzzle.
 
 ### 4.2 Answer mining
 
