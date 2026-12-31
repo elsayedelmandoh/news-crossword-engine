@@ -9,9 +9,9 @@ src/
 ├── llm.py                 one client for every model call: provider pick, JSON mode, retries, cost log
 ├── config.py              policy schema: knobs, types, ranges, steps, defaults
 ├── news/
-│   ├── wikipedia.py       the per-day Current Events spine, parsed per desk
-│   ├── gdelt.py           dated article search per desk, paced to the rate limit
-│   └── intake.py          merge, date filter, body extraction, cache to data/news/<date>.json
+│   ├── wikipedia.py       the per-day Current Events spine: event, outlet, cited url
+│   ├── discover.py        Google News dated search per desk, plus link decoding to the publisher
+│   └── intake.py          merge, body extraction, cache to data/news/<date>.json
 ├── creator/
 │   ├── mine.py            candidate answers per desk, filters, letter coverage
 │   ├── layout.py          placement plus fill, run extraction, pruning, budget
@@ -91,7 +91,8 @@ src/
 
 One client, `src/llm.py`, wraps every call so the rest of the code never talks to a provider directly.
 
-- Provider chosen from the environment: `GEMINI_API_KEY`, then `GROQ_API_KEY`, then `OPENAI_API_KEY`, with `LLM_BASE_URL` and `LLM_MODEL` overrides for any OpenAI-compatible endpoint.
+- Provider: Gemini, key from `GEMINI_API_KEY`, sent as a header, never in the repo.
+- Model: `gemini-3.1-flash-lite-preview` by default (`GEMINI_MODEL` overrides), with a fallback chain. The free tier caps the newest flash model at 20 requests, so a 429 rotates to the next model in the chain for that call instead of failing the round.
 - Every call is JSON-mode with a schema, temperature 0, a fixed seed where the provider supports one, and a capped retry (one retry with the parse error quoted back).
 - Every call appends to `runs/llm_calls.jsonl`: purpose, model, prompt hash, tokens in and out, latency, whether the parse succeeded. That file is how the write-up can say what the loop actually cost.
 
