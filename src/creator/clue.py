@@ -27,11 +27,12 @@ For each answer below, write one clue.
 Style: {STYLES.get(style, STYLES['mixed'])}
 
 Rules for every clue:
-- 6 to 16 words, one sentence, no full stop needed;
+- 6 to 14 words, one clean sentence, no full stop needed;
 - never write the answer, or a plural or inflected form of it, anywhere in the clue;
 - never say "starts with", "ends with", "sounds like", or give the letter count;
 - it must be solvable by someone who read that day's coverage of the event;
-- no quotation marks, no semicolons.
+- no quotation marks, no semicolons, no trailing ellipsis;
+- name the thing that happened, not the outlet and not the article's structure.
 
 Return JSON: {{"clues": [{{"index": 0, "clue": "..."}}]}}"""
 
@@ -44,7 +45,7 @@ def _clean(clue, answer):
     if answer.lower() in letters:
         return None
     words = len(clue.split())
-    if words < 4 or words > 20:
+    if words < 3 or words > 22:
         return None
     return clue
 
