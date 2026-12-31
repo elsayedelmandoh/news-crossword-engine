@@ -21,7 +21,7 @@ The brief asks for two agents and a loop between them. The creator reads a day o
 
 The interesting part is not the crossword generator. It is the calibration problem: the same eight words have to be solvable by a sports fan, an entertainment fan and a current affairs fan, each of whom reads only their own desk in full and everything else as headlines, and each of whom gives up after a different number of misses. That turns puzzle writing into a feedback control problem, and the loop is the controller.
 
-Status: the design is complete and written up here and in `docs/`. The engine (`src/`) lands in the next commits, followed by the five-round run, the final run on three unseen days, and the improvement log.
+Status: the engine is in `src/`, one round runs end to end, and the puzzle files pass the assignment's checker. The five-round run, the final three puzzles and the control arm land in `runs/` and `puzzles/`. The checks workflow runs the unit tests and the checker on every push.
 
 ## What the brief asks, and where it is answered
 
@@ -86,10 +86,13 @@ git clone https://github.com/elsayedelmandoh/news-crossword-engine
 cd news-crossword-engine
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-export GEMINI_API_KEY=...
+export GEMINI_API_KEY=...        # any Gemini key; the client rotates models on quota errors
 
-python -m src.loop --dates 2026-12-25 2026-12-26 2026-12-27 2026-12-28 2026-12-29
-python -m src.final --dates 2026-12-31 2027-01-01 2027-01-02
+python -m unittest discover -s tests -v          # solver, player, and every puzzle file
+
+python -m src.loop --dates 2026-12-26 2026-12-27 2026-12-28 2026-12-29 2026-12-30
+python -m src.final --dates 2026-12-31 2027-01-01 2027-01-02 \
+  --policy runs/round-5/policy.after.json --control-policy runs/round-1/policy.before.json
 python tools/check_puzzle.py puzzles/final-1.json puzzles/final-2.json puzzles/final-3.json
 ```
 
