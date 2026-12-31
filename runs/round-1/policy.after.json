@@ -1,10 +1,10 @@
 {
  "version": 2,
  "answer_obscurity": {
-  "prominence": "standfirst",
+  "prominence": "body",
   "min_articles": 1
  },
- "max_word_length": 9,
+ "max_word_length": 7,
  "desk_mix": {
   "sports": [
    2,
@@ -19,7 +19,7 @@
    3
   ]
  },
- "clue_style": "mixed",
+ "clue_style": "oblique",
  "crossing_density": "medium",
  "persona_floor": 2
 }
