@@ -1,0 +1,22 @@
+{
+ "round": 1,
+ "news_date": "2026-12-26",
+ "solved": {
+  "sports_fan": 7,
+  "entertainment_fan": 7,
+  "current_affairs_fan": 7
+ },
+ "target": [
+  5,
+  6
+ ],
+ "changes": [
+  {
+   "knob": "version",
+   "from": 1,
+   "to": 2
+  }
+ ],
+ "proposed": [],
+ "notes": "reflection failed, policy unchanged"
+}
