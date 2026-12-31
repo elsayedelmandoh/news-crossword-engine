@@ -11,6 +11,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import re
+import time
 from urllib.parse import urlparse
 
 import requests
@@ -58,10 +59,19 @@ def search(desk, date, limit=40):
     after = (date - dt.timedelta(days=1)).isoformat()
     before = (date + dt.timedelta(days=1)).isoformat()
     query = f"{QUERIES[desk]} after:{after} before:{before}"
-    response = requests.get(
-        FEED, params={"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"}, headers=UA, timeout=45
-    )
-    response.raise_for_status()
+    response = None
+    for attempt in range(4):
+        response = requests.get(
+            FEED, params={"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"}, headers=UA, timeout=45
+        )
+        if response.status_code == 200:
+            break
+        if response.status_code == 429:
+            time.sleep(10 * (attempt + 1))
+            continue
+        response.raise_for_status()
+    if response is None or response.status_code != 200:
+        raise RuntimeError(f"discover: HTTP {getattr(response, 'status_code', 'none')}")
     items = []
     for block in ITEM.findall(response.text):
         published = _field(block, "pubDate")
