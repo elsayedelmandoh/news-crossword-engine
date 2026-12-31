@@ -45,7 +45,14 @@ def model_chain():
     explicit = os.environ.get("GEMINI_MODEL")
     if explicit:
         chain.append(explicit)
-    chain += ["gemini-3.1-flash-lite-preview", "gemini-flash-lite-latest", "gemini-flash-latest"]
+    chain += [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-flash-lite-latest",
+        "gemini-flash-latest",
+    ]
     seen = []
     for name in chain:
         if name not in seen:
@@ -155,7 +162,7 @@ def generate(prompt, purpose="general", temperature=0.0, json_mode=True, max_ret
         _pace()
         try:
             response = requests.post(
-                url, json=payload, headers={"x-goog-api-key": api_key()}, timeout=180
+                url, json=payload, headers={"x-goog-api-key": api_key()}, timeout=60
             )
         except requests.RequestException as error:
             last_error = str(error)
