@@ -28,6 +28,21 @@ QUERIES = {
 
 ITEM = re.compile(r"<item>(.*?)</item>", re.S)
 
+# Mainstream desks first: a college athletics press release produces answers nobody outside
+# that campus can clue, and the personas are meant to be ordinary readers.
+MAINSTREAM = (
+    "bbc", "reuters", "apnews", "theguardian", "espn", "sky", "cnn", "aljazeera", "cnbc",
+    "bloomberg", "ft.com", "nytimes", "washingtonpost", "variety", "hollywoodreporter",
+    "billboard", "rollingstone", "deadline", "theverge", "wired", "techcrunch", "axios",
+    "politico", "thehindu", "indianexpress", "timesofindia", "hindustantimes", "ndtv",
+    "abcnews", "cbsnews", "nbcnews", "usatoday", "latimes", "economist", "forbes",
+)
+
+
+def _rank(item):
+    outlet = item.get("domain", "")
+    return 0 if any(name in outlet for name in MAINSTREAM) else 1
+
 
 def _field(block, tag):
     match = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", block, re.S)
@@ -63,9 +78,10 @@ def search(desk, date, limit=40):
         if not title or not link:
             continue
         items.append({"title": title, "url": link, "domain": source.lower().replace(" ", ""), "seendate": published})
-        if len(items) >= limit:
+        if len(items) >= limit * 2:
             break
-    return items
+    items.sort(key=_rank)
+    return items[:limit]
 
 
 def resolve(url, timeout=20):
