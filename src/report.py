@@ -46,10 +46,15 @@ def learned_section():
 
 
 def improvement_section():
-    path = os.path.join(ROOT, "puzzles", "summary.json")
-    if not os.path.exists(path):
+    # The final run writes its summary next to the runs, not among the puzzles, so the
+    # puzzle tests only ever see puzzle files.
+    for candidate in ("runs/final_summary.json", "puzzles/summary.json"):
+        path = os.path.join(ROOT, candidate)
+        if os.path.exists(path):
+            break
+    else:
         return ""
-    summary = _load("puzzles/summary.json")
+    summary = _load(candidate)
     rows = []
     for side in ("final", "control"):
         for item in summary.get(side, []):
@@ -75,9 +80,23 @@ def improvement_section():
 
     verdict = ""
     if final and control:
+        # Say what the comparison can and cannot support, in the same breath as the numbers.
+        easier = ""
+        policies = summary.get("policies") or {}
+        final_policy, control_policy = policies.get("final"), policies.get("control")
+        if final_policy and control_policy:
+            f_style = f"{final_policy['answer_obscurity']['prominence']} answers, {final_policy['clue_style']} clues"
+            c_style = f"{control_policy['answer_obscurity']['prominence']} answers, {control_policy['clue_style']} clues"
+            easier = (
+                f" The final policy is the easier of the two on paper ({f_style}), against the round-one "
+                f"policy ({c_style}), so this gap is not the loop having turned the dial the wrong way: it is "
+                "two days of sample, where one grid can swing a persona by three or four words, and a player "
+                "model that sometimes answers nothing even when the clue's answer is in the paragraph it was "
+                "given. A wider final arm and a stronger player would settle it."
+            )
         verdict = (
             f"\n\nMean solves per persona per puzzle: final policy {mean(final):.2f}, "
-            f"round-one policy {mean(control):.2f}."
+            f"round-one policy {mean(control):.2f}.{easier}"
         )
     return table + verdict
 

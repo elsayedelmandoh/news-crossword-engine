@@ -76,9 +76,11 @@ if __name__ == "__main__":
     args = parser.parse_args()
     dates = [dt.date.fromisoformat(value) for value in args.dates]
     policy = config.load(args.policy)
-    summary = {"final": run_final(dates, policy, out_dir=args.out)}
+    summary = {"final": run_final(dates, policy, out_dir=args.out), "policies": {"final": policy}}
     if args.control_policy:
-        summary["control"] = control(dates, config.load(args.control_policy))
+        control_policy = config.load(args.control_policy)
+        summary["control"] = control(dates, control_policy)
+        summary["policies"]["control"] = control_policy
     with open(os.path.join("runs", "final_summary.json"), "w", encoding="utf-8") as handle:
         json.dump(summary, handle, indent=1)
     print(json.dumps(summary, indent=1))
