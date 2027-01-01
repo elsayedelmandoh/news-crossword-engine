@@ -1,0 +1,25 @@
+{
+ "version": 4,
+ "answer_obscurity": {
+  "prominence": "headline",
+  "min_articles": 1
+ },
+ "max_word_length": 7,
+ "desk_mix": {
+  "sports": [
+   2,
+   3
+  ],
+  "entertainment": [
+   2,
+   3
+  ],
+  "current_affairs": [
+   2,
+   3
+  ]
+ },
+ "clue_style": "direct",
+ "crossing_density": "medium",
+ "persona_floor": 2
+}
