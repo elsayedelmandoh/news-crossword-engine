@@ -1,0 +1,237 @@
+{
+ "puzzle_id": "final-1",
+ "news_date": "2026-12-31",
+ "desk_fallback": null,
+ "grid": [
+  "##FRIENDS",
+  "########I",
+  "######O#T",
+  "####PADMA",
+  "#N#S##Y#K",
+  "RATES#S#E",
+  "#V#V##S##",
+  "#AVENGERS",
+  "#L#N##Y##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "FRIENDS",
+   "clue": "An actor leads a capital area academy squad on the gridiron",
+   "topic": "sports",
+   "source": {
+    "title": "Jon Bernthal Reveals Side Hustle as Elite Middle School Football Coach",
+    "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/jon-bernthal-sidwell-friends-middle-school-football-coach-1236787864/",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "SITAKE",
+   "clue": "A collegiate football manager seeks to match a powerhouse program strength",
+   "topic": "sports",
+   "source": {
+    "title": "BYU's Sitake hoping to match Georgia's physicality in Peach Bowl",
+    "url": "https://www.espn.com/college-football/story/_/id/50931469/byu-sitake-hoping-match-georgia-physicality-peach-bowl",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "ODYSSEY",
+   "clue": "A cinematic epic helped drive a European nation cinema revenue upward",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u2018The Odyssey\u2019 and \u2018Buen Camino\u2019 Power Italy\u2019s 2026 Box Office to $696 Million, Best Since 2016",
+    "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "PADMA",
+   "clue": "A financial institution faces liquidation after massive loan default rates",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tracking the 2026 Early Vote: Midterm Election Results",
+    "url": "https://www.nbcnews.com/politics/2026-elections/early-vote",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "answer": "NAVAL",
+   "clue": "An alliance reported hostile forces deploying sea explosives in a southern shipping lane",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "answer": "SEVEN",
+   "clue": "Analysts named the exact roster size of active and benched fantasy championship starters",
+   "topic": "sports",
+   "source": {
+    "title": "Four players to start and three to sit in fantasy football championships",
+    "url": "https://www.espn.com/fantasy/football/story/_/id/50924328/fantasy-football-playoffs-finals-start-sit-nfl-week-17",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "RATES",
+   "clue": "Markets anticipated several central bank borrowing adjustments by the middle of the year",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+    "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "answer": "AVENGERS",
+   "clue": "A superhero sequel matched previous speed records reaching seven hundred million domestic dollars",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u2018Doomsday\u2019 Ties \u2018Brand New Day\u2019s Record To $700M At Domestic Box Office In 13 Days",
+    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/",
+    "published_date": "2026-12-31"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "BANKS"
+    },
+    {
+     "word": "5D",
+     "guess": "MINES"
+    },
+    {
+     "word": "6D",
+     "guess": "SQUAD"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 0
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "BANKS"
+    },
+    {
+     "word": "5D",
+     "guess": "MINES"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "RATES"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "BALDWIN"
+    },
+    {
+     "word": "3D",
+     "guess": "AVATARS"
+    },
+    {
+     "word": "8A",
+     "guess": "DEADPOOL"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "BANKS"
+    },
+    {
+     "word": "5D",
+     "guess": "MINES"
+    },
+    {
+     "word": "6D",
+     "guess": "TOTAL"
+    },
+    {
+     "word": "7A",
+     "guess": "RATES"
+    },
+    {
+     "word": "2D",
+     "guess": "COACHE"
+    },
+    {
+     "word": "1A",
+     "guess": "CAPITOL"
+    },
+    {
+     "word": "3D",
+     "guess": "GERMANY"
+    },
+    {
+     "word": "8A",
+     "guess": "DEADPOOL"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  }
+ ]
+}

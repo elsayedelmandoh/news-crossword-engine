@@ -1,0 +1,249 @@
+{
+ "puzzle_id": "final-2",
+ "news_date": "2027-01-01",
+ "desk_fallback": null,
+ "grid": [
+  "A#######A",
+  "FANTASY#V",
+  "C####P##E",
+  "O##PRISON",
+  "N##A#D##G",
+  "#BORDER#E",
+  "###O#R##R",
+  "###L####S",
+  "DOMESTIC#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "AFCON",
+   "clue": "This major continental soccer tournament is scheduled to take place across Kenya",
+   "topic": "sports",
+   "source": {
+    "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+    "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "AVENGERS",
+   "clue": "This blockbuster superhero sequel has become a massive box office juggernaut",
+   "topic": "entertainment",
+   "source": {
+    "title": "Avengers: Doomsday Matches $700M Box Office Record Only 1 Other Movie Has Achieved",
+    "url": "https://www.cbr.com/avengers-doomsday-box-office-record-spider-man-brand-new-day/",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "FANTASY",
+   "clue": "Flex and superflex rankings are published for the penultimate week of the season",
+   "topic": "sports",
+   "source": {
+    "title": "Fantasy football flex and superflex rankings for Week 17",
+    "url": "https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "answer": "SPIDER",
+   "clue": "This cinematic franchise features prominently among domestic and international charts in Romania",
+   "topic": "entertainment",
+   "source": {
+    "title": "Franchise: Sony's Spider-Man Universe (Romania)",
+    "url": "https://www.boxofficemojo.com/franchise/fr1497730821/?area",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "PRISON",
+   "clue": "Inmates faced rulings on spending natural life behind bars without release options",
+   "topic": "current_affairs",
+   "source": {
+    "title": "California Supreme Court rejects Gov. Gavin Newsom's request on death row commutations",
+    "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "answer": "PAROLE",
+   "clue": "A court decision blocked a plan to reduce capital punishment terms",
+   "topic": "current_affairs",
+   "source": {
+    "title": "California Supreme Court rejects Gov. Gavin Newsom's request on death row commutations",
+    "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "BORDER",
+   "clue": "Travelers crossing the international division now face new digital card requirements",
+   "topic": "current_affairs",
+   "source": {
+    "title": "California Supreme Court rejects Newsom\u2019s request to commute all death sentences",
+    "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "DOMESTIC",
+   "clue": "Ticket sales within the home country were analyzed for every year since 2000",
+   "topic": "entertainment",
+   "source": {
+    "title": "Box-Office: 2026 Was the Best Year for Non-Franchise Movies Since 2004",
+    "url": "https://www.worldofreel.com/blog/2026/12/31/box-office-2026-was-the-best-year-for-non-franchise-movies-since-2004",
+    "published_date": "2027-01-01"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "AFCON"
+    },
+    {
+     "word": "4D",
+     "guess": "AVATAR"
+    },
+    {
+     "word": "5A",
+     "guess": "PAROLE"
+    },
+    {
+     "word": "5D",
+     "guess": "DEATHS"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "AFCON"
+    },
+    {
+     "word": "4D",
+     "guess": "AVATAR"
+    },
+    {
+     "word": "5A",
+     "guess": "PAROLE"
+    },
+    {
+     "word": "5D",
+     "guess": "DEATHS"
+    },
+    {
+     "word": "6A",
+     "guess": "VISACC"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "AFCON"
+    },
+    {
+     "word": "4D",
+     "guess": "AVATAR"
+    },
+    {
+     "word": "5A",
+     "guess": "PAROLE"
+    },
+    {
+     "word": "5D",
+     "guess": "DEATHS"
+    },
+    {
+     "word": "6A",
+     "guess": "BORDER"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "DEADPOOL"
+    },
+    {
+     "word": "7A",
+     "guess": "DOMESTIC"
+    },
+    {
+     "word": "5D",
+     "guess": "PAROLE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "FANTASY"
+    },
+    {
+     "word": "5A",
+     "guess": "PAROLE"
+    },
+    {
+     "word": "2D",
+     "guess": "AVENGERS"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "PRISON"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}
