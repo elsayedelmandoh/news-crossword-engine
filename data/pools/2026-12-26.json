@@ -1,0 +1,405 @@
+[
+ {
+  "word": "CHARLOTTE",
+  "topic": "sports",
+  "fact": "Illinois posted five touchdown drives of at least 70 yards and dominated North Carolina in the Duke's Mayo Bowl in Charlotte on Saturday afternoon.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Illinois Controls Tar Heels, 35-14, In Mayo Bowl",
+   "url": "https://goheels.com/news/2026/12/26/football-fb-recap-vs-illinois",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "CAROLINA",
+  "topic": "sports",
+  "fact": "The Tar Heels scored a touchdown using only four plays on the opening possession before falling behind.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Illinois Controls Tar Heels, 35-14, In Mayo Bowl",
+   "url": "https://goheels.com/news/2026/12/26/football-fb-recap-vs-illinois",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "STADIUM",
+  "topic": "sports",
+  "fact": "The 2026 Duke's Mayo Bowl took place at Bank of America Stadium on Saturday afternoon.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Illinois Controls Tar Heels, 35-14, In Mayo Bowl",
+   "url": "https://goheels.com/news/2026/12/26/football-fb-recap-vs-illinois",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "MARVEL",
+  "topic": "entertainment",
+  "fact": "Marvel and Disney's blockbuster remained at No. 1 on Friday with forty million dollars from North American locations.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Christmas Box Office: \u2018Avengers: Doomsday\u2019 Remains No. 1 as \u2018Jumanji 3\u2019 Powers to $25.8 Million Opening Day",
+   "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "DISNEY",
+  "topic": "entertainment",
+  "fact": "Disney and Marvel saw their blockbuster film remain at the top of the box office.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Christmas Box Office: \u2018Avengers: Doomsday\u2019 Remains No. 1 as \u2018Jumanji 3\u2019 Powers to $25.8 Million Opening Day",
+   "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "HOLIDAY",
+  "topic": "entertainment",
+  "fact": "Cinemas headed into one of the strongest holiday weekends on record as ticket sales surged.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Avengers: Doomsday leads one of the biggest Christmas Days in box office history",
+   "url": "https://www.forbes.com.au/news/lifestyle/avengers-doomsday-christmas-day-box-office/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "THEATERS",
+  "topic": "entertainment",
+  "fact": "Sony released the new franchise installment in thousands of North American theaters.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "\u2018Jumanji\u2019 Devours Second-Best Franchise Opening With $56M as \u2018Doomsday\u2019 Hits $1.5B Globally",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "SEQUEL",
+  "topic": "entertainment",
+  "fact": "Major blockbuster franchises continued to draw massive crowds to cinemas during the festive release window.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "\u2018Jumanji\u2019 Devours Second-Best Franchise Opening With $56M as \u2018Doomsday\u2019 Hits $1.5B Globally",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "TEHRAN",
+  "topic": "current_affairs",
+  "fact": "A resident of Tehran expressed uncertainty regarding future economic prospects following a difficult year.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "War and inflation define uncertain future prospects for Iranians",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "PROTEST",
+  "topic": "current_affairs",
+  "fact": "Supporters staged rallies and blocked major highways across divisions ahead of a planned return from exile.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "MISSILE",
+  "topic": "current_affairs",
+  "fact": "Debris from an intercepted missile resulted in casualties and injuries in Riyadh, Saudi Arabia.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "STRIKE",
+  "topic": "current_affairs",
+  "fact": "Several people were killed and injured in a drone strike on a school located in Taiz, Yemen.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "SOCIETY",
+  "topic": "current_affairs",
+  "fact": "Citizens navigated through job losses, energy crises, and food shortages that amplified daily hardships.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "War and inflation define uncertain future prospects for Iranians",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "CEASEFIRE",
+  "topic": "current_affairs",
+  "fact": "Renewed attacks occurred across several cities following the expiration of a mediated holiday ceasefire.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "EXILE",
+  "topic": "current_affairs",
+  "fact": "Supporters gathered in large numbers ahead of an anticipated return from exile.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "MAYO",
+  "topic": "sports",
+  "fact": "Illinois posted five touchdown drives of at least 70 yards and dominated North Carolina, 35-14, in the 2026 Duke's Mayo Bowl at Bank of America Stadium on Saturday afternoon.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Illinois Controls Tar Heels, 35-14, In Mayo Bowl",
+   "url": "https://goheels.com/news/2026/12/26/football-fb-recap-vs-illinois",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "CALEB",
+  "topic": "sports",
+  "fact": "Kansas football head coach Lance Leipold announced the hiring of Caleb Wilson as the program's wide receivers coach on Saturday.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Kansas Football Announces Caleb Wilson as Wide Receivers Coach - University of Kansas",
+   "url": "https://kuathletics.com/news/2026/12/26/kansas-football-announces-caleb-wilson-as-wide-receivers-coach",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "RIYADH",
+  "topic": "current_affairs",
+  "fact": "Debris from an intercepted Houthi missile killed two women and injured several others in Riyadh, Saudi Arabia.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "TAIZ",
+  "topic": "current_affairs",
+  "fact": "Seven people were killed and 60 others injured in a Houthi drone strike on a school in Taiz, Yemen.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "BEIRUT",
+  "topic": "current_affairs",
+  "fact": "An Israeli Air Force airstrike just south of Beirut, Lebanon, killed Hezbollah's chief of staff.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "GAZA",
+  "topic": "current_affairs",
+  "fact": "A senior Hamas militant was assassinated in an Israeli airstrike in Gaza City.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "KYIV",
+  "topic": "current_affairs",
+  "fact": "Five people were killed from renewed Russian attacks across Ukrainian cities including Kyiv following a ceasefire expiration.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "INDIA",
+  "topic": "current_affairs",
+  "fact": "Supporters gathered near the border crossing anticipating a return from exile in India.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "YEMEN",
+  "topic": "current_affairs",
+  "fact": "Emergency services responded following a drone strike on a school facility in Yemen.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "LEBANON",
+  "topic": "current_affairs",
+  "fact": "Security measures were heightened across Lebanon after a targeted airstrike south of the capital.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "SYRIAN",
+  "topic": "current_affairs",
+  "fact": "An intercepted missile strike tragically claimed the lives of an Egyptian woman and a Syrian woman in Riyadh.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "EGYPTIAN",
+  "topic": "current_affairs",
+  "fact": "An Egyptian national was among the casualties resulting from missile debris in Saudi Arabia.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "MOSCOW",
+  "topic": "current_affairs",
+  "fact": "Renewed military strikes ordered from leadership outside Ukrainian borders resulted in civilian casualties.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and ",
+   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "TOKYO",
+  "topic": "current_affairs",
+  "fact": "National leaders in Tokyo faced tough questions regarding accountability within the defense sector.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Japan's defence minister admits failures over soldier's death",
+   "url": "https://www.bbc.com/news/articles/cwy88y54lv9jo",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "ILLINOIS",
+  "topic": "sports",
+  "fact": "Illinois posted five touchdown drives of at least 70 yards and dominated North Carolina, 35-14, in the 2026 Duke's Mayo Bowl.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Illinois Controls Tar Heels, 35-14, In Mayo Bowl",
+   "url": "https://goheels.com/news/2026/12/26/football-fb-recap-vs-illinois",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "KANSAS",
+  "topic": "sports",
+  "fact": "Kansas football head coach Lance Leipold announced the hiring of Caleb Wilson as the program's wide receivers coach on Saturday.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Kansas Football Announces Caleb Wilson as Wide Receivers Coach - University of Kansas",
+   "url": "https://kuathletics.com/news/2026/12/26/kansas-football-announces-caleb-wilson-as-wide-receivers-coach",
+   "published_date": "2026-12-26"
+  },
+  "in_headline": true
+ }
+]
