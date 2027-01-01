@@ -21,7 +21,7 @@ The brief asks for two agents and a loop between them. The creator reads a day o
 
 The interesting part is not the crossword generator. It is the calibration problem: the same eight words have to be solvable by a sports fan, an entertainment fan and a current affairs fan, each of whom reads only their own desk in full and everything else as headlines, and each of whom gives up after a different number of misses. That turns puzzle writing into a feedback control problem, and the loop is the controller.
 
-Status: the engine is in `src/`, one round runs end to end, and the puzzle files pass the assignment's checker. The five-round run, the final three puzzles and the control arm land in `runs/` and `puzzles/`. The checks workflow runs the unit tests and the checker on every push.
+Status: the engine is complete in `src/`. Five rounds ran end to end on 26 to 30 December, the final creator built puzzles from days it had never seen, and the same days were run again under the round-one policy as a control. Every puzzle file passes the assignment's checker on its own, and the unit tests pass. The runs are in `runs/`, the final puzzles in `puzzles/`, and the numbers and the choices are in `docs/SUBMISSION.md`. The checks workflow runs the unit tests and the checker on every push.
 
 ## What the brief asks, and where it is answered
 
