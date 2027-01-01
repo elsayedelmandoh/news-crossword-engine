@@ -87,10 +87,11 @@ def improvement_section():
         if final_policy and control_policy:
             f_style = f"{final_policy['answer_obscurity']['prominence']} answers, {final_policy['clue_style']} clues"
             c_style = f"{control_policy['answer_obscurity']['prominence']} answers, {control_policy['clue_style']} clues"
+            days = len(final)
             easier = (
                 f" The final policy is the easier of the two on paper ({f_style}), against the round-one "
                 f"policy ({c_style}), so this gap is not the loop having turned the dial the wrong way: it is "
-                "two days of sample, where one grid can swing a persona by three or four words, and a player "
+                f"{days} days of sample, where one grid can swing a persona by three or four words, and a player "
                 "model that sometimes answers nothing even when the clue's answer is in the paragraph it was "
                 "given. A wider final arm and a stronger player would settle it."
             )
@@ -99,6 +100,28 @@ def improvement_section():
             f"round-one policy {mean(control):.2f}.{easier}"
         )
     return table + verdict
+
+
+def readme_section():
+    """The same numbers, in the README's shorter shape."""
+    log = _load("runs/improvement_log.json")
+    rows = []
+    for entry in log["rounds"]:
+        solved = entry["solved"]
+        changes = "; ".join(f"{c['knob']} -> {c['to']}" for c in entry["changes"] if c["knob"] != "version") or "none"
+        rows.append(
+            [
+                entry["round"],
+                entry["news_date"],
+                solved.get("sports_fan"),
+                solved.get("entertainment_fan"),
+                solved.get("current_affairs_fan"),
+                changes,
+            ]
+        )
+    rounds = _table(rows, ["Round", "News date", "Sports", "Entertainment", "Current affairs", "What changed"])
+    improvement = improvement_section()
+    return f"{rounds}\n\n{improvement}" if improvement else rounds
 
 
 BEGIN, END = "<!-- BEGIN:generated -->", "<!-- END:generated -->"
@@ -123,8 +146,26 @@ def fill(path="docs/SUBMISSION.md"):
     return learned, improvement
 
 
+def fill_readme(path="README.md"):
+    """Write the same generated block into the README's Results section."""
+    full = os.path.join(ROOT, path)
+    with open(full, encoding="utf-8") as handle:
+        text = handle.read()
+    block = f"{BEGIN}\n\n{readme_section()}\n\n{END}"
+    if BEGIN in text and END in text:
+        head, rest = text.split(BEGIN, 1)
+        _, tail = rest.split(END, 1)
+        text = head + block + tail
+    else:
+        return False
+    with open(full, "w", encoding="utf-8") as handle:
+        handle.write(text)
+    return True
+
+
 if __name__ == "__main__":
     learned, improvement = fill()
+    fill_readme()
     print(learned)
     print()
     print(improvement or "(no final run yet)")
