@@ -7,6 +7,21 @@ import re
 from .. import llm
 from . import personas
 
+GUESS_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "guesses": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {"word": {"type": "STRING"}, "guess": {"type": "STRING"}},
+                "required": ["word", "guess"],
+            },
+        }
+    },
+    "required": ["guesses"],
+}
+
 STOP = set("""the a an and or but of to in on at for with from by as is are was were be been
 this that these those it its his her their they them he she you we not no than then
 after before over under into out up down more most less few many some any each every
@@ -56,7 +71,7 @@ Work only from the material below and the clue. You have no other knowledge of t
 THE CLUE: {word['clue']}
 Length: {word['length']} letters. Pattern so far: {pattern} (a dot is a letter you have not filled in yet).
 
-Return JSON: {{"guess": "WORD"}} with one word in capitals that fits the pattern, or {{"guess": ""}} if you cannot work it out."""
+Return JSON: {{"guess": "WORD"}} with one word in capitals that fits the pattern. Leave it empty only when the material gives you nothing to go on; if you have a strong hunch from what you read, write it."""
 
 
 def _known_lines(letters, words):
@@ -89,7 +104,7 @@ You are solving a crossword built from one day's news. You have not seen it befo
 
 {rows_text(rows)}
 
-Return JSON: {{"guesses": [{{"word": "1A", "guess": "WORD"}}]}} with one entry for every clue id above. A dot in the pattern is a letter you have not filled in; every letter shown is fixed and your answer must keep it in that position. Use "" for any clue you cannot work out. Never write a made-up word or a phrase."""
+Return JSON: {{"guesses": [{{"word": "1A", "guess": "WORD"}}]}} with one entry for every clue id above. A dot in the pattern is a letter you have not filled in; every letter shown is fixed and your answer must keep it in that position. Use "" only when the material gives you nothing at all; a hunch you can back with something you read is worth a guess. Never write a made-up word or a phrase."""
 
 
 def rows_text(rows):
@@ -116,7 +131,7 @@ def play(puzzle, corpus, persona, seed_note=""):
         prompt = _pass_prompt(persona, pending, letters, material)
         guesses = {}
         try:
-            reply = llm.generate(prompt, purpose=f"play:{persona}", json_mode=True)
+            reply = llm.generate(prompt, purpose=f"play:{persona}", json_mode=True, schema=GUESS_SCHEMA, max_retries=2)
             if isinstance(reply, dict):
                 for item in reply.get("guesses", []):
                     guesses[str(item.get("word", ""))] = re.sub(r"[^A-Za-z]", "", str(item.get("guess", ""))).upper()
