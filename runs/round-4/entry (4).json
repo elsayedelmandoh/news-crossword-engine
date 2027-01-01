@@ -1,0 +1,43 @@
+{
+ "round": 4,
+ "news_date": "2026-12-29",
+ "solved": {
+  "sports_fan": 3,
+  "entertainment_fan": 3,
+  "current_affairs_fan": 3
+ },
+ "target": [
+  5,
+  6
+ ],
+ "changes": [
+  {
+   "knob": "answer_obscurity.min_articles",
+   "from": 2,
+   "to": 1
+  },
+  {
+   "knob": "clue_style",
+   "from": "direct",
+   "to": "mixed"
+  },
+  {
+   "knob": "version",
+   "from": 4,
+   "to": 5
+  }
+ ],
+ "proposed": [
+  {
+   "knob": "clue_style",
+   "to": "mixed",
+   "why": "Current direct style made three general words too easy for all personas, while topic-specific clues were too obscure and missed entirely."
+  },
+  {
+   "knob": "answer_obscurity.min_articles",
+   "to": 1,
+   "why": "Lowering minimum required articles slightly will make the niche topic answers more accessible to meet the 5-6 solved target."
+  }
+ ],
+ "notes": "I left max_word_length untouched at 9 as the grid size and constraints are appropriate for the current puzzle structure."
+}
