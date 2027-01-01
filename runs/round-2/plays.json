@@ -1,0 +1,373 @@
+{
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "OMAN"
+    },
+    {
+     "word": "1A",
+     "guess": "DISNEY"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "6D",
+     "guess": "MARVOS"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "THEATRE"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "IRAN"
+    },
+    {
+     "word": "1A",
+     "guess": "DISNEY"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "6D",
+     "guess": "TAIWAN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "THEATRE"
+    },
+    {
+     "word": "5A",
+     "guess": "RANKINGS"
+    },
+    {
+     "word": "8A",
+     "guess": "JERUSALEM"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "CINEMAS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "REVETE"
+    },
+    {
+     "word": "6D",
+     "guess": "STUDEN"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "IRAN"
+    },
+    {
+     "word": "1A",
+     "guess": "DISNEY"
+    },
+    {
+     "word": "3D",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "6D",
+     "guess": "TAIPEI"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "THEATER"
+    },
+    {
+     "word": "5A",
+     "guess": "RANKINGS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "STUDEN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "CINEMAS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "STUDEN"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ],
+ "diagnosis": {
+  "words": [
+   {
+    "id": "1A",
+    "answer": "DISNEY",
+    "topic": "entertainment",
+    "length": 6,
+    "clue": "This major entertainment conglomerate surpassed six billion dollars globally on Sunday",
+    "solved_by": [
+     "sports_fan",
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "2D",
+    "answer": "IRAN",
+    "topic": "current_affairs",
+    "length": 4,
+    "clue": "This Middle Eastern nation submitted a contractionary spending plan to parliament",
+    "solved_by": [
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "3D",
+    "answer": "MARVEL",
+    "topic": "entertainment",
+    "length": 6,
+    "clue": "This comic book film studio propelled its parent company past a major box office milestone",
+    "solved_by": [
+     "sports_fan",
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "4D",
+    "answer": "CINEMAS",
+    "topic": "entertainment",
+    "length": 7,
+    "clue": "These public movie venues remained bustling with holiday ticket buyers over the Christmas weekend",
+    "solved_by": [
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "5A",
+    "answer": "RANKINGS",
+    "topic": "sports",
+    "length": 8,
+    "clue": "Weekly lists help players decide who to start in close sports matchups",
+    "solved_by": [
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "6D",
+    "answer": "SAICIC",
+    "topic": "current_affairs",
+    "length": 6,
+    "clue": "Student protesters declared victory for their chosen candidate in Sunday national voting",
+    "solved_by": []
+   },
+   {
+    "id": "7A",
+    "answer": "LEAGUE",
+    "topic": "sports",
+    "length": 6,
+    "clue": "Online sports championships concluded with many high scoring offensive performances",
+    "solved_by": []
+   },
+   {
+    "id": "8A",
+    "answer": "BALLISTIC",
+    "topic": "current_affairs",
+    "length": 9,
+    "clue": "At least eighteen people died near a Middle Eastern city after a missile attack",
+    "solved_by": []
+   }
+  ],
+  "solved": {
+   "sports_fan": 2,
+   "entertainment_fan": 5,
+   "current_affairs_fan": 5
+  },
+  "by_id": {
+   "1A": {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "DISNEY",
+    "clue": "This major entertainment conglomerate surpassed six billion dollars globally on Sunday",
+    "topic": "entertainment",
+    "source": {
+     "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
+     "published_date": "2026-12-27"
+    }
+   },
+   "2D": {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "IRAN",
+    "clue": "This Middle Eastern nation submitted a contractionary spending plan to parliament",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+     "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation",
+     "published_date": "2026-12-27"
+    }
+   },
+   "3D": {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 2,
+    "answer": "MARVEL",
+    "clue": "This comic book film studio propelled its parent company past a major box office milestone",
+    "topic": "entertainment",
+    "source": {
+     "title": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
+     "url": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
+     "published_date": "2026-12-27"
+    }
+   },
+   "4D": {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "answer": "CINEMAS",
+    "clue": "These public movie venues remained bustling with holiday ticket buyers over the Christmas weekend",
+    "topic": "entertainment",
+    "source": {
+     "title": "Box Office: \u2018Avengers: Doomsday\u2019 Dominates With $118 Million Over Christmas Weekend, \u2018Jumanji: Open World\u2019 Launches to $56 Million",
+     "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+     "published_date": "2026-12-27"
+    }
+   },
+   "5A": {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 2,
+    "answer": "RANKINGS",
+    "clue": "Weekly lists help players decide who to start in close sports matchups",
+    "topic": "sports",
+    "source": {
+     "title": "Fantasy football rankings for Week 16: Tight end",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+     "published_date": "2026-12-27"
+    }
+   },
+   "6D": {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "SAICIC",
+    "clue": "Student protesters declared victory for their chosen candidate in Sunday national voting",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Student movement declares victory of candidate Radomir Saicic in Serbia\u2019s presidential election",
+     "url": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572",
+     "published_date": "2026-12-27"
+    }
+   },
+   "7A": {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "LEAGUE",
+    "clue": "Online sports championships concluded with many high scoring offensive performances",
+    "topic": "sports",
+    "source": {
+     "title": "Fantasy football rankings for Week 16: Quarterback",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+     "published_date": "2026-12-27"
+    }
+   },
+   "8A": {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "BALLISTIC",
+    "clue": "At least eighteen people died near a Middle Eastern city after a missile attack",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Student movement declares victory of candidate Radomir Saicic in Serbia\u2019s presidential election",
+     "url": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572",
+     "published_date": "2026-12-27"
+    }
+   }
+  }
+ }
+}
