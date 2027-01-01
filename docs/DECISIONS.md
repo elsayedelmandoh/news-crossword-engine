@@ -44,23 +44,27 @@ What was chosen, what was rejected, and what is still open. The one-page submiss
 
 **Rejected: GDELT for the article search.** It answers the same question and it works, but it allows one request every five seconds and it rate-limited a single day's intake past two minutes, which makes a five-round run unreliable. It was built, measured and dropped.
 
-**Rejected: RSS feeds as the source of a past day.** They carry the latest items, not a chosen date. A five-round run on past days would have quietly produced today's news five times, which is the kind of failure that looks fine until someone reads the clues.
-
 **Rejected: RSS feeds as the source of a past day.** Tested, and they carry the latest items, not a chosen date. A five-round run on past days would have quietly produced today's news five times, which is the kind of failure that looks fine until someone reads the clues.
 
 **Rejected: a news API.** A key the reviewer does not have, and rate limits in the middle of a five-round run.
 
 ## 7. Model provider
 
-**Chosen: Gemini, with a fallback chain inside the client.** The engine runs on `gemini-3.1-flash-lite-preview`; when a model returns a quota error the client moves to the next name in its chain for that call instead of failing the round. The newest flash model is capped at 20 requests on the free tier and ran out on the first round, which is why the default is the lite model.
+**Chosen: Gemini, with a fallback chain inside the client.** The engine ran on `gemini-3.5-flash-lite`; when a model returns a quota error the client moves to the next name in its chain for that call instead of failing the round, and it stops retrying a model that reports its daily cap. The newest flash model is capped at 20 requests a day on the free tier, which is under one round's cost, so the lite model is the default.
 
 **Rejected: one hard-coded model.** A single 429 would have stopped a five-round run mid-way; the chain plus the per-call log makes the cost visible instead.
 
 **Rejected: hard-coding one provider.** The reviewer should be able to run this with whatever key they already have.
 
-## 8. Open questions for review
+## 8. Questions for review
 
-1. **Which key do you have?** The run needs one. If you have none, I will set up a free-tier key under an account you own and keep it out of the repo, or use a local model for the dry run and leave the measured run for a key you provide.
-2. **Repository visibility.** It is public now so the link can be sent as it is. Say if you want it private until submission.
-3. **Name.** `news-crossword-engine`. The brief has no naming requirement.
-4. **Scope of the write-up.** The brief asks for one page. The plan is one page of decisions plus the tables, with the longer reasoning left in `docs/`.
+**Still open.**
+
+1. **The player's model.** The measured runs used `gemini-3.5-flash-lite` on a free tier. A stronger player would move the solve counts, and the one-pager says plainly that some of the low numbers are the model rather than the puzzle.
+2. **Which key do you have?** The run needs one. If you have none, I will set up a free-tier key under an account you own and keep it out of the repo.
+
+**Already settled, for the record.**
+
+1. **Repository visibility.** It is public so the link can be sent as it is.
+2. **Name.** `news-crossword-engine`. The brief has no naming requirement.
+3. **Scope of the write-up.** One page of decisions plus the tables, with the longer reasoning left in `docs/`.

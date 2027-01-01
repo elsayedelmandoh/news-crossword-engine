@@ -57,7 +57,7 @@ Mean solves per persona per puzzle: final policy 1.83, round-one policy 4.00.
 
 ## Where my player is unlike a real person
 
-- **It has read the news before.** A language model has the day's events in its weights, so it can solve a clue from memory even when the article that carried the answer was never in the material it was given. A real persona would not.
+- **It runs on a lite model with a small quota.** The player is `gemini-3.5-flash-lite` on a free tier, and it sometimes returns an empty answer for a clue whose answer is sitting in the paragraph it was just given. The numbers therefore partly measure the model's patience rather than only the puzzle's difficulty.
 - **It never gets tired, bored or lucky.** The miss limit is enforced by code, not by attention.
 - **It answers a whole grid in one pass.** It writes a guess for every clue it is shown rather than working one corner and coming back, so its ordering is not a person's ordering.
 - **It is either right or empty.** A real solver writes a wrong word and fills the grid with it, which changes what it can solve next.
