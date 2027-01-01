@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-29",
+ "events": {
+  "sports": [],
+  "entertainment": [],
+  "current_affairs": [
+   {
+    "text": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States. (Reuters)",
+    "outlet": "Reuters",
+    "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
+   },
+   {
+    "text": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed. (Al Jazeera) (Reuters)",
+    "outlet": "Reuters",
+    "url": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+   },
+   {
+    "text": "The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier. (Miami Herald)",
+    "outlet": "Miami Herald",
+    "url": "https://www.miamiherald.com/news/business/article318773303.html"
+   },
+   {
+    "text": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa. (AP) (UPI)",
+    "outlet": "UPI",
+    "url": "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6"
+   },
+   {
+    "text": "The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad. (AP)",
+    "outlet": "AP",
+    "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
+   },
+   {
+    "text": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31. (ABS-CBN News) (Philippine Daily Inquirer) (The Philippine Star)",
+    "outlet": "The Philippine Star",
+    "url": "https://www.abs-cbn.com/news/business/2026/12/29/dole-stops-impending-termination-of-airasia-pilots-fas-1605"
+   },
+   {
+    "text": "At least three people are killed by fallen trees caused by a winter storm in Rockbridge County, Virginia, and Clarkstown, New York, United States. (AP)",
+    "outlet": "AP",
+    "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
+   },
+   {
+    "text": "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India. (India Today)",
+    "outlet": "India Today",
+    "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+   },
+   {
+    "text": "The government of Tamil Nadu, India declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts. (India Today)",
+    "outlet": "India Today",
+    "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
+   },
+   {
+    "text": "Brazilian football player Di\u00f3genes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Arma\u00e7\u00e3o dos B\u00fazios, Rio de Janeiro, Brazil. Rescuers recover 25 survivors, most with minor injuries. (AFP)",
+    "outlet": "AFP",
+    "url": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident"
+   },
+   {
+    "text": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji. (Fiji Times)",
+    "outlet": "Fiji Times",
+    "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/"
+   },
+   {
+    "text": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek. (AFP via France 24)",
+    "outlet": "AFP via France 24",
+    "url": "https://www.france24.com/en/live-news/20261229-kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country"
+   },
+   {
+    "text": "S\u0131la Usar \u0130ncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the Communal Democracy Party, the territory's first government since 2019 to support the reunification of Cyprus. (AFP via RFI) (Al Jazeera)",
+    "outlet": "Al Jazeera",
+    "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
+   },
+   {
+    "text": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cuba's sovereignty. (Cyprus Mail)",
+    "outlet": "Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+   },
+   {
+    "text": "The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention. (AP)",
+    "outlet": "AP",
+    "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
+   },
+   {
+    "text": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country. (AFP) (AP)",
+    "outlet": "AP",
+    "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+   },
+   {
+    "text": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions. (The National)",
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
+   }
+  ]
+ },
+ "articles": {
+  "sports": [
+   {
+    "title": "The Saver\u2019s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+    "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+    "body": "Starting in 2027, millions of workers may be eligible for a new federal match of up to $1,000 on their contributions towards retirement savings.\nThe new Saver's Match will be available to low to moderate-income taxpayers who set money aside toward retirement in a workplace plan or individual retirement account.\nIt will match up to 50% of the first $2,000 in qualifying retirement contributions \u2014 for a maximum of up to $1,000 per person each year. Married couples may be eligible for up to $2,000 in match money.\nHowever, retirement policy experts said that millions of people may miss out on the funds because they don't have access to a retirement plan at work, while others may not have enough discretionary income to contribute to an IRA.\nHere's what to know about the new Saver's Match.\nWho qualifies for the Saver's Match\nTo qualify for the Saver's Match, individuals must be at least 18 years old by the end of the 2027 tax year. Non-U.S. residents generally aren't eligible, according to the IRS. They cannot be a full-time student and cannot be claimed as a dependent on someone else's tax return, according to the tax agency.\nSavers must contribute to an eligible retirement plan or IRA. Eligible retirement plans include a 401(k), 403(b) or governmental 457(b) plan, according to the IRS. Matching funds go into the account and grow alongside a worker's own contributions, the agency said.\nTo get the full match, modified adjusted gross income must be under certain limits:\n- Up to $20,500 for individuals who are single or married filing separately;\n- up to $30,750 for heads of household;\n- up to $41,000 for couples who are married filing jointly or qualifying surviving spouses.\nThe match is gradually reduced for incomes over those thresholds. Savers aren't eligible for any matching funds once their incomes are:\n- $35,500 and above for individuals who are single or married and filing separately;\n- $53,250 and above for heads of household;\n- $71,000 and above for those who are married and filing jointly or who are a qualifying surviving spouse.\nTo help estimate how much you can save for retirement, the IRS has a Saver's Match calculator on its website.\n\"The most important thing to understand is that workers have to put money into a retirement account before the government will contribute,\" Teresa Ghilarducci, a labor economist and retirement security expert at The New School, said via email.\nOne way for workers to fund a qualifying contribution for the Saver's Match would be to invest any tax refund they receive during the upcoming tax season into a retirement account as a 2027 contribution, Ghilarducci said. That would enable them to then claim the federal match when they file their tax returns in 2028, she said.\nEligible workers will be able to claim their 2027 contributions using Form 8880-A when they file their tax returns, according to the IRS.\nThe new Saver's Match replaces the saver's tax credit for retirement savings, according to the IRS. Unlike the saver's credit \u2014 which lowered the amount of federal taxes owed but did not provide a tax refund for recipients \u2014 the Saver's Match is available even for people who do not owe federal income taxes. The saver's credit will still be available for qualifying contributions to Achieving a Better Life Experience, or ABLE, accounts for people with disabilities.\nThe IRS signaled in a proposal in August that people may get a reduced Saver's Match if they withdraw funds from a retirement account in a given year.\nThe administration plans to help with TrumpIRA.gov\nAbout 30 million workers will be eligible for the Saver's Match based on their income, according to estimates from the Economic Innovation Group, a bipartisan public policy organization.\nHowever, approximately 21 million of them lack a qualifying account to receive the Saver's Match, according to EIG's analysis. That's because they either don't have access to a workplace retirement plan like a 401(k) or don't have an IRA.\nThe Trump admin",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Fantasy football rankings for Week 17: Quarterback",
+    "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902406/nfl-fantasy-football-rankings-2026-qb-quarterback",
+    "body": "",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Gibbs, Hubbard among most common players on rosters of fantasy football finalists",
+    "url": "https://www.espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team",
+    "body": "",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Fantasy football rankings for Week 17: Wide receiver",
+    "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902736/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+    "body": "",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Fantasy football flex and superflex rankings for Week 17",
+    "url": "https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+    "body": "",
+    "published_date": "2026-12-29"
+   }
+  ],
+  "entertainment": [
+   {
+    "title": "\u2018Doomsday\u2019 Has Robust Second Monday Of $21M+, Ahead Of \u2018Spider-Man: Brand New Day\u2019 \u2013 Box Office",
+    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/",
+    "body": "While the second Monday of Disney/Marvel\u2019s Avengers: Doomsday wasn\u2019t one for the record books, it was still pretty high at $21.2 million at 4,020 theaters, ahead of the second Mondays of Spider-Man: Brand New Day ($16.6M) and the Russo Brothers\u2019 Avengers: Endgame ($10.7M) and Avengers: Infinity War ($8.2M). Its first Monday, Doomsday charted the highest-grossing Monday of all time at the domestic box office with $47.2M, ahead of Brand New Day\u2018s $47M. Doomsday\u2018s Monday was 38% off its Sunday.\nThere were a slew of second Mondays, particularly at the end of December, that are ahead of Doomsday, e.g., Avatar: The Way of Water ($32.2M), Rogue One: A Star Wars Story ($32M), Star Wars: The Force Awakens ($31.3M), Star Wars: The Last Jedi ($27.4M, a Christmas Day) and Spider-Man: No Way Home ($24.7M).\nRELATED: The 66 Movies That Have Made More Than $1 Billion At The Global Box Office\nWatch on Deadline\nThe running cume on Doomsday stands at $658.3M.\nGlobal Monday for Doomsday was $48.9M (with $27.7M abroad). Foreign cume is up to $933.4M with global at $1.59 billion.\nIn second place Monday was Sony\u2019s Jumanji: Open World with $8.5M (34% off its Sunday) at 3,757 screens and a four-day total of $64.1M. The proper comp here is the previous chapter, 2019\u2019s Jumanji: Next Level, which opened a Friday; Open World is currently pacing 2% ahead of that pic, which ended its domestic run at $320.3M. 2017\u2019s Jumanji: Welcome to the Jungle launched on a Wednesday with a four-day cume of $55.3M (Christmas fell on a Monday) and a six-day of $71.9M.\nWarner Bros/Legendary\u2019s Dune: Part Three made $8.2M in its second Monday (hello, which is higher than the second Monday of Dune: Part Two at $4.8M; also -33% from its second Sunday). The threequel\u2019s running cume stands at $163.9M through 11 days, which is 1% ahead of the running total of Dune: Part Two at the same point in time.\nThere are some reports out there throwing shade on the movie\u2019s profitability, and frankly it\u2019s still too early to do so. Look, it\u2019s Christmas time and year-end, and massive multiples abound. Legendary always figured that at the lowest end, Dune 3 was at an $80M domestic start (it opened to $78M). These Imax-driven movies are always about audiences booking the best seats possible. True, you can\u2019t deny the fact that having two fanboy movies pitted against each other stole money from Dune 3. But in the same breath, it\u2019s Christmas. Let\u2019s see where we are by the end of MLK weekend.\nThe rest of Monday was as follows:\n4.) Werwulf (Foc) 2,658 theaters, Mon $3M (-36% from Sunday), Total $23M/Wk 1\n5.) Angry Birds Movie 3 (Par) 3,065 theaters, Mon. $2.6M (-13%), Total $19.4M/Wk 1\n6.) Mr. Irrelevant (Par) 2,515 theaters, Mon $1.3M (-30%), Total $10.4M/Wk 1\n7.) The Debut (A24) 1,230 theaters, Mon $1.27M (-29%), Total $10.1M/Wk 3\n\t8.) Hunger Games: Sunrise on the Reaping (LG) 1,943 theaters, Mon $1.22M (-22%), Total $314M/Wk 6\nNote the sixth film in the Lionsgate series has just crossed $600M WW\n9.) Hexed (Dis) 1,500 theaters, Mon $515K (+13%), Total $54.9M/Wk 5\n\t10.) King (Prath) 900 theaters, Mon $470K (-33%), Total $4.9M/Wk 1 \nLet the record show that King from filmmaker Siddharth Anand ranked third at the global weekend box office with $25.4M from 25 territories ($22.8M foreign, $2.6M stateside) behind Doomsday ($261.6M WW) and Jumanji: Open World ($114M). The running global cume on King through Sunday was $38.3M ($34M of that from abroad, the bulk of which is India).\nHere is the trailer for King:",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Broadway Sees Biggest Box Office in Eight Years During Christmas Week",
+    "url": "https://www.hollywoodreporter.com/business/business-news/broadway-box-office-christmas-week-1236786923/",
+    "body": "Broadway saw its biggest box office in eight years during Christmas week.\nThe week, which was typically one of Broadway\u2019s most lucrative, saw a cumulative tally of $56.3 million across all 38 shows. That\u2019s up 12.5 percent from the prior week and 3.9 percent from the same week last year. The week comes in only below the $57.8 million, set during the week ending December 30, 2018.\nCompared to this week last season, attendance was up 12 percent and the average ticket price was surprisingly lower, coming in $12.93 below last year.\nThe tally was led by Hamilton, which was the highest grossing show with $4.2 million (and the highest average ticket price at $390), followed by Harry Potter and the Cursed Child with $3.3 million, brought in across nine performances. The Lion King, with $3.2 million, broke a box office record at the Minskoff Theatre.\nMJ had the highest grossing week of its close to five-year-run with $2.9 million. That sum was collected over nine performances, rather than the typical eight.\nWicked was the fifth highest grossing show, with $2.6 million, jumping back into the top five with a nine-show week, after having fallen from its peak popularity.\nDolly: A True Original Musical played its first week of eight performances and cracked $2 million for the first time. Attendance remained fairly strong at 98 percent, as the show heads towards its Jan. 19 opening.\nWhile most shows saw a nice Christmas bump, including Stranger Things: The First Shadow, up $511,193 and Aladdin up $399,807, The Lost Boys, up $283,207, seven shows played a shortened week due to the Christmas holiday or weren\u2019t able to capitalize on the tourist crowds. Among them, new musical Galileo, which is closing in January, saw grosses dip $106,951 to $812,227 as attendance increased slightly to 81 percent.",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Broadway Box Office Has Bountiful Christmas Week; \u2018Hamilton\u2019 Tops $4 Million Take",
+    "url": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/",
+    "body": "Broadway had a solid Christmas last week, with grosses for the 38 productions jumping a combined 12% over the previous week to land at $56,348,571. That\u2019s about 4% better than last year\u2019s Christmas week.\nTotal attendance for the week ending December 27 was 341,618, about the same as the previous week but up 12% year to year.\nAmong the notable performers, MJ broke another Neil Simon box office record for the 13th time, grossing $2,956,143 for a nine-performance week. The Lion King also set a house record \u2013 its 35th \u2013 with an eight-performance figure at the Minskoff of $3,271,215.\nBoth of those shows \u2013 MJ and Lion King \u2013 were among the week\u2019s top earners, with Hamilton leading the pack with a whopping $4,188,913. Harry Potter and the Cursed Child came in second with $3,305,477 (nine performances), followed by Lion King\u2018s $3,271,215, then MJ\u2018s $2,956,143; Wicked at $2,626,004 (nine performances); Other Desert Cities at $2,345,900; Dolly: A True Original Musical, $2,020,865 (opens on January 19); and Aladdin, $2,014,601.\nWatch on Deadline\nHamilton had the top average ticket price for the week, at $390.47. The overall average for the 38 productions was $164.95.\nNow You See Me Live! had a busy 11-performance Christmas week, grossing $1,320,970.\nSell-outs for the week were & Juliet (seven performances), A Few Good Men, Hadestown, Hamilton, Harry Potter and the Cursed Child (nine performances), MJ (nine performances) and Other Desert Cities.\nSome productions had shortened performance weeks and the expected box office downturns, most notably Much Ado About Nothing, which had a seven-performance week compared to the previous week\u2019s nine, dropping $526,686 to $1,821,143. Billy Crystal\u2019s 860 had a seven-performance week (compared to the previous week\u2019s eight), down $206,916 to $1,623,312.\nBlue Man Group\u2019s A New Holiday Surprise was up $120,882 to a Christmas week $770,923, while It\u2019s a Wonderful Life: A Live Radio Play was at $873,058, down $82,224 from the previous week.\nIn the 31st week of the 2026-27 season, Broadway has grossed $1,087,066,599 season-to-date, down about 5% from last year at this time, with total attendance of 8,468,708 down 1% year-to-year.\nAll figures courtesy of The Broadway League. For more box office information visit the League\u2019s web.",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "DC Studios\u2019 New Boss Is Hiring for a \u201cBusy Office\u201d \u2014 in Austin, Texas",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/dc-studios-hiring-austin-texas-1236786691/",
+    "body": "It\u2019s not often that a junior-level studio job posting draws as much interest as a recent listing on the Warner Bros. Discovery careers page.\nThe job: assistant to the president and chief creative officer, DC Studios.\nThat would be Jeremy Latcham, who was recently tapped by DC\u2019s new parent company, Skydance, to replace James Gunn and Peter Safran.\nBut it\u2019s the full-time job\u2019s location that has raised eyebrows: Austin, Texas.\nThe posting comes amid a year of rumblings about Skydance expanding its presence in Texas (and, at one point, threatening to relocate Paramount\u2019s corporate headquarters to Texas, Georgia or Tennessee amid its legal battle over merging Paramount and WBD). The listing describes the role as managing a \u201cbusy office.\u201d\n\u201cThis job posting is the clearest public signal yet that at least some of the day-to-day creative infrastructure is shifting, or at least expanding, outside the traditional Los Angeles studio bubble,\u201d speculated Bleeding Cool.\nAs previously reported by The Hollywood Reporter, Latcham lives in Austin and plans to divide his time between Texas and Los Angeles. A source notes that Latcham has successfully worked this way for more than a decade and that this new office \u201cwill not be some huge operation.\u201d Also, the source pointed out that Warner Bros. Discovery already has a small footprint in Austin.\nAccording to the listing, the employee will \u201cmanage a complex calendar, coordinate travel and meetings, and be a go-to contact for colleagues and external partners. You\u2019ll anticipate what\u2019s needed, use good judgment, and handle sensitive information with discretion. You\u2019ll also work with the creative development team, reading scripts, writing coverage and tracking materials. You\u2019ll gain hands-on development experience and see firsthand how DC Studios\u2019 feature films take shape from early drafts through production.\u201d\nAs Gunn himself can attest, a role with the studio will also require the \u201cability to navigate complex scenarios\u201d and \u201ccreatively problem solve in a fast-paced environment\u201d and \u201canticipate the unexpected.\u201d\nYet the job is not all fun times in superhero land. The employee is also required to \u201cprocess and track expense reports in Concur,\u201d which \u2014 as users of the expense-reporting app can attest \u2014 is more painful than watching Supergirl on repeat.",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "2026 Box Office: 'Toy Story 5,' 'Super Mario Bros Galaxy Movie' and 'Minions &amp; Monsters' Emerge as Top 3 Animated Pics of the Year",
+    "url": "https://www.animationmagazine.net/2026/12/2026-box-office-toy-story-5-the-super-mario-bros-galaxy-movie-and-minions-monsters-emerge-as-top-3-animated-movies-of-the-year/",
+    "body": "As we are nearing the end of the year, box office watchers now have the estimated total box office results for the 2026 animated movies, and as it has been reported before, the overall picture is not as rosy as it was last year.\nDomestically, Disney\u2019Pixar\u2019s Toy Story 5 emerged as the No. 1 animated movie with the grand total of $480.294 million, while Universal/Illumination has the No. 2 and No. 3 spots with The Super Mario Galaxy Movie with a total gross of $429.814 million, and Minions & Monster with $183.171 million respectively. Pixar pops in again at No. 4 with its spring sleeper hit Hoppers delivering a sweet $166.01 million, while Sony Pictures Animation\u2019s \u201croarball\u201d movie GOAT scores with $103.317 million. The rest of the U.S top-10 chart is occupied by Disney\u2019s Zootopia 2 with $90.227 million (left over from holiday 2025), Ketchup Ent.\u2019s underdog pick-up Coyote vs. Acme with $60.593 million, Warner Bros.\u2019 The Cat in the Hat with $60.250 million, Fathom/LAIKA\u2019s Wildwood with $54.491 million, and Disney\u2019s Hexed with $54.331 million.\nIt should be noted that only one title from 2026 was able to land on the all-time domestic animated top 15 list, and that was Toy Story 5, which now takes the No. 6 spot, after Inside Out 2 (2024), Incredibles 2 (2018), The Super Mario Bros. Movie (2023), The Lion King (2019) and Finding Dory (2016). (See the chart below.) The movie is on the No. 10 spot in the worldwide animated movies of all-time chart.\nToy Story 5 Rules the Big Picture\nGlobally, the top 5 animated movie chart was also led by Disney/Pixar\u2019s Toy Story 5 with $1.14 billion, followed closely by Universal/Illumination tracking at No. 2 and No. 3 with The Super Mario Galaxy Movie ($1.012 billion) and Minions and Monsters with $531.226 million. Pixar\u2019s Hoppers landed at No. 4 with $389.886 million worldwide and All Wishes Come True!, the Chinese mythological heist movie was the fifth title on the chart with $207.785 million. Sony\u2019s GOAT ($195.380 million), Paramount\u2019s PAW Patrol: The Dino Movie ($163.294 million), Chiikawa the Movie ($159 million) Boonie Bears: The Hidden Protector ($139.3 million) and Disney\u2019s Hexed ($137.33 million) round up the global Top 10 list.\nA quick glance at the 2026 results proves once again that despite bright spots for returning favorites like the Toy Story, Minions and Super Mario Bros franchises, animation was a tougher sell in theaters worldwide than it was in previous years. While Coyote vs. Acme, The Cat in the Hat, Wildwood, Hexed and Forgotten Island pop up on the chart, they fail to land in the overall top-20 list because they generated fewer tickets sales than their live-action counterparts.\nOnly Toy Story 5, The Super Mario Galaxy Movie, Minions & Monsters and Hoppers appear on the general list, which was led by Sony\u2019s Spider-Man: Brand New Day (No. 1 movie of 2026 with $968 million U.S. gross and $2.54 billion worldwide), Disney\u2019s Avengers: Doomsday (No. 2 with $637 million Stateside and $1.542 billion worldwide) and Universal\u2019s The Odyssey (No. 2 with $629.8 million in the U.S. and $1.812 billion globally).\nHere is a closer look:\n- Box office gains from 2025 release\nSources: Box Office Mojo, The Numbers, 12/28/2026",
+    "published_date": "2026-12-29"
+   }
+  ],
+  "current_affairs": [
+   {
+    "title": "2026 U.S. Senate Election Results",
+    "url": "https://apnews.com/projects/elections-2026/us-senate-results/",
+    "body": "Of the 13 Democratic-held seats up for election, Georgia, Michigan and New Hampshire were among the most competitive\u2013all three states were decided by fewer than three percentage points in the 2024 presidential election.\nWith Republican Vice President JD Vance\u2019s ability to break tie votes, Democrats needed 51 seats to win control of the chamber. They ultimately flipped nine and will hold a 56 seat majority next year.\nThere were 35 U.S. Senate seats up for election in 2026, including two special elections in Ohio and Florida. Senate terms are six years long, but in Ohio and Florida, the races are special elections for previously-vacated seats and the winners will serve the remainder of the term ending in 2029.\nBefore the election, the GOP held a 53-47 majority. Of the 35 seats that were up for election, Republicans held 22, while Democrats held 13. With Republican Vice President JD Vance\u2019s ability to break tie votes, Democrats needed 51 seats for control of the chamber. They handily exceeded that threshold and will go into the next Congress with 56 seats in their possession.\nFor 178 years, AP has been the steady voice America turns to on election night. Our reporters, election analysts and graphics journalists simply tell you who won \u2014 no spin, no bias, just facts. We're not owned by billionaires. We don't have an editorial agenda. We just count votes and report results, the same way we've done since 1848.\nDemocracy itself depends on having one trusted source that puts facts above everything else.\nDONATE\nThe Associated Press first tabulated vote counts in U.S. elections in 1848 and today gathers election results from local election officials in thousands of races nationwide. Results are reported as soon as they are available. AP\u2019s Decision Team declares winners when certain the trailing candidates no longer have a path to victory. Vote margin shift at the reporting unit level reflects two-party vote share.\nDesign and development by Eunice Esomonu, Linda Gorman, Dan Kempton, Humera Lodhi, Katie Marriner, Simran Parwani, Pablo Barria Urenda, Robert Weston and Hyojin Yoo. Research from Hannah Recht, Ryan Dubicki, Michaela Herbst, Maxwell Clarke and Ariane Vartanian. Photo editing by Tallulah Brown Van Zee. Reporting by Leah Askarinam, Camille Baker, Matthew Klein, Hannah Recht, Maya Sweedler and Robert Yoon. Project management by Michelle Minkoff Carlson. Editing by Linda Gorman and Ashlyn Still.",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "2026 Florida Midterm Election Results",
+    "url": "https://apnews.com/projects/elections-2026/florida-results/",
+    "body": "For 178 years, AP has been the steady voice America turns to on election night. Our reporters, election analysts and graphics journalists simply tell you who won \u2014 no spin, no bias, just facts. We're not owned by billionaires. We don't have an editorial agenda. We just count votes and report results, the same way we've done since 1848.\nDemocracy itself depends on having one trusted source that puts facts above everything else.\nDONATE\nThe Associated Press first tabulated vote counts in U.S. elections in 1848 and today gathers election results from local election officials in thousands of races nationwide. Results are reported as soon as they are available. AP\u2019s Decision Team declares winners when certain the trailing candidates no longer have a path to victory. Vote margin shift at the reporting unit level reflects two-party vote share.\nDesign and development by Eunice Esomonu, Linda Gorman, Dan Kempton, Humera Lodhi, Katie Marriner, Simran Parwani, Pablo Barria Urenda, Robert Weston and Hyojin Yoo. Research from Hannah Recht, Ryan Dubicki, Michaela Herbst, Maxwell Clarke and Ariane Vartanian. Photo editing by Tallulah Brown Van Zee. Reporting by Leah Askarinam, Camille Baker, Matthew Klein, Hannah Recht, Maya Sweedler and Robert Yoon. Project management by Michelle Minkoff Carlson. Editing by Linda Gorman and Ashlyn Still.",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Democrats' Supreme Court reform push gains midterm momentum",
+    "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
+    "body": "",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+    "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+    "body": "",
+    "published_date": "2026-12-29"
+   },
+   {
+    "title": "Washington Supreme Court won't reinstate ban on transgender girls in school sports",
+    "url": "https://www.reuters.com/legal/government/washington-supreme-court-wont-reinstate-ban-transgender-girls-school-sports-2026-12-29/",
+    "body": "",
+    "published_date": "2026-12-29"
+   }
+  ]
+ }
+}
