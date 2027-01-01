@@ -60,25 +60,30 @@ def _clean(clue, answer):
     return clue
 
 
+BATCH = 4
+
+
 def write(placed, policy, date):
-    """Return {answer: clue} for as many placed words as the model could satisfy."""
+    """Return {answer: clue}. Written in small batches: one big call outruns a short window."""
     style = policy.get("clue_style", "mixed")
-    try:
-        reply = llm.generate(_prompt(placed, style, date), purpose="clues")
-    except llm.LLMError as error:
-        print(f"  clues: {error}")
-        reply = {"clues": []}
-    if isinstance(reply, list):
-        reply = {"clues": reply}
     clues = {}
-    for item in reply.get("clues", []):
-        index = item.get("index")
-        if not isinstance(index, int) or not (0 <= index < len(placed)):
+    for start in range(0, len(placed), BATCH):
+        batch = placed[start:start + BATCH]
+        try:
+            reply = llm.generate(_prompt(batch, style, date), purpose="clues")
+        except llm.LLMError as error:
+            print(f"  clues: {error}")
             continue
-        answer = placed[index]["answer"]
-        cleaned = _clean(item.get("clue"), answer)
-        if cleaned and item.get("needs_news", True) is not False:
-            clues[answer] = cleaned
+        if isinstance(reply, list):
+            reply = {"clues": reply}
+        for item in reply.get("clues", []):
+            index = item.get("index")
+            if not isinstance(index, int) or not (0 <= index < len(batch)):
+                continue
+            answer = batch[index]["answer"]
+            cleaned = _clean(item.get("clue"), answer)
+            if cleaned and item.get("needs_news", True) is not False:
+                clues[answer] = cleaned
     missing = [word for word in placed if word["answer"] not in clues]
     if missing:
         try:
