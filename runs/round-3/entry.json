@@ -2,20 +2,15 @@
  "round": 3,
  "news_date": "2026-12-28",
  "solved": {
-  "sports_fan": 0,
-  "entertainment_fan": 5,
-  "current_affairs_fan": 5
+  "sports_fan": 1,
+  "entertainment_fan": 1,
+  "current_affairs_fan": 2
  },
  "target": [
   5,
   6
  ],
  "changes": [
-  {
-   "knob": "answer_obscurity.prominence",
-   "from": "body",
-   "to": "headline"
-  },
   {
    "knob": "clue_style",
    "from": "mixed",
@@ -29,15 +24,15 @@
  ],
  "proposed": [
   {
-   "knob": "answer_obscurity.prominence",
-   "to": "headline",
-   "why": "The sports fan solved zero words because the clues were too obscure, shifting prominence to headline will make sports answers more recognizable."
-  },
-  {
    "knob": "clue_style",
    "to": "direct",
-   "why": "Using direct clues will help the sports fan cross the floor threshold of 5-6 solved words without affecting the other already successful fans too drastically."
+   "why": "The current mixed and oblique clues proved far too difficult, resulting in a severe under-solve rate across all personas."
+  },
+  {
+   "knob": "answer_obscurity.prominence",
+   "to": "headline",
+   "why": "Maintaining headline prominence ensures answers are easier to recognize for all personas, raising the solved counts toward the 5-6 target."
   }
  ],
- "notes": "I left the desk mix and word length alone to keep the puzzle structure stable while focusing purely on clue accessibility for the lagging sports fan."
+ "notes": "I left the desk mix and crossing density alone to keep the grid structure stable while we fix the overly obscure clue difficulty."
 }

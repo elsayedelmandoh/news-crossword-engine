@@ -4,121 +4,81 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "5D",
+     "word": "1D",
+     "guess": "PEACH"
+    },
+    {
+     "word": "6A",
      "guess": ""
     },
     {
-     "word": "3A",
-     "guess": ""
+     "word": "7A",
+     "guess": "STAFF"
     },
     {
-     "word": "4D",
+     "word": "3D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 0
+   "words_solved": 1
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "EMMA"
+     "word": "1D",
+     "guess": "PEACH"
     },
     {
-     "word": "3A",
+     "word": "6A",
      "guess": ""
-    },
-    {
-     "word": "4D",
-     "guess": "PATHE"
-    },
-    {
-     "word": "6D",
-     "guess": "YEMEN"
-    },
-    {
-     "word": "2A",
-     "guess": "AUBURN"
     },
     {
      "word": "7A",
-     "guess": "SENATE"
+     "guess": "BABCO"
     },
     {
-     "word": "8A",
-     "guess": "HAVANA"
-    },
-    {
-     "word": "1D",
-     "guess": "HOLIDAY"
+     "word": "3D",
+     "guess": "SABANE"
     },
     {
      "word": "4D",
-     "guess": "ODEON"
-    },
-    {
-     "word": "5D",
-     "guess": "SANA"
-    },
-    {
-     "word": "3A",
-     "guess": ""
-    },
-    {
-     "word": "2A",
-     "guess": "BAYLOR"
-    },
-    {
-     "word": "3A",
-     "guess": "BOXIE"
+     "guess": "FRIDAY"
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 1
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "JUAN"
+     "word": "1D",
+     "guess": "PEACH"
     },
     {
-     "word": "3A",
-     "guess": "KOBIS"
-    },
-    {
-     "word": "4D",
+     "word": "6A",
      "guess": ""
-    },
-    {
-     "word": "6D",
-     "guess": "YEMEN"
-    },
-    {
-     "word": "2A",
-     "guess": "AUBURN"
     },
     {
      "word": "7A",
-     "guess": "SENATE"
+     "guess": "STAFF"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "FRIDAY"
+    },
+    {
+     "word": "5D",
+     "guess": "SERBIA"
     },
     {
      "word": "8A",
-     "guess": "HAVANA"
-    },
-    {
-     "word": "1D",
-     "guess": "HOLIDAY"
-    },
-    {
-     "word": "4D",
-     "guess": ""
-    },
-    {
-     "word": "5D",
      "guess": ""
     },
     {
@@ -126,122 +86,116 @@
      "guess": ""
     },
     {
-     "word": "4D",
+     "word": "6A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "8A",
      "guess": ""
     },
     {
      "word": "2A",
      "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "STAFF"
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 2
   }
  ],
  "diagnosis": {
   "words": [
    {
     "id": "1D",
-    "answer": "HOLIDAY",
-    "topic": "entertainment",
-    "length": 7,
-    "clue": "Cinemas reported record domestic and global revenues during this festive winter frame",
+    "answer": "PEACH",
+    "topic": "sports",
+    "length": 5,
+    "clue": "The postseason quarterfinal game hosted at this specific southern fruit bowl",
     "solved_by": [
+     "sports_fan",
      "entertainment_fan",
      "current_affairs_fan"
     ]
    },
    {
     "id": "2A",
-    "answer": "MIZZOU",
-    "topic": "sports",
-    "length": 6,
-    "clue": "College gridiron program hired a former rival head coach as defensive coordinator",
+    "answer": "THEATRES",
+    "topic": "entertainment",
+    "length": 8,
+    "clue": "Major cinema chain reporting over six million holiday admissions and record revenue",
     "solved_by": []
    },
    {
-    "id": "3A",
-    "answer": "KOBIS",
-    "topic": "entertainment",
-    "length": 5,
-    "clue": "Ticketing service tracking ticket sales across theaters in an Asian peninsula",
-    "solved_by": [
-     "current_affairs_fan"
-    ]
+    "id": "3D",
+    "answer": "STOOPS",
+    "topic": "sports",
+    "length": 6,
+    "clue": "Former southeastern program leader hired as the new defensive coordinator for the tigers",
+    "solved_by": []
    },
    {
     "id": "4D",
-    "answer": "ODEON",
+    "answer": "BOXING",
     "topic": "entertainment",
-    "length": 5,
-    "clue": "European cinema chain welcoming millions of ticket buyers alongside its domestic parent",
-    "solved_by": [
-     "entertainment_fan"
-    ]
-   },
-   {
-    "id": "5D",
-    "answer": "BRIA",
-    "topic": "sports",
-    "length": 4,
-    "clue": "New Mexico State welcomed this person to lead on-campus recruiting support",
+    "length": 6,
+    "clue": "Holiday week day following Christmas that brought record-breaking box office figures",
     "solved_by": []
    },
    {
-    "id": "6D",
-    "answer": "YEMEN",
+    "id": "5D",
+    "answer": "SERBIA",
     "topic": "current_affairs",
-    "length": 5,
-    "clue": "Saudi Arabia intercepted hostile drones launched from this neighboring southern nation",
+    "length": 6,
+    "clue": "Student activists in this Balkan nation declared a major electoral triumph",
     "solved_by": [
-     "entertainment_fan",
      "current_affairs_fan"
     ]
+   },
+   {
+    "id": "6A",
+    "answer": "MOCHA",
+    "topic": "current_affairs",
+    "length": 5,
+    "clue": "A dozen individuals were wounded by a regional coalition strike in this port city",
+    "solved_by": []
    },
    {
     "id": "7A",
-    "answer": "SENATE",
-    "topic": "current_affairs",
-    "length": 6,
-    "clue": "Authorities accused dozens of individuals of colluding to rig this legislative body election",
-    "solved_by": [
-     "entertainment_fan",
-     "current_affairs_fan"
-    ]
+    "answer": "VIGIL",
+    "topic": "sports",
+    "length": 5,
+    "clue": "The newly appointed collegiate gridiron coach added four members to his support staff",
+    "solved_by": []
    },
    {
     "id": "8A",
-    "answer": "HAVANA",
-    "topic": "current_affairs",
-    "length": 6,
-    "clue": "The United States launched an attack on a harbor in this Caribbean capital",
-    "solved_by": [
-     "entertainment_fan",
-     "current_affairs_fan"
-    ]
+    "answer": "GATEWAY",
+    "topic": "entertainment",
+    "length": 7,
+    "clue": "Box office data for the blockbuster superhero sequel was supplied by this analytics firm",
+    "solved_by": []
    }
   ],
   "solved": {
-   "sports_fan": 0,
-   "entertainment_fan": 5,
-   "current_affairs_fan": 5
+   "sports_fan": 1,
+   "entertainment_fan": 1,
+   "current_affairs_fan": 2
   },
   "by_id": {
    "1D": {
     "id": "1D",
     "direction": "down",
     "row": 1,
-    "col": 7,
-    "answer": "HOLIDAY",
-    "clue": "Cinemas reported record domestic and global revenues during this festive winter frame",
-    "topic": "entertainment",
+    "col": 4,
+    "answer": "PEACH",
+    "clue": "The postseason quarterfinal game hosted at this specific southern fruit bowl",
+    "topic": "sports",
     "source": {
-     "title": "Box Office Christmas: AMC Theatres Had 6.2M+ Admissions, Record Revenue",
-     "url": "https://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/",
+     "title": "BYU Football Game Week 2026 \u2014 CFP Quarterfinal: BYU vs. Georgia",
+     "url": "https://byucougars.com/news/2026/12/28/byu-football-game-week-2026-cfp-quarterfinal-byu-vs-georgia",
      "published_date": "2026-12-28"
     }
    },
@@ -249,37 +203,9 @@
     "id": "2A",
     "direction": "across",
     "row": 2,
-    "col": 3,
-    "answer": "MIZZOU",
-    "clue": "College gridiron program hired a former rival head coach as defensive coordinator",
-    "topic": "sports",
-    "source": {
-     "title": "Football Hires Mark Stoops as Defensive Coordinator",
-     "url": "https://mutigers.com/news/2026/12/28/mizzou-football-hires-mark-stoops-as-defensive-coordinator",
-     "published_date": "2026-12-28"
-    }
-   },
-   "3A": {
-    "id": "3A",
-    "direction": "across",
-    "row": 4,
-    "col": 4,
-    "answer": "KOBIS",
-    "clue": "Ticketing service tracking ticket sales across theaters in an Asian peninsula",
-    "topic": "entertainment",
-    "source": {
-     "title": "Korea Box Office: \u2018Avengers: Doomsday\u2019 Retains Lead Over Christmas Weekend as \u2018Dune: Part Three\u2019 Rises",
-     "url": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
-     "published_date": "2026-12-28"
-    }
-   },
-   "4D": {
-    "id": "4D",
-    "direction": "down",
-    "row": 4,
-    "col": 5,
-    "answer": "ODEON",
-    "clue": "European cinema chain welcoming millions of ticket buyers alongside its domestic parent",
+    "col": 2,
+    "answer": "THEATRES",
+    "clue": "Major cinema chain reporting over six million holiday admissions and record revenue",
     "topic": "entertainment",
     "source": {
      "title": "Box Office Christmas: AMC Theatres Had 6.2M+ Admissions, Record Revenue",
@@ -287,27 +213,55 @@
      "published_date": "2026-12-28"
     }
    },
-   "5D": {
-    "id": "5D",
+   "3D": {
+    "id": "3D",
     "direction": "down",
-    "row": 5,
-    "col": 2,
-    "answer": "BRIA",
-    "clue": "New Mexico State welcomed this person to lead on-campus recruiting support",
+    "row": 2,
+    "col": 9,
+    "answer": "STOOPS",
+    "clue": "Former southeastern program leader hired as the new defensive coordinator for the tigers",
     "topic": "sports",
     "source": {
-     "title": "NM State Football Announces Four Additions to Support Staff",
-     "url": "https://nmstatesports.com/news/2026/12/28/nm-state-football-announces-four-additions-to-support-staff.aspx",
+     "title": "Football Hires Mark Stoops as Defensive Coordinator",
+     "url": "https://mutigers.com/news/2026/12/28/mizzou-football-hires-mark-stoops-as-defensive-coordinator",
      "published_date": "2026-12-28"
     }
    },
-   "6D": {
-    "id": "6D",
+   "4D": {
+    "id": "4D",
     "direction": "down",
+    "row": 4,
+    "col": 2,
+    "answer": "BOXING",
+    "clue": "Holiday week day following Christmas that brought record-breaking box office figures",
+    "topic": "entertainment",
+    "source": {
+     "title": "AMC Theatres Touts Record-Breaking Xmas Box Office Frame",
+     "url": "https://www.hollywoodreporter.com/business/business-news/dunesday-amc-theatres-record-breaking-1236786362/",
+     "published_date": "2026-12-28"
+    }
+   },
+   "5D": {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 7,
+    "answer": "SERBIA",
+    "clue": "Student activists in this Balkan nation declared a major electoral triumph",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.com/news/articles/cw2447qzr0vro",
+     "published_date": "2026-12-28"
+    }
+   },
+   "6A": {
+    "id": "6A",
+    "direction": "across",
     "row": 5,
-    "col": 9,
-    "answer": "YEMEN",
-    "clue": "Saudi Arabia intercepted hostile drones launched from this neighboring southern nation",
+    "col": 1,
+    "answer": "MOCHA",
+    "clue": "A dozen individuals were wounded by a regional coalition strike in this port city",
     "topic": "current_affairs",
     "source": {
      "title": "Trump\u2019s immigration agenda faces a Supreme Court showdown in 2027",
@@ -318,28 +272,28 @@
    "7A": {
     "id": "7A",
     "direction": "across",
-    "row": 6,
-    "col": 4,
-    "answer": "SENATE",
-    "clue": "Authorities accused dozens of individuals of colluding to rig this legislative body election",
-    "topic": "current_affairs",
+    "row": 7,
+    "col": 1,
+    "answer": "VIGIL",
+    "clue": "The newly appointed collegiate gridiron coach added four members to his support staff",
+    "topic": "sports",
     "source": {
-     "title": "Thailand\u2019s Supreme Court suspends 25 senators in alleged vote-rigging case",
-     "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
+     "title": "NM State Football Announces Four Additions to Support Staff",
+     "url": "https://nmstatesports.com/news/2026/12/28/nm-state-football-announces-four-additions-to-support-staff.aspx",
      "published_date": "2026-12-28"
     }
    },
    "8A": {
     "id": "8A",
     "direction": "across",
-    "row": 8,
-    "col": 1,
-    "answer": "HAVANA",
-    "clue": "The United States launched an attack on a harbor in this Caribbean capital",
-    "topic": "current_affairs",
+    "row": 9,
+    "col": 2,
+    "answer": "GATEWAY",
+    "clue": "Box office data for the blockbuster superhero sequel was supplied by this analytics firm",
+    "topic": "entertainment",
     "source": {
-     "title": "Trump\u2019s immigration agenda faces a Supreme Court showdown in 2027",
-     "url": "https://www.nbcnews.com/politics/supreme-court/trumps-immigration-agenda-faces-supreme-court-showdown-2027-rcna612048",
+     "title": "China Box Office: \u2018Avengers: Doomsday\u2019 Nears $150 Million in Second Frame",
+     "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
      "published_date": "2026-12-28"
     }
    }

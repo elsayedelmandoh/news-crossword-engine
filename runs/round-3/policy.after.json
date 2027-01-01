@@ -2,9 +2,9 @@
  "version": 4,
  "answer_obscurity": {
   "prominence": "headline",
-  "min_articles": 1
+  "min_articles": 2
  },
- "max_word_length": 7,
+ "max_word_length": 9,
  "desk_mix": {
   "sports": [
    2,
@@ -20,6 +20,6 @@
   ]
  },
  "clue_style": "direct",
- "crossing_density": "medium",
+ "crossing_density": "high",
  "persona_floor": 2
 }
