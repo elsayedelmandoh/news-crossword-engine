@@ -24,13 +24,21 @@ Two agents and a loop. A creator turns one day of news into a 9x9 crossword with
 - **GDELT for the dated article search.** Built, measured, dropped: one request every five seconds pushed a single day's intake past two minutes.
 - **A heuristic dictionary solver as the player.** Cheap and reproducible, but it has no reading habit to model, so the creator would be tuning against a dictionary rather than against a reader.
 
+<!-- BEGIN:generated -->
+
 ## What the creator learned
 
-<!-- filled from runs/improvement_log.json after the five rounds -->
+| Round | News date | Sports | Entertainment | Current affairs | Changed |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-26 | 8 | 8 | 8 | crossing_density -> medium; max_word_length -> 7 |
+
+- Round 1: Left clue_style as oblique and answer_obscurity prominence as body because they are already set to the hardest available settings.
 
 ## Did it improve?
 
-<!-- filled from puzzles/summary.json: final policy against the control arm on the same three days -->
+(final run not done yet)
+
+<!-- END:generated -->
 
 ## Where my player is unlike a real person
 
