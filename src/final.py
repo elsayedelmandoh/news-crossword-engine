@@ -79,6 +79,6 @@ if __name__ == "__main__":
     summary = {"final": run_final(dates, policy, out_dir=args.out)}
     if args.control_policy:
         summary["control"] = control(dates, config.load(args.control_policy))
-    with open(os.path.join(args.out, "summary.json"), "w", encoding="utf-8") as handle:
+    with open(os.path.join("runs", "final_summary.json"), "w", encoding="utf-8") as handle:
         json.dump(summary, handle, indent=1)
     print(json.dumps(summary, indent=1))
