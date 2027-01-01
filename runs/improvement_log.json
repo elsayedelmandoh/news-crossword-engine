@@ -1,0 +1,214 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "news_date": "2026-12-26",
+   "solved": {
+    "sports_fan": 0,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 6
+   },
+   "target": [
+    5,
+    6
+   ],
+   "changes": [
+    {
+     "knob": "answer_obscurity.prominence",
+     "from": "body",
+     "to": "headline"
+    },
+    {
+     "knob": "clue_style",
+     "from": "oblique",
+     "to": "direct"
+    },
+    {
+     "knob": "version",
+     "from": 1,
+     "to": 2
+    }
+   ],
+   "proposed": [
+    {
+     "knob": "answer_obscurity.prominence",
+     "to": "headline",
+     "why": "The sports fan scored 0 because current sports terms in the body were too obscure, so shifting prominence to headline will make sports answers more recognizable."
+    },
+    {
+     "knob": "clue_style",
+     "to": "direct",
+     "why": "Oblique clues completely locked out the sports fan while keeping entertainment and current affairs at the ceiling."
+    }
+   ],
+   "notes": "I deliberately left the desk mix alone to keep the balanced distribution across topics."
+  },
+  {
+   "round": 2,
+   "news_date": "2026-12-27",
+   "solved": {
+    "sports_fan": 2,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 5
+   },
+   "target": [
+    5,
+    6
+   ],
+   "changes": [
+    {
+     "knob": "answer_obscurity.min_articles",
+     "from": 1,
+     "to": 2
+    },
+    {
+     "knob": "clue_style",
+     "from": "direct",
+     "to": "mixed"
+    },
+    {
+     "knob": "version",
+     "from": 2,
+     "to": 3
+    }
+   ],
+   "proposed": [
+    {
+     "knob": "answer_obscurity.min_articles",
+     "to": 2,
+     "why": "Increase minimum article threshold to make terms slightly more mainstream and help the struggling sports fan persona reach the 5-word target."
+    },
+    {
+     "knob": "clue_style",
+     "to": "mixed",
+     "why": "Introduce mixed clues to slightly balance the difficulty so that overly obscure entries like SAICIC are more accessible."
+    }
+   ],
+   "notes": "I kept the desk mix balanced while adjusting clue style and article requirements to boost overall solve rates for the sports fan."
+  },
+  {
+   "round": 3,
+   "news_date": "2026-12-28",
+   "solved": {
+    "sports_fan": 1,
+    "entertainment_fan": 1,
+    "current_affairs_fan": 2
+   },
+   "target": [
+    5,
+    6
+   ],
+   "changes": [
+    {
+     "knob": "clue_style",
+     "from": "mixed",
+     "to": "direct"
+    },
+    {
+     "knob": "version",
+     "from": 3,
+     "to": 4
+    }
+   ],
+   "proposed": [
+    {
+     "knob": "clue_style",
+     "to": "direct",
+     "why": "The current mixed and oblique clues proved far too difficult, resulting in a severe under-solve rate across all personas."
+    },
+    {
+     "knob": "answer_obscurity.prominence",
+     "to": "headline",
+     "why": "Maintaining headline prominence ensures answers are easier to recognize for all personas, raising the solved counts toward the 5-6 target."
+    }
+   ],
+   "notes": "I left the desk mix and crossing density alone to keep the grid structure stable while we fix the overly obscure clue difficulty."
+  },
+  {
+   "round": 4,
+   "news_date": "2026-12-29",
+   "solved": {
+    "sports_fan": 3,
+    "entertainment_fan": 3,
+    "current_affairs_fan": 3
+   },
+   "target": [
+    5,
+    6
+   ],
+   "changes": [
+    {
+     "knob": "answer_obscurity.min_articles",
+     "from": 2,
+     "to": 1
+    },
+    {
+     "knob": "clue_style",
+     "from": "direct",
+     "to": "mixed"
+    },
+    {
+     "knob": "version",
+     "from": 4,
+     "to": 5
+    }
+   ],
+   "proposed": [
+    {
+     "knob": "clue_style",
+     "to": "mixed",
+     "why": "Current direct style made three general words too easy for all personas, while topic-specific clues were too obscure and missed entirely."
+    },
+    {
+     "knob": "answer_obscurity.min_articles",
+     "to": 1,
+     "why": "Lowering minimum required articles slightly will make the niche topic answers more accessible to meet the 5-6 solved target."
+    }
+   ],
+   "notes": "I left max_word_length untouched at 9 as the grid size and constraints are appropriate for the current puzzle structure."
+  },
+  {
+   "round": 5,
+   "news_date": "2026-12-30",
+   "solved": {
+    "sports_fan": 1,
+    "entertainment_fan": 1,
+    "current_affairs_fan": 4
+   },
+   "target": [
+    5,
+    6
+   ],
+   "changes": [
+    {
+     "knob": "answer_obscurity.min_articles",
+     "from": 1,
+     "to": 2
+    },
+    {
+     "knob": "clue_style",
+     "from": "mixed",
+     "to": "direct"
+    },
+    {
+     "knob": "version",
+     "from": 5,
+     "to": 6
+    }
+   ],
+   "proposed": [
+    {
+     "knob": "answer_obscurity.min_articles",
+     "to": 2,
+     "why": "Increase minimum article count to make correct answers slightly more mainstream and easier to uncover for struggling personas."
+    },
+    {
+     "knob": "clue_style",
+     "to": "direct",
+     "why": "Switching to direct clues will help lift the solving rate for sports and entertainment fans who stalled on cryptic phrasing."
+    }
+   ],
+   "notes": "Left crossing density alone as the grid layout was functionally sound despite the low solver counts."
+  }
+ ]
+}
