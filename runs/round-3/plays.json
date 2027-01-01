@@ -1,0 +1,348 @@
+{
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 0
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "EMMA"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "PATHE"
+    },
+    {
+     "word": "6D",
+     "guess": "YEMEN"
+    },
+    {
+     "word": "2A",
+     "guess": "AUBURN"
+    },
+    {
+     "word": "7A",
+     "guess": "SENATE"
+    },
+    {
+     "word": "8A",
+     "guess": "HAVANA"
+    },
+    {
+     "word": "1D",
+     "guess": "HOLIDAY"
+    },
+    {
+     "word": "4D",
+     "guess": "ODEON"
+    },
+    {
+     "word": "5D",
+     "guess": "SANA"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": "BAYLOR"
+    },
+    {
+     "word": "3A",
+     "guess": "BOXIE"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "JUAN"
+    },
+    {
+     "word": "3A",
+     "guess": "KOBIS"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "YEMEN"
+    },
+    {
+     "word": "2A",
+     "guess": "AUBURN"
+    },
+    {
+     "word": "7A",
+     "guess": "SENATE"
+    },
+    {
+     "word": "8A",
+     "guess": "HAVANA"
+    },
+    {
+     "word": "1D",
+     "guess": "HOLIDAY"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  }
+ ],
+ "diagnosis": {
+  "words": [
+   {
+    "id": "1D",
+    "answer": "HOLIDAY",
+    "topic": "entertainment",
+    "length": 7,
+    "clue": "Cinemas reported record domestic and global revenues during this festive winter frame",
+    "solved_by": [
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "2A",
+    "answer": "MIZZOU",
+    "topic": "sports",
+    "length": 6,
+    "clue": "College gridiron program hired a former rival head coach as defensive coordinator",
+    "solved_by": []
+   },
+   {
+    "id": "3A",
+    "answer": "KOBIS",
+    "topic": "entertainment",
+    "length": 5,
+    "clue": "Ticketing service tracking ticket sales across theaters in an Asian peninsula",
+    "solved_by": [
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "4D",
+    "answer": "ODEON",
+    "topic": "entertainment",
+    "length": 5,
+    "clue": "European cinema chain welcoming millions of ticket buyers alongside its domestic parent",
+    "solved_by": [
+     "entertainment_fan"
+    ]
+   },
+   {
+    "id": "5D",
+    "answer": "BRIA",
+    "topic": "sports",
+    "length": 4,
+    "clue": "New Mexico State welcomed this person to lead on-campus recruiting support",
+    "solved_by": []
+   },
+   {
+    "id": "6D",
+    "answer": "YEMEN",
+    "topic": "current_affairs",
+    "length": 5,
+    "clue": "Saudi Arabia intercepted hostile drones launched from this neighboring southern nation",
+    "solved_by": [
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "7A",
+    "answer": "SENATE",
+    "topic": "current_affairs",
+    "length": 6,
+    "clue": "Authorities accused dozens of individuals of colluding to rig this legislative body election",
+    "solved_by": [
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "8A",
+    "answer": "HAVANA",
+    "topic": "current_affairs",
+    "length": 6,
+    "clue": "The United States launched an attack on a harbor in this Caribbean capital",
+    "solved_by": [
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   }
+  ],
+  "solved": {
+   "sports_fan": 0,
+   "entertainment_fan": 5,
+   "current_affairs_fan": 5
+  },
+  "by_id": {
+   "1D": {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "HOLIDAY",
+    "clue": "Cinemas reported record domestic and global revenues during this festive winter frame",
+    "topic": "entertainment",
+    "source": {
+     "title": "Box Office Christmas: AMC Theatres Had 6.2M+ Admissions, Record Revenue",
+     "url": "https://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/",
+     "published_date": "2026-12-28"
+    }
+   },
+   "2A": {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 3,
+    "answer": "MIZZOU",
+    "clue": "College gridiron program hired a former rival head coach as defensive coordinator",
+    "topic": "sports",
+    "source": {
+     "title": "Football Hires Mark Stoops as Defensive Coordinator",
+     "url": "https://mutigers.com/news/2026/12/28/mizzou-football-hires-mark-stoops-as-defensive-coordinator",
+     "published_date": "2026-12-28"
+    }
+   },
+   "3A": {
+    "id": "3A",
+    "direction": "across",
+    "row": 4,
+    "col": 4,
+    "answer": "KOBIS",
+    "clue": "Ticketing service tracking ticket sales across theaters in an Asian peninsula",
+    "topic": "entertainment",
+    "source": {
+     "title": "Korea Box Office: \u2018Avengers: Doomsday\u2019 Retains Lead Over Christmas Weekend as \u2018Dune: Part Three\u2019 Rises",
+     "url": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
+     "published_date": "2026-12-28"
+    }
+   },
+   "4D": {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 5,
+    "answer": "ODEON",
+    "clue": "European cinema chain welcoming millions of ticket buyers alongside its domestic parent",
+    "topic": "entertainment",
+    "source": {
+     "title": "Box Office Christmas: AMC Theatres Had 6.2M+ Admissions, Record Revenue",
+     "url": "https://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/",
+     "published_date": "2026-12-28"
+    }
+   },
+   "5D": {
+    "id": "5D",
+    "direction": "down",
+    "row": 5,
+    "col": 2,
+    "answer": "BRIA",
+    "clue": "New Mexico State welcomed this person to lead on-campus recruiting support",
+    "topic": "sports",
+    "source": {
+     "title": "NM State Football Announces Four Additions to Support Staff",
+     "url": "https://nmstatesports.com/news/2026/12/28/nm-state-football-announces-four-additions-to-support-staff.aspx",
+     "published_date": "2026-12-28"
+    }
+   },
+   "6D": {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 9,
+    "answer": "YEMEN",
+    "clue": "Saudi Arabia intercepted hostile drones launched from this neighboring southern nation",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Trump\u2019s immigration agenda faces a Supreme Court showdown in 2027",
+     "url": "https://www.nbcnews.com/politics/supreme-court/trumps-immigration-agenda-faces-supreme-court-showdown-2027-rcna612048",
+     "published_date": "2026-12-28"
+    }
+   },
+   "7A": {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 4,
+    "answer": "SENATE",
+    "clue": "Authorities accused dozens of individuals of colluding to rig this legislative body election",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Thailand\u2019s Supreme Court suspends 25 senators in alleged vote-rigging case",
+     "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
+     "published_date": "2026-12-28"
+    }
+   },
+   "8A": {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "HAVANA",
+    "clue": "The United States launched an attack on a harbor in this Caribbean capital",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Trump\u2019s immigration agenda faces a Supreme Court showdown in 2027",
+     "url": "https://www.nbcnews.com/politics/supreme-court/trumps-immigration-agenda-faces-supreme-court-showdown-2027-rcna612048",
+     "published_date": "2026-12-28"
+    }
+   }
+  }
+ }
+}
