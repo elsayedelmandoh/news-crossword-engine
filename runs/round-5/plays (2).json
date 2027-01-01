@@ -1,0 +1,350 @@
+{
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "IOWA"
+    },
+    {
+     "word": "4D",
+     "guess": "HOROR"
+    },
+    {
+     "word": "6D",
+     "guess": "SUDAN"
+    },
+    {
+     "word": "7A",
+     "guess": "TIGRS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "MUSCIAN"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "IOWA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "SUDAN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "MUSIKER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "IOWA"
+    },
+    {
+     "word": "4D",
+     "guess": "HOROR"
+    },
+    {
+     "word": "6D",
+     "guess": "SUDAN"
+    },
+    {
+     "word": "7A",
+     "guess": "TIGRS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "MUSCIAN"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "BLOCKBUZ"
+    },
+    {
+     "word": "5A",
+     "guess": "RUSSIA"
+    },
+    {
+     "word": "8A",
+     "guess": "NIGERIA"
+    },
+    {
+     "word": "2D",
+     "guess": "IOWA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "TIGER"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "IOWA"
+    },
+    {
+     "word": "3A",
+     "guess": "DRAMATUR"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  }
+ ],
+ "diagnosis": {
+  "words": [
+   {
+    "id": "1D",
+    "answer": "CELLIST",
+    "topic": "entertainment",
+    "length": 7,
+    "clue": "Musician battling an existential crisis after returning to Los Angeles in an arthouse film",
+    "solved_by": []
+   },
+   {
+    "id": "2D",
+    "answer": "UTAH",
+    "topic": "sports",
+    "length": 4,
+    "clue": "State represented by one of the four unexpected teams reaching the football quarterfinals",
+    "solved_by": []
+   },
+   {
+    "id": "3A",
+    "answer": "BEHEMOTH",
+    "topic": "entertainment",
+    "length": 8,
+    "clue": "Arthouse film starring a famous actor who recently fired back at online box office trolls",
+    "solved_by": []
+   },
+   {
+    "id": "4D",
+    "answer": "DRAMA",
+    "topic": "entertainment",
+    "length": 5,
+    "clue": "Movie genre that caused its leading star to clap back against online box office critics",
+    "solved_by": []
+   },
+   {
+    "id": "5A",
+    "answer": "RUSSIA",
+    "topic": "current_affairs",
+    "length": 6,
+    "clue": "Three hundred and fifty captives were exchanged across a border here",
+    "solved_by": [
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "6D",
+    "answer": "SUDAN",
+    "topic": "current_affairs",
+    "length": 5,
+    "clue": "Troops from eastern Europe allegedly deployed to this African nation",
+    "solved_by": [
+     "sports_fan",
+     "entertainment_fan",
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "7A",
+    "answer": "TIGER",
+    "topic": "sports",
+    "length": 5,
+    "clue": "Canadian football personnel director returned from this feline named team",
+    "solved_by": [
+     "current_affairs_fan"
+    ]
+   },
+   {
+    "id": "8A",
+    "answer": "NIGERIA",
+    "topic": "current_affairs",
+    "length": 7,
+    "clue": "A controversial anti-fraud slogan warning voters emerged in this country",
+    "solved_by": [
+     "current_affairs_fan"
+    ]
+   }
+  ],
+  "solved": {
+   "sports_fan": 1,
+   "entertainment_fan": 1,
+   "current_affairs_fan": 4
+  },
+  "by_id": {
+   "1D": {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "CELLIST",
+    "clue": "Musician battling an existential crisis after returning to Los Angeles in an arthouse film",
+    "topic": "entertainment",
+    "source": {
+     "title": "Pedro Pascal Fires Back at \u2018Haters\u2019 Trolling Him Over Box Office Bomb: \u2018I Haven\u2019t Heard Anything About You, and I Don\u2019t Think I Ever Will\u2019",
+     "url": "https://variety.com/2026/film/news/pedro-pascal-haters-movie-flop-behemoth-doomsday-1236986083/",
+     "published_date": "2026-12-30"
+    }
+   },
+   "2D": {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "UTAH",
+    "clue": "State represented by one of the four unexpected teams reaching the football quarterfinals",
+    "topic": "sports",
+    "source": {
+     "title": "What to watch from the College Football Playoff quarterfinals",
+     "url": "https://www.cnn.com/2026/12/30/sport/college-football-playoff-quarterfinals",
+     "published_date": "2026-12-30"
+    }
+   },
+   "3A": {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 2,
+    "answer": "BEHEMOTH",
+    "clue": "Arthouse film starring a famous actor who recently fired back at online box office trolls",
+    "topic": "entertainment",
+    "source": {
+     "title": "Pedro Pascal Claps Back at Haters Mocking His Recent Box Office Flop",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/pedro-pascal-behemoth-box-office-criticism-1236787514/",
+     "published_date": "2026-12-30"
+    }
+   },
+   "4D": {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "DRAMA",
+    "clue": "Movie genre that caused its leading star to clap back against online box office critics",
+    "topic": "entertainment",
+    "source": {
+     "title": "Pedro Pascal Claps Back at Haters Mocking His Recent Box Office Flop",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/pedro-pascal-behemoth-box-office-criticism-1236787514/",
+     "published_date": "2026-12-30"
+    }
+   },
+   "5A": {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "RUSSIA",
+    "clue": "Three hundred and fifty captives were exchanged across a border here",
+    "topic": "current_affairs",
+    "source": {
+     "title": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support t",
+     "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479",
+     "published_date": "2026-12-30"
+    }
+   },
+   "6D": {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 3,
+    "answer": "SUDAN",
+    "clue": "Troops from eastern Europe allegedly deployed to this African nation",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Fed worries businesses are getting comfortable raising prices",
+     "url": "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes",
+     "published_date": "2026-12-30"
+    }
+   },
+   "7A": {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 5,
+    "answer": "TIGER",
+    "clue": "Canadian football personnel director returned from this feline named team",
+    "topic": "sports",
+    "source": {
+     "title": "Montana Football Names Brock Sunderland Associate AD and General Manager",
+     "url": "https://gogriz.com/news/2026/12/30/montana-football-names-brock-sunderland-associate-ad-and-general-manager",
+     "published_date": "2026-12-30"
+    }
+   },
+   "8A": {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "NIGERIA",
+    "clue": "A controversial anti-fraud slogan warning voters emerged in this country",
+    "topic": "current_affairs",
+    "source": {
+     "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+     "url": "https://www.bbc.com/news/articles/cq999vg4y8lpo",
+     "published_date": "2026-12-30"
+    }
+   }
+  }
+ }
+}
