@@ -1,0 +1,277 @@
+{
+ "puzzle_id": "control-2",
+ "news_date": "2027-01-01",
+ "desk_fallback": null,
+ "grid": [
+  "##PLAYERS",
+  "D#R#F####",
+  "O#I#C#A##",
+  "MISSOURI#",
+  "E#O#N#R##",
+  "S#N###I##",
+  "T##MARVEL",
+  "I#####A##",
+  "C#PAROLE#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "PLAYERS",
+   "clue": "Analysts evaluate standout athletes emerging from postseason college football matchups",
+   "topic": "sports",
+   "source": {
+    "title": "Who are the top players from every bowl game?",
+    "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "PRISON",
+   "clue": "Inmates face rulings on whether they die behind bars without parole",
+   "topic": "current_affairs",
+   "source": {
+    "title": "California Supreme Court rejects Gov. Gavin Newsom's request on death row commutations",
+    "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "AFCON",
+   "clue": "Major continental football tournament scheduled for East Africa during summer",
+   "topic": "sports",
+   "source": {
+    "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+    "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "DOMESTIC",
+   "clue": "National ticket sales data for nonfranchise cinema was analyzed going back to 2000",
+   "topic": "entertainment",
+   "source": {
+    "title": "Box-Office: 2026 Was the Best Year for Non-Franchise Movies Since 2004",
+    "url": "https://www.worldofreel.com/blog/2026/12/31/box-office-2026-was-the-best-year-for-non-franchise-movies-since-2004",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "ARRIVAL",
+   "clue": "Citizens no longer bypass this official digital entry paperwork for visiting that Southeast Asian nation",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale o",
+    "url": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "MISSOURI",
+   "clue": "The winning collegiate football team saw seven players tossed after late game fighting broke out",
+   "topic": "sports",
+   "source": {
+    "title": "Seven ejected as benches clear late in Missouri's Texas Bowl win over Baylor",
+    "url": "https://www.espn.com/college-football/story/_/id/50935462/seven-ejected-missouri-baylor-brawl-texas-bowl",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "MARVEL",
+   "clue": "This massive superhero franchise blockbuster became only the second movie to hit a major box office milestone",
+   "topic": "entertainment",
+   "source": {
+    "title": "Avengers: Doomsday Matches $700M Box Office Record Only 1 Other Movie Has Achieved",
+    "url": "https://www.cbr.com/avengers-doomsday-box-office-record-spider-man-brand-new-day/",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "PAROLE",
+   "clue": "State justices blocked a governor's push to alter sentences involving life behind bars without early release",
+   "topic": "current_affairs",
+   "source": {
+    "title": "California Supreme Court rejects Gov. Gavin Newsom's request on death row commutations",
+    "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+    "published_date": "2027-01-01"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 0
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "AFCON"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "COURTS"
+    },
+    {
+     "word": "1A",
+     "guess": "PLAYERS"
+    },
+    {
+     "word": "4D",
+     "guess": "ARRIVAL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "PAROLE"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "AFCON"
+    },
+    {
+     "word": "1D",
+     "guess": "PAROLE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "COURTS"
+    },
+    {
+     "word": "1A",
+     "guess": "PLAYERS"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "PRISON"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "MARVEL"
+    },
+    {
+     "word": "7A",
+     "guess": "COURTS"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "MISSOURI"
+    },
+    {
+     "word": "4D",
+     "guess": "ARRIVAL"
+    },
+    {
+     "word": "7A",
+     "guess": "PAROLE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}
