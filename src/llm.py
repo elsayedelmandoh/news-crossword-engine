@@ -16,6 +16,8 @@ BASE = os.environ.get("GEMINI_BASE", "https://generativelanguage.googleapis.com/
 MIN_INTERVAL = float(os.environ.get("LLM_MIN_INTERVAL", "1.0"))
 LOG_PATH = os.environ.get("LLM_LOG", "runs/llm_calls.jsonl")
 CACHE_PATH = os.environ.get("LLM_CACHE", "runs/llm_cache.jsonl")
+CACHE_VERSION = os.environ.get("LLM_CACHE_VERSION", "3")
+SKIP_PATH = os.environ.get("LLM_SKIP_PATH", "runs/model_skip.json")
 
 _last_call = [0.0]
 _model_cache = [None]
@@ -68,7 +70,7 @@ def resolve_model():
         _model_cache[0] = explicit
         return explicit
     response = requests.get(
-        f"{BASE}/models", params={"pageSize": 100}, headers={"x-goog-api-key": api_key()}, timeout=60
+        f"{BASE}/models", params={"pageSize": 100}, headers={"x-goog-api-key": api_key()}, timeout=45
     )
     response.raise_for_status()
     names = []
@@ -106,7 +108,7 @@ _cache = {}
 def _cache_key(prompt, purpose, temperature):
     import hashlib
 
-    digest = hashlib.sha256(f"{purpose}\x00{temperature}\x00{prompt}".encode("utf-8")).hexdigest()
+    digest = hashlib.sha256(f"{CACHE_VERSION}\x00{purpose}\x00{temperature}\x00{prompt}".encode("utf-8")).hexdigest()
     return digest
 
 
@@ -135,7 +137,45 @@ def _cache_store(key, value):
         pass
 
 
-def generate(prompt, purpose="general", temperature=0.0, json_mode=True, max_retries=4):
+_dead = {}
+
+
+def _dead_load():
+    """Models that answered 429 for their *daily* cap, so we stop retrying them.
+
+    The free tier caps a flash model at a handful of requests per day; retrying a capped
+    model costs a round trip per call and hides the real cause of a stall. The file keeps
+    that knowledge across runs and expires on its own date stamp.
+    """
+    if _dead:
+        return _dead
+    try:
+        with open(SKIP_PATH, encoding="utf-8") as handle:
+            row = json.load(handle)
+        if row.get("day") == time.strftime("%Y-%m-%d"):
+            _dead.update({name: row.get("reason", "daily cap") for name in row.get("models", [])})
+    except (OSError, ValueError):
+        pass
+    return _dead
+
+
+def _dead_mark(model, reason):
+    dead = _dead_load()
+    dead[model] = reason
+    try:
+        os.makedirs(os.path.dirname(SKIP_PATH) or ".", exist_ok=True)
+        with open(SKIP_PATH, "w", encoding="utf-8") as handle:
+            json.dump({"day": time.strftime("%Y-%m-%d"), "models": list(dead), "reason": reason}, handle)
+    except OSError:
+        pass
+
+
+def daily_capped():
+    """The models skipped today, for a run's log line."""
+    return dict(_dead_load())
+
+
+def generate(prompt, purpose="general", temperature=0.0, json_mode=True, max_retries=4, schema=None):
     """Return the model's text, or parsed JSON when json_mode is on.
 
     Answers are cached by prompt, so re-running a round costs nothing and a retry never
@@ -152,17 +192,23 @@ def generate(prompt, purpose="general", temperature=0.0, json_mode=True, max_ret
     }
     if json_mode:
         payload["generationConfig"]["responseMimeType"] = "application/json"
+    if schema:
+        payload["generationConfig"]["responseSchema"] = schema
     models = [model] + [name for name in model_chain() if name != model]
     started = time.time()
     last_error = None
     attempt = 0
     while attempt < max_retries:
-        model = models[min(attempt, len(models) - 1)]
+        live = [name for name in models if name not in _dead_load()]
+        if not live:
+            last_error = last_error or "every model is at its daily cap"
+            break
+        model = live[0]
         url = f"{BASE}/models/{model}:generateContent"
         _pace()
         try:
             response = requests.post(
-                url, json=payload, headers={"x-goog-api-key": api_key()}, timeout=60
+                url, json=payload, headers={"x-goog-api-key": api_key()}, timeout=45
             )
         except requests.RequestException as error:
             last_error = str(error)
@@ -170,8 +216,15 @@ def generate(prompt, purpose="general", temperature=0.0, json_mode=True, max_ret
             time.sleep(3 * attempt)
             continue
         if response.status_code == 429:
-            last_error = "HTTP 429 (quota)"
+            detail = response.text[:400]
+            if "per day" in detail:
+                _dead_mark(model, "daily cap")
+                last_error = f"HTTP 429 daily cap on {model}"
+                attempt += 1
+                continue
+            last_error = f"HTTP 429 rate limit on {model}"
             attempt += 1
+            time.sleep(20)
             continue
         if response.status_code in (500, 502, 503, 504):
             last_error = f"HTTP {response.status_code}"
@@ -221,4 +274,6 @@ def generate(prompt, purpose="general", temperature=0.0, json_mode=True, max_ret
                 last_error = f"bad json: {error}"
                 attempt += 1
                 continue
+    _log({"purpose": purpose, "model": model, "seconds": round(time.time() - started, 2),
+          "prompt_chars": len(prompt), "ok": False, "error": str(last_error)[:200]})
     raise LLMError(f"{purpose}: {last_error}")

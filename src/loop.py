@@ -16,15 +16,73 @@ from .player import personas, solve
 PERSONA_ORDER = ("sports_fan", "entertainment_fan", "current_affairs_fan")
 
 
-def build_puzzle(date, corpus, policy, puzzle_id, seed=0, attempts=4):
+def _short_desks(pool, policy):
+    """Desks the day barely covered: fewer candidates than two answers each."""
+    short = set()
+    for desk, band in (policy.get("desk_mix") or {}).items():
+        floor = band[0] if isinstance(band, (list, tuple)) else band
+        if sum(1 for entry in pool if entry.get("topic") == desk) < 2 * floor:
+            short.add(desk)
+    return short
+
+
+def _thin(pool, policy):
+    """True when the pool cannot fill a grid and still satisfy the desk floor."""
+    if len(pool) < 24:
+        return True
+    for desk, band in (policy.get("desk_mix") or {}).items():
+        floor = band[0] if isinstance(band, (list, tuple)) else band
+        if sum(1 for entry in pool if entry.get("topic") == desk) < floor + 1:
+            return True
+    return False
+
+
+def build_puzzle(date, corpus, policy, puzzle_id, seed=0, attempts=3):
     """Mine, solve the grid, write the clues, and make sure every word has one."""
-    pool = mine.candidates_single(corpus, policy)
-    if len(pool) < layout.WORD_COUNT:
-        pool = mine.candidates(corpus, policy)
+    # The pool is cached per date: mining is the slowest call and a cut-off run must not pay twice.
+    pool_path = os.path.join("data", "pools", f"{date.isoformat()}.json")
+    pool = []
+    if os.path.exists(pool_path):
+        with open(pool_path, encoding="utf-8") as handle:
+            pool = json.load(handle)
+        print(f"  pool from cache: {len(pool)}", flush=True)
+    # Eight words plus slack for the desk constraint: a pool of eight cannot satisfy it.
+    if not pool:
+        pool = mine.candidates_single(corpus, policy)
+    for _ in range(3):
+        if not _thin(pool, policy):
+            break
+        print(f"  topping up mining (pool {len(pool)})", flush=True)
+        extra = mine.candidates_single(corpus, policy, count=32, more=True, taken=[p["word"] for p in pool])
+        fresh = [c for c in extra if c["word"] not in {p["word"] for p in pool}]
+        if not fresh:
+            break
+        pool = pool + fresh
     if len(pool) < layout.WORD_COUNT:
         raise RuntimeError(f"{date}: only {len(pool)} candidates")
-    for attempt in range(attempts):
-        found = layout.solve(pool, policy, seed=seed + attempt)
+    os.makedirs(os.path.dirname(pool_path), exist_ok=True)
+    with open(pool_path, "w", encoding="utf-8") as handle:
+        json.dump(pool, handle, indent=1)
+    working = policy
+    if _thin(pool, policy):
+        # A thin day cannot satisfy the desk floor; relax it rather than ship nothing.
+        working = config.clamp({**policy, "desk_mix": {d: [1, 3] for d in config.DESKS}})
+    fallback = None
+    for attempt in range(attempts * 2):
+        if attempt == attempts:
+            short = _short_desks(pool, policy)
+            if not short or working is not policy:
+                break
+            # The day only had a couple of words from one desk. Lower that desk's floor
+            # instead of dropping the day, and say so in the round's notes.
+            mix = {desk: list(band) for desk, band in policy["desk_mix"].items()}
+            for desk in short:
+                mix[desk] = [1, mix[desk][1]]
+            working = config.clamp({**policy, "desk_mix": mix})
+            fallback = {desk: mix[desk] for desk in short}
+            print(f"  thin desk {sorted(short)}, floor lowered to 1 for this day", flush=True)
+        print(f"  solving (pool {len(pool)}, attempt {attempt + 1})", flush=True)
+        found = layout.solve(pool, working, seed=seed + attempt, seconds=14)
         if not found:
             continue
         grid, placements = found
@@ -40,7 +98,8 @@ def build_puzzle(date, corpus, policy, puzzle_id, seed=0, attempts=4):
                     "source": entry.get("source", {}),
                 }
             )
-        clues = clue.write(placed, policy, date)
+        print("  writing clues", flush=True)
+        clues = clue.write(placed, working, date)
         if len(clues) < layout.WORD_COUNT:
             missing = {word["answer"] for word in words if word["answer"] not in clues}
             print(f"  {date}: {len(missing)} words without a usable clue, re-solving without them")
@@ -51,6 +110,7 @@ def build_puzzle(date, corpus, policy, puzzle_id, seed=0, attempts=4):
         return {
             "puzzle_id": puzzle_id,
             "news_date": date.isoformat(),
+            "desk_fallback": fallback,
             "grid": ["".join(row) for row in grid],
             "words": [
                 {
@@ -71,7 +131,8 @@ def build_puzzle(date, corpus, policy, puzzle_id, seed=0, attempts=4):
 
 
 def play_all(puzzle, corpus):
-    return [solve.play(puzzle, corpus, persona) for persona in PERSONA_ORDER]
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        return list(pool.map(lambda persona: solve.play(puzzle, corpus, persona), PERSONA_ORDER))
 
 
 def run(dates, out_dir="runs", start_policy=None, label="round", first_round=1, save_puzzles=True):
@@ -134,6 +195,11 @@ def run(dates, out_dir="runs", start_policy=None, label="round", first_round=1, 
             "proposed": result["proposed"],
             "notes": result["notes"],
         }
+        if puzzle.get("desk_fallback"):
+            entry["notes"] = (
+                f"The day only carried a couple of words from {', '.join(sorted(puzzle['desk_fallback']))}, "
+                "so that desk's floor was lowered to one for this puzzle. " + entry["notes"]
+            )
         with open(os.path.join(round_dir, "entry.json"), "w", encoding="utf-8") as handle:
             json.dump(entry, handle, indent=1)
         log["rounds"].append(entry)

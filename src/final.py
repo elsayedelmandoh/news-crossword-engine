@@ -19,12 +19,20 @@ def run_final(dates, policy, out_dir="puzzles", label="final"):
     results = []
     for number, date in enumerate(dates, 1):
         print(f"[{label} {number}] {date}")
+        path = os.path.join(out_dir, f"final-{number}.json")
+        if os.path.exists(path):
+            # Resumable: a run cut off by a call limit continues with the next day.
+            with open(path, encoding="utf-8") as handle:
+                puzzle = json.load(handle)
+            solved = {play["persona"]: play["words_solved"] for play in puzzle["plays"]}
+            results.append({"puzzle": path, "news_date": date.isoformat(), "solved": solved})
+            print(f"  {path} already built, solved {solved}")
+            continue
         corpus = intake.fetch_day(date)
         puzzle, placed = build_puzzle(date, corpus, policy, puzzle_id=f"final-{number}")
         plays = play_all(puzzle, corpus)
         puzzle["plays"] = plays
         validate.require_valid(puzzle, label=f"{label}-{number}")
-        path = os.path.join(out_dir, f"final-{number}.json")
         with open(path, "w", encoding="utf-8") as handle:
             json.dump(puzzle, handle, indent=1)
         solved = {play["persona"]: play["words_solved"] for play in plays}
@@ -38,12 +46,19 @@ def control(dates, policy, out_dir=CONTROL_DIR):
     results = []
     for number, date in enumerate(dates, 1):
         print(f"[control {number}] {date}")
+        path = os.path.join(out_dir, f"control-{number}.json")
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as handle:
+                puzzle = json.load(handle)
+            solved = {play["persona"]: play["words_solved"] for play in puzzle["plays"]}
+            results.append({"puzzle": path, "news_date": date.isoformat(), "solved": solved})
+            print(f"  {path} already built, solved {solved}")
+            continue
         corpus = intake.fetch_day(date)
         puzzle, placed = build_puzzle(date, corpus, policy, puzzle_id=f"control-{number}", seed=100 + number)
         plays = play_all(puzzle, corpus)
         puzzle["plays"] = plays
         validate.require_valid(puzzle, label=f"control-{number}")
-        path = os.path.join(out_dir, f"control-{number}.json")
         with open(path, "w", encoding="utf-8") as handle:
             json.dump(puzzle, handle, indent=1)
         solved = {play["persona"]: play["words_solved"] for play in plays}
