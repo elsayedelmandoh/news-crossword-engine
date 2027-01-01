@@ -1,0 +1,43 @@
+{
+ "round": 1,
+ "news_date": "2026-12-26",
+ "solved": {
+  "sports_fan": 0,
+  "entertainment_fan": 6,
+  "current_affairs_fan": 6
+ },
+ "target": [
+  5,
+  6
+ ],
+ "changes": [
+  {
+   "knob": "answer_obscurity.prominence",
+   "from": "body",
+   "to": "headline"
+  },
+  {
+   "knob": "clue_style",
+   "from": "oblique",
+   "to": "direct"
+  },
+  {
+   "knob": "version",
+   "from": 1,
+   "to": 2
+  }
+ ],
+ "proposed": [
+  {
+   "knob": "answer_obscurity.prominence",
+   "to": "headline",
+   "why": "The sports fan scored 0 because current sports terms in the body were too obscure, so shifting prominence to headline will make sports answers more recognizable."
+  },
+  {
+   "knob": "clue_style",
+   "to": "direct",
+   "why": "Oblique clues completely locked out the sports fan while keeping entertainment and current affairs at the ceiling."
+  }
+ ],
+ "notes": "I deliberately left the desk mix alone to keep the balanced distribution across topics."
+}
