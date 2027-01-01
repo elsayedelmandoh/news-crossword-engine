@@ -1,0 +1,43 @@
+{
+ "round": 3,
+ "news_date": "2026-12-28",
+ "solved": {
+  "sports_fan": 0,
+  "entertainment_fan": 5,
+  "current_affairs_fan": 5
+ },
+ "target": [
+  5,
+  6
+ ],
+ "changes": [
+  {
+   "knob": "answer_obscurity.prominence",
+   "from": "body",
+   "to": "headline"
+  },
+  {
+   "knob": "clue_style",
+   "from": "mixed",
+   "to": "direct"
+  },
+  {
+   "knob": "version",
+   "from": 3,
+   "to": 4
+  }
+ ],
+ "proposed": [
+  {
+   "knob": "answer_obscurity.prominence",
+   "to": "headline",
+   "why": "The sports fan solved zero words because the clues were too obscure, shifting prominence to headline will make sports answers more recognizable."
+  },
+  {
+   "knob": "clue_style",
+   "to": "direct",
+   "why": "Using direct clues will help the sports fan cross the floor threshold of 5-6 solved words without affecting the other already successful fans too drastically."
+  }
+ ],
+ "notes": "I left the desk mix and word length alone to keep the puzzle structure stable while focusing purely on clue accessibility for the lagging sports fan."
+}
