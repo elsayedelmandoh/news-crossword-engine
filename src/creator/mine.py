@@ -54,13 +54,39 @@ Rules for every answer:
   a competition, a title, an object, a role, an action. Avoid personal surnames, first names,
   initials and niche institutional terms unless the person or body is the whole story;
 - prefer 4 to 7 letters, and mix short and long answers, because the grid has to interlock them;
+- give real words a person could say out loud and spell: no abbreviations, no acronyms, no
+  fragments of a longer name, no transliterations, no invented spellings;
 - the fact must be one sentence that could be turned into a clue on its own;
 - the answer must come from the news event itself, never from the author's biography, the
   publication's name, a section label, or a page description.
 Give {count} candidates, most cluable first."""
 
 
+MINE_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "candidates": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {
+                    "answer": {"type": "STRING"},
+                    "desk": {"type": "STRING"},
+                    "fact": {"type": "STRING"},
+                    "prominence": {"type": "STRING"},
+                    "source_index": {"type": "INTEGER"},
+                },
+                "required": ["answer", "desk", "fact"],
+            },
+        }
+    },
+    "required": ["candidates"],
+}
+
 ABSTRACT = ("TION", "SION", "MENT", "ANCE", "ENCE", "ITY", "NESS", "ISM", "SHIP")
+
+
+VOWELS = set("AEIOUY")
 
 
 def _valid(word, max_len):
@@ -69,7 +95,15 @@ def _valid(word, max_len):
     if word in STOP or word in GENERIC:
         return False
     # Abstract nouns make bad crossword answers: hard to clue cleanly and hard to guess.
-    return not word.endswith(ABSTRACT)
+    if word.endswith(ABSTRACT):
+        return False
+    # Abbreviations and transliterated fragments are unsolvable for a reader.
+    vowels = sum(1 for letter in word if letter in VOWELS)
+    if vowels == 0 or vowels / len(word) < 0.25:
+        return False
+    if not re.search(r"[AEIOU]", word):
+        return False
+    return True
 
 
 def candidates(corpus, policy, per_desk=24, target=30):
@@ -96,7 +130,7 @@ def candidates(corpus, policy, per_desk=24, target=30):
             reply = {"candidates": reply}
         for item in reply.get("candidates", []):
             word = re.sub(r"[^A-Za-z]", "", str(item.get("answer", ""))).upper()
-            if not _valid(word, max_len) or word in seen:
+            if not _valid(word, max_len) or word in seen or not _appears(corpus, word):
                 continue
             source = _source(corpus, desk, item.get("source_index"))
             if source is None:
@@ -132,7 +166,7 @@ def candidates(corpus, policy, per_desk=24, target=30):
                 reply = {"candidates": reply}
             for item in reply.get("candidates", []):
                 word = re.sub(r"[^A-Za-z]", "", str(item.get("answer", ""))).upper()
-                if not _valid(word, max_len) or word in have:
+                if not _valid(word, max_len) or word in have or not _appears(corpus, word):
                     continue
                 source = _source(corpus, desk, item.get("source_index"))
                 if source is None:
@@ -175,6 +209,24 @@ def candidates(corpus, policy, per_desk=24, target=30):
     else:
         out.sort(key=lambda c: (not c["in_headline"], c["df"]))
     return out
+
+
+def _appears(corpus, word):
+    """The answer has to occur in the day's material as a whole word, not as a fragment.
+
+    Without this the model ships things like TDIUM out of STADIUM: it passes every shape
+    check but nobody can solve it.
+    """
+    pattern = re.compile(rf"(?<![A-Z]){re.escape(word)}(?![A-Z])")
+    for desk in ("sports", "entertainment", "current_affairs"):
+        for article in corpus["articles"].get(desk, []):
+            text = ((article.get("title") or "") + " " + (article.get("body") or "")).upper()
+            if pattern.search(text):
+                return True
+        for event in corpus["events"].get(desk, []):
+            if pattern.search(event["text"].upper()):
+                return True
+    return False
 
 
 def _in_headline(corpus, word):
@@ -237,20 +289,25 @@ Rules for every answer:
 - prefer a word a general reader would recognise: a team, a place, a competition, a title, an object,
   a role, an action. Avoid personal surnames, first names, initials and niche institutional terms;
 - prefer 4 to 7 letters, and mix short and long answers, because the grid has to interlock them;
+- give real words a person could say out loud and spell: no abbreviations, no acronyms, no
+  fragments of a longer name, no transliterations, no invented spellings;
 - the fact must be one sentence that could be turned into a clue on its own;
 - the answer must come from the news event itself, never from the author's biography, the
   publication's name, a section label, or a page description.
 Give {count} candidates across the three desks, spread roughly evenly, most cluable first."""
 
 
-def candidates_single(corpus, policy, count=24):
+def candidates_single(corpus, policy, count=32, more=False, taken=None):
     """One model call for the whole day: cheaper on quota than one call per desk."""
     max_len = policy.get("max_word_length", 9)
     rank = {"headline": 0, "standfirst": 1, "body": 2}
     wanted = policy.get("answer_obscurity", {}).get("prominence", "standfirst")
     out, seen = [], set()
     try:
-        reply = llm.generate(_one_prompt(corpus, count), purpose="mine:day")
+        prompt = _one_prompt(corpus, count)
+        if more:
+            prompt += "\n\nThese are already taken, give different ones: " + ", ".join(sorted(taken or []))
+        reply = llm.generate(prompt, purpose="mine:day:more" if more else "mine:day", schema=MINE_SCHEMA)
     except llm.LLMError as error:
         print(f"  mine day: {error}")
         return []
@@ -261,7 +318,7 @@ def candidates_single(corpus, policy, count=24):
         desk = str(item.get("desk", "")).strip()
         if desk not in ("sports", "entertainment", "current_affairs"):
             continue
-        if not _valid(word, max_len) or word in seen:
+        if not _valid(word, max_len) or word in seen or not _appears(corpus, word):
             continue
         source = _source(corpus, desk, item.get("source_index"))
         if source is None:

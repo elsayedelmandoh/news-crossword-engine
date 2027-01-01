@@ -113,52 +113,67 @@ def _place(grid, word, direction, row, col):
     return new, tuple(cells)
 
 
-def _candidates(grid, placements, pool, used, policy, rng, limit):
-    """Placements for the next word, scored and capped."""
+def _candidates(grid, placements, pool, used, policy, rng, limit, deadline=None):
+    """Placements for the next word, scored and capped.
+
+    The scan is the expensive part of the search, so it is indexed by letter: for each
+    filled cell we only look at the words that carry that letter in a matching position,
+    and the deadline is checked here rather than once per DFS node.
+    """
+    import time
+
     out = []
     desk_quota = policy.get("desk_mix", {})
     counts = {}
     for placed in placements:
         counts[placed["topic"]] = counts.get(placed["topic"], 0) + 1
+    index = {}
     for entry in pool:
-        word = entry["word"]
-        if word in used:
+        if entry["word"] in used:
             continue
-        for placed in placements:
-            for (cr, cc) in placed["cells"]:
-                letter = grid[cr][cc]
+        for position, letter in enumerate(entry["word"]):
+            index.setdefault(letter, []).append((entry, position))
+    checked = 0
+    for placed in placements:
+        for (cr, cc) in placed["cells"]:
+            letter = grid[cr][cc]
+            for entry, position in index.get(letter, ()):
+                word = entry["word"]
+                if word in used:
+                    continue
+                lo, hi = desk_quota.get(entry["topic"], [0, 8])
+                # Desk balance is a constraint, not a preference: a persona can only
+                # solve words from the desk it actually reads in full.
+                if counts.get(entry["topic"], 0) >= hi:
+                    continue
                 for direction in (ACROSS, DOWN):
                     if direction == placed["dir"]:
                         continue
-                    for i, ch in enumerate(word):
-                        if ch != letter:
-                            continue
-                        row, col = (cr, cc - i) if direction == ACROSS else (cr - i, cc)
-                        if not _fits(grid, word, direction, row, col):
-                            continue
-                        new_grid, cells = _place(grid, word, direction, row, col)
-                        crossings = sum(1 for r, c in cells if grid[r][c] != "#")
-                        placement = {
-                            "word": word,
-                            "dir": direction,
-                            "row": row + 1,
-                            "col": col + 1,
-                            "cells": cells,
-                            "topic": entry["topic"],
-                            "fact": entry.get("fact", ""),
-                            "source": entry.get("source") or {},
-                        }
-                        trial = placements + [placement]
-                        if not placements_ok(new_grid, trial):
-                            continue
-                        lo, hi = desk_quota.get(entry["topic"], [0, 8])
-                        # Desk balance is a constraint, not a preference: a persona can only
-                        # solve words from the desk it actually reads in full.
-                        if counts.get(entry["topic"], 0) >= hi:
-                            continue
-                        balance = 40.0 if counts.get(entry["topic"], 0) < lo else 0.0
-                        score = crossings * 6 + balance + rng.random() * 4 - abs(len(word) - 5) * 0.2
-                        out.append((score, new_grid, trial, word))
+                    row, col = (cr, cc - position) if direction == ACROSS else (cr - position, cc)
+                    checked += 1
+                    if deadline is not None and checked % 400 == 0 and time.time() > deadline:
+                        out.sort(key=lambda item: item[0], reverse=True)
+                        return out[:limit]
+                    if not _fits(grid, word, direction, row, col):
+                        continue
+                    new_grid, cells = _place(grid, word, direction, row, col)
+                    crossings = sum(1 for r, c in cells if grid[r][c] != "#")
+                    placement = {
+                        "word": word,
+                        "dir": direction,
+                        "row": row + 1,
+                        "col": col + 1,
+                        "cells": cells,
+                        "topic": entry["topic"],
+                        "fact": entry.get("fact", ""),
+                        "source": entry.get("source") or {},
+                    }
+                    trial = placements + [placement]
+                    if not placements_ok(new_grid, trial):
+                        continue
+                    balance = 40.0 if counts.get(entry["topic"], 0) < lo else 0.0
+                    score = crossings * 6 + balance + rng.random() * 4 - abs(len(word) - 5) * 0.2
+                    out.append((score, new_grid, trial, word))
     out.sort(key=lambda item: item[0], reverse=True)
     return out[:limit]
 
@@ -230,7 +245,7 @@ def _dfs(grid, placements, pool, used, policy, rng, nodes, node_budget, branch, 
     nodes[0] += 1
     if nodes[0] > node_budget:
         return None
-    if deadline is not None and nodes[0] % 500 == 0:
+    if deadline is not None and nodes[0] % 20 == 0:
         import time
 
         if time.time() > deadline:
@@ -244,7 +259,7 @@ def _dfs(grid, placements, pool, used, policy, rng, nodes, node_budget, branch, 
             if counts.get(desk, 0) < pair[0] or counts.get(desk, 0) > pair[1]:
                 return None
         return (grid, placements) if placements_ok(grid, placements) else None
-    for score, new_grid, trial, word in _candidates(grid, placements, pool, used, policy, rng, branch):
+    for score, new_grid, trial, word in _candidates(grid, placements, pool, used, policy, rng, branch, deadline):
         found = _dfs(new_grid, trial, pool, used | {word}, policy, rng, nodes, node_budget, branch, deadline)
         if found:
             return found
