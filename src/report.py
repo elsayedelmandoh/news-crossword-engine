@@ -1,0 +1,111 @@
+"""Fill the one-pager from the real artifacts, so the numbers in it are never typed by hand."""
+
+from __future__ import annotations
+
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PERSONAS = ("sports_fan", "entertainment_fan", "current_affairs_fan")
+
+
+def _load(path):
+    with open(os.path.join(ROOT, path), encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def _table(rows, header):
+    lines = ["| " + " | ".join(header) + " |", "| " + " | ".join("---" for _ in header) + " |"]
+    for row in rows:
+        lines.append("| " + " | ".join(str(cell) for cell in row) + " |")
+    return "\n".join(lines)
+
+
+def learned_section():
+    log = _load("runs/improvement_log.json")
+    rows = []
+    for entry in log["rounds"]:
+        solved = entry["solved"]
+        changes = "; ".join(f"{c['knob']} -> {c['to']}" for c in entry["changes"] if c["knob"] != "version") or "none"
+        rows.append(
+            [
+                entry["round"],
+                entry["news_date"],
+                solved.get("sports_fan"),
+                solved.get("entertainment_fan"),
+                solved.get("current_affairs_fan"),
+                changes,
+            ]
+        )
+    table = _table(rows, ["Round", "News date", "Sports", "Entertainment", "Current affairs", "Changed"])
+    notes = []
+    for entry in log["rounds"]:
+        if entry.get("notes"):
+            notes.append(f"- Round {entry['round']}: {entry['notes']}")
+    return table + "\n\n" + ("\n".join(notes) if notes else "")
+
+
+def improvement_section():
+    path = os.path.join(ROOT, "puzzles", "summary.json")
+    if not os.path.exists(path):
+        return ""
+    summary = _load("puzzles/summary.json")
+    rows = []
+    for side in ("final", "control"):
+        for item in summary.get(side, []):
+            solved = item["solved"]
+            rows.append(
+                [
+                    side,
+                    item["news_date"],
+                    solved.get("sports_fan"),
+                    solved.get("entertainment_fan"),
+                    solved.get("current_affairs_fan"),
+                ]
+            )
+    if not rows:
+        return ""
+    table = _table(rows, ["Run", "News date", "Sports", "Entertainment", "Current affairs"])
+    final = [item["solved"] for item in summary.get("final", [])]
+    control = [item["solved"] for item in summary.get("control", [])]
+
+    def mean(rows_):
+        values = [v for row in rows_ for v in row.values()]
+        return sum(values) / len(values) if values else 0.0
+
+    verdict = ""
+    if final and control:
+        verdict = (
+            f"\n\nMean solves per persona per puzzle: final policy {mean(final):.2f}, "
+            f"round-one policy {mean(control):.2f}."
+        )
+    return table + verdict
+
+
+BEGIN, END = "<!-- BEGIN:generated -->", "<!-- END:generated -->"
+
+
+def fill(path="docs/SUBMISSION.md"):
+    """Replace the generated block, so running this twice is safe."""
+    full = os.path.join(ROOT, path)
+    with open(full, encoding="utf-8") as handle:
+        text = handle.read()
+    learned = learned_section()
+    improvement = improvement_section()
+    block = f"{BEGIN}\n\n## What the creator learned\n\n{learned}\n\n## Did it improve?\n\n{improvement or '(final run not done yet)'}\n\n{END}"
+    if BEGIN in text and END in text:
+        head, rest = text.split(BEGIN, 1)
+        _, tail = rest.split(END, 1)
+        text = head + block + tail
+    else:
+        text = text.replace("## What the creator learned", block + "\n\n## What the creator learned (old)", 1)
+    with open(full, "w", encoding="utf-8") as handle:
+        handle.write(text)
+    return learned, improvement
+
+
+if __name__ == "__main__":
+    learned, improvement = fill()
+    print(learned)
+    print()
+    print(improvement or "(no final run yet)")
