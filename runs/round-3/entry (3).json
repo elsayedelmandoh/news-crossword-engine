@@ -1,0 +1,38 @@
+{
+ "round": 3,
+ "news_date": "2026-12-28",
+ "solved": {
+  "sports_fan": 1,
+  "entertainment_fan": 1,
+  "current_affairs_fan": 2
+ },
+ "target": [
+  5,
+  6
+ ],
+ "changes": [
+  {
+   "knob": "clue_style",
+   "from": "mixed",
+   "to": "direct"
+  },
+  {
+   "knob": "version",
+   "from": 3,
+   "to": 4
+  }
+ ],
+ "proposed": [
+  {
+   "knob": "clue_style",
+   "to": "direct",
+   "why": "The current mixed and oblique clues proved far too difficult, resulting in a severe under-solve rate across all personas."
+  },
+  {
+   "knob": "answer_obscurity.prominence",
+   "to": "headline",
+   "why": "Maintaining headline prominence ensures answers are easier to recognize for all personas, raising the solved counts toward the 5-6 target."
+  }
+ ],
+ "notes": "I left the desk mix and crossing density alone to keep the grid structure stable while we fix the overly obscure clue difficulty."
+}
