@@ -30,13 +30,28 @@ Two agents and a loop. A creator turns one day of news into a 9x9 crossword with
 
 | Round | News date | Sports | Entertainment | Current affairs | Changed |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-26 | 8 | 8 | 8 | crossing_density -> medium; max_word_length -> 7 |
+| 1 | 2026-12-26 | 0 | 6 | 6 | answer_obscurity.prominence -> headline; clue_style -> direct |
+| 2 | 2026-12-27 | 2 | 5 | 5 | answer_obscurity.min_articles -> 2; clue_style -> mixed |
+| 3 | 2026-12-28 | 1 | 1 | 2 | clue_style -> direct |
+| 4 | 2026-12-29 | 3 | 3 | 3 | answer_obscurity.min_articles -> 1; clue_style -> mixed |
+| 5 | 2026-12-30 | 1 | 1 | 4 | answer_obscurity.min_articles -> 2; clue_style -> direct |
 
-- Round 1: Left clue_style as oblique and answer_obscurity prominence as body because they are already set to the hardest available settings.
+- Round 1: I deliberately left the desk mix alone to keep the balanced distribution across topics.
+- Round 2: I kept the desk mix balanced while adjusting clue style and article requirements to boost overall solve rates for the sports fan.
+- Round 3: I left the desk mix and crossing density alone to keep the grid structure stable while we fix the overly obscure clue difficulty.
+- Round 4: I left max_word_length untouched at 9 as the grid size and constraints are appropriate for the current puzzle structure.
+- Round 5: Left crossing density alone as the grid layout was functionally sound despite the low solver counts.
 
 ## Did it improve?
 
-(final run not done yet)
+| Run | News date | Sports | Entertainment | Current affairs |
+| --- | --- | --- | --- | --- |
+| final | 2026-12-31 | 0 | 1 | 1 |
+| final | 2027-01-01 | 1 | 1 | 7 |
+| control | 2026-12-31 | 4 | 5 | 5 |
+| control | 2027-01-01 | 0 | 3 | 7 |
+
+Mean solves per persona per puzzle: final policy 1.83, round-one policy 4.00.
 
 <!-- END:generated -->
 
