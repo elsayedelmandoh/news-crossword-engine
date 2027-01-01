@@ -1,0 +1,42 @@
+{
+ "final": [
+  {
+   "puzzle": "puzzles/final-1.json",
+   "news_date": "2026-12-31",
+   "solved": {
+    "sports_fan": 0,
+    "entertainment_fan": 1,
+    "current_affairs_fan": 1
+   }
+  },
+  {
+   "puzzle": "puzzles/final-2.json",
+   "news_date": "2027-01-01",
+   "solved": {
+    "sports_fan": 1,
+    "entertainment_fan": 1,
+    "current_affairs_fan": 7
+   }
+  }
+ ],
+ "control": [
+  {
+   "puzzle": "runs/control/control-1.json",
+   "news_date": "2026-12-31",
+   "solved": {
+    "sports_fan": 4,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 5
+   }
+  },
+  {
+   "puzzle": "runs/control/control-2.json",
+   "news_date": "2027-01-01",
+   "solved": {
+    "sports_fan": 0,
+    "entertainment_fan": 3,
+    "current_affairs_fan": 7
+   }
+  }
+ ]
+}
