@@ -118,10 +118,12 @@ These tables are written by `python -m src.report` from the run artifacts, never
 | --- | --- | --- | --- | --- |
 | final | 2026-12-31 | 0 | 1 | 1 |
 | final | 2027-01-01 | 1 | 1 | 7 |
+| final | 2027-01-02 | 2 | 2 | 5 |
 | control | 2026-12-31 | 4 | 5 | 5 |
 | control | 2027-01-01 | 0 | 3 | 7 |
+| control | 2027-01-02 | 2 | 6 | 5 |
 
-Mean solves per persona per puzzle: final policy 1.83, round-one policy 4.00. The final policy is the easier of the two on paper (headline answers, direct clues), against the round-one policy (body answers, oblique clues), so this gap is not the loop having turned the dial the wrong way: it is 2 days of sample, where one grid can swing a persona by three or four words, and a player model that sometimes answers nothing even when the clue's answer is in the paragraph it was given. A wider final arm and a stronger player would settle it.
+Mean solves per persona per puzzle: final policy 2.22, round-one policy 4.11. The final policy is the easier of the two on paper (headline answers, direct clues), against the round-one policy (body answers, oblique clues), so this gap is not the loop having turned the dial the wrong way: it is 3 days of sample, where one grid can swing a persona by three or four words, and a player model that sometimes answers nothing even when the clue's answer is in the paragraph it was given. A wider final arm and a stronger player would settle it.
 
 <!-- END:generated -->
 
