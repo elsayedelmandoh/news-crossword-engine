@@ -17,25 +17,14 @@
     "entertainment_fan": 1,
     "current_affairs_fan": 7
    }
-  }
- ],
- "control": [
-  {
-   "puzzle": "runs/control/control-1.json",
-   "news_date": "2026-12-31",
-   "solved": {
-    "sports_fan": 4,
-    "entertainment_fan": 5,
-    "current_affairs_fan": 5
-   }
   },
   {
-   "puzzle": "runs/control/control-2.json",
-   "news_date": "2027-01-01",
+   "puzzle": "puzzles/final-3.json",
+   "news_date": "2027-01-02",
    "solved": {
-    "sports_fan": 0,
-    "entertainment_fan": 3,
-    "current_affairs_fan": 7
+    "sports_fan": 2,
+    "entertainment_fan": 2,
+    "current_affairs_fan": 5
    }
   }
  ],
@@ -90,5 +79,34 @@
    "crossing_density": "high",
    "persona_floor": 2
   }
- }
+ },
+ "control": [
+  {
+   "puzzle": "runs/control/control-1.json",
+   "news_date": "2026-12-31",
+   "solved": {
+    "sports_fan": 4,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 5
+   }
+  },
+  {
+   "puzzle": "runs/control/control-2.json",
+   "news_date": "2027-01-01",
+   "solved": {
+    "sports_fan": 0,
+    "entertainment_fan": 3,
+    "current_affairs_fan": 7
+   }
+  },
+  {
+   "puzzle": "runs/control/control-3.json",
+   "news_date": "2027-01-02",
+   "solved": {
+    "sports_fan": 2,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   }
+  }
+ ]
 }
