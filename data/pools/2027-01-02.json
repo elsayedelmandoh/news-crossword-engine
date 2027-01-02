@@ -1,0 +1,561 @@
+[
+ {
+  "word": "CLEMSON",
+  "topic": "sports",
+  "fact": "Clemson prepares to face a tough challenge in the upcoming postseason matchups.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Notre Dame dominated Iowa. So why did its CFP survival feel like a warning?",
+   "url": "https://www.usatoday.com/story/sports/ncaaf/2027/01/01/notre-dame-football-cotton-bowl-iowa-cfp-flaws-playoff/93450826007/",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "RECOVERY",
+  "topic": "sports",
+  "fact": "Recovery efforts continue for athletes sidelined by major knee injuries.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "South Carolina football's mass exodus raises bigger questions",
+   "url": "https://sports.yahoo.com/college-football/articles/south-carolina-footballs-mass-exodus-003936307.html",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "GEORGIA",
+  "topic": "sports",
+  "fact": "Top-seeded Georgia moves on to CFP Semifinals after 31-15 Peach Bowl Win.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "GAMECOCKS",
+  "topic": "sports",
+  "fact": "The transfer portal hasn't even officially opened, and the Gamecocks are already facing significant roster turnover.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "South Carolina football's mass exodus raises bigger questions",
+   "url": "https://sports.yahoo.com/college-football/articles/south-carolina-footballs-mass-exodus-003936307.html",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "BULLDOGS",
+  "topic": "sports",
+  "fact": "Ethan Barbour recovered a blocked punt in the end zone for No. 1 seed Georgia's first points, Gunner Stockton passed for two touchdowns and the Bulldogs beat No. 8 seed.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "ORANGE",
+  "topic": "sports",
+  "fact": "Georgia advances to face the Rose Bowl winner in the CFP Semifinal at the Capital One Orange Bowl on Jan. 14 in Miami Gardens, Florida.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "SEOUL",
+  "topic": "entertainment",
+  "fact": "The number of moviegoers in South Korea fell below 10 million in December for the first time in five years.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+   "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "THEATERS",
+  "topic": "entertainment",
+  "fact": "According to the Korean Film Council's integrated ticketing system, theaters drew around 9.6 million moviegoers last month.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+   "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "TEHRAN",
+  "topic": "current_affairs",
+  "fact": "Iranian state television has said the country's armed forces began launching missiles towards Israel.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "JERUSALEM",
+  "topic": "current_affairs",
+  "fact": "Explosions were heard in Jerusalem and Tel Aviv on Saturday.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "BAGHDAD",
+  "topic": "current_affairs",
+  "fact": "Iraq's Popular Mobilization Forces report multiple deaths and injuries from strikes at four locations, including the headquarters in Baghdad's Green Zone.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "The United States and Israel resume aerial offensives against Iran, launching strikes on M",
+   "url": "https://www.timesofisrael.com/liveblog_entry/several-blasts-reportedly-heard-in-irans-mashhad-reason-for-explosions-unknown/",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "MASHHAD",
+  "topic": "current_affairs",
+  "fact": "The strike on Mashhad targeted a high-ranking official in a building reportedly housing Supreme Leader Mojtaba Khamenei.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "The United States and Israel resume aerial offensives against Iran, launching strikes on M",
+   "url": "https://www.timesofisrael.com/liveblog_entry/several-blasts-reportedly-heard-in-irans-mashhad-reason-for-explosions-unknown/",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "TICKETING",
+  "topic": "entertainment",
+  "fact": "According to the Korean Film Council's integrated ticketing system, theaters drew around 9.6 million moviegoers last month.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+   "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "AVENGERS",
+  "topic": "entertainment",
+  "fact": "Box office hits post-pandemic low in Dec. as Avengers Doomsday falls short.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+   "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "BROADWAY",
+  "topic": "entertainment",
+  "fact": "Broadway Producers Predict Box Office Boom Amid Challenges In 2027.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Broadway Producers Predict Box Office Boom Amid Challenges In 2027",
+   "url": "https://www.forbes.com/sites/marchershberg/2027/01/01/broadway-producers-predict-box-office-boom-amid-challenges-in-2027/",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "DOWNEY",
+  "topic": "entertainment",
+  "fact": "Robert Downey Jr starrer creates history at Indian box office.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "'Avengers: Doomsday': Robert Downey Jr starrer creates history at Indian box office; becomes first Hollyw",
+   "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-robert-downey-jr-starrer-creates-history-at-indian-box-office-becomes-first-hollywood-film-to-cross-rs-600-crore-mark/articleshow/137236952.cms",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "EPIC",
+  "topic": "entertainment",
+  "fact": "MCU Epic Becomes Highest Grossing Hollywood Film In India.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Avengers: Doomsday Box Office Collection: MCU Epic Becomes Highest Grossing Hollywood Film In India",
+   "url": "https://www.ndtvprofit.com/entertainment/cinema-hollywood-movie-avengers-doomsday-box-office-collection-day-16-highest-grossing-hollywood-film-in-india-friday-earnings-marvel-mcu-12540618",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "BOOM",
+  "topic": "entertainment",
+  "fact": "Broadway Producers Predict Box Office Boom Amid Challenges In 2027.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Broadway Producers Predict Box Office Boom Amid Challenges In 2027",
+   "url": "https://www.forbes.com/sites/marchershberg/2027/01/01/broadway-producers-predict-box-office-boom-amid-challenges-in-2027/",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "PLAYOFF",
+  "topic": "sports",
+  "fact": "The quarterfinals continue Saturday, Jan. 2 for the College Football Playoff.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "College Football Playoff bracket, schedule, scores, rankings",
+   "url": "https://www.ncaa.com/news/football/article/2027-01-01/college-football-playoff-bracket-schedule-scores-rankings",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "DECEMBER",
+  "topic": "entertainment",
+  "fact": "Box office hits post-pandemic low in December as major releases fall short of expectations.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+   "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "MARIVAN",
+  "topic": "current_affairs",
+  "fact": "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "URMIA",
+  "topic": "current_affairs",
+  "fact": "An airstrike destroys Urmia Lake Bridge, the largest and longest bridge in Iran.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "WAKE",
+  "topic": "sports",
+  "fact": "Georgia advances to face the Rose Bowl winner No. 4 Seed Wake Forest or No. 5 Seed Texas in the CFP Semifinal.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "TEXAS",
+  "topic": "sports",
+  "fact": "Georgia advances to face the Rose Bowl winner in the CFP Semifinal against either Wake Forest or Texas.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "MIAMI",
+  "topic": "sports",
+  "fact": "Georgia advances to face the winner in the CFP Semifinal at the Capital One Orange Bowl in Miami Gardens, Florida.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "ATLANTA",
+  "topic": "sports",
+  "fact": "Top-seeded Georgia moved on to the CFP Semifinals after securing a dominant victory in Atlanta.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "ROSE",
+  "topic": "sports",
+  "fact": "Georgia advances to face the Rose Bowl winner in the CFP Semifinal at the Capital One Orange Bowl.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "KOREA",
+  "topic": "entertainment",
+  "fact": "The number of moviegoers in South Korea fell below 10 million in December for the first time in five years.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+   "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "COUNCIL",
+  "topic": "entertainment",
+  "fact": "According to the Korean Film Council's integrated ticketing system, theaters drew around 9.6 million moviegoers last month.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+   "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "QAZVIN",
+  "topic": "current_affairs",
+  "fact": "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "ILAM",
+  "topic": "current_affairs",
+  "fact": "Strikes hit multiple cities across Iran including Ilam, Qazvin, and Tehran.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "OMAN",
+  "topic": "current_affairs",
+  "fact": "Iran says it will target any oil tanker that docks in the Persian Gulf or the Gulf of Oman.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "PERSIAN",
+  "topic": "current_affairs",
+  "fact": "Threats were issued against vessels operating within the Persian Gulf and the Gulf of Oman.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "TANKER",
+  "topic": "current_affairs",
+  "fact": "Warnings were issued that any oil tanker docking in regional waters could become a target.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "BRIDGE",
+  "topic": "current_affairs",
+  "fact": "An airstrike completely destroys the Urmia Lake Bridge in Iran.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "DONALD",
+  "topic": "current_affairs",
+  "fact": "United States President Donald Trump announced the start of the new military operation.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "PORTAL",
+  "topic": "sports",
+  "fact": "The transfer portal has not even officially opened yet, but teams are already facing significant turnover.",
+  "prominence": "body",
+  "prominence_rank": 2,
+  "source": {
+   "title": "South Carolina football's mass exodus raises bigger questions",
+   "url": "https://sports.yahoo.com/college-football/articles/south-carolina-footballs-mass-exodus-003936307.html",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": false
+ },
+ {
+  "word": "PEACH",
+  "topic": "sports",
+  "fact": "Georgia moves on to CFP Semifinals after a 31-15 Peach Bowl Win.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+   "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "UTAH",
+  "topic": "sports",
+  "fact": "The first look at the CFP semifinals provides a preview of the upcoming game between Notre Dame and Utah.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
+   "url": "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "IOWA",
+  "topic": "sports",
+  "fact": "Notre Dame dominated Iowa in the matchup that made its CFP survival feel like a warning.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Notre Dame dominated Iowa. So why did its CFP survival feel like a warning?",
+   "url": "https://www.usatoday.com/story/sports/ncaaf/2027/01/01/notre-dame-football-cotton-bowl-iowa-cfp-flaws-playoff/93450826007/",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "KING",
+  "topic": "entertainment",
+  "fact": "Shah Rukh Khan's film is inching towards Rs 500 Crore worldwide at the box office.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "King Box Office Collection Day 9: Shah Rukh Khan's Film Inches Towards Rs 500 Crore Worldwide",
+   "url": "https://www.ndtv.com/entertainment/king-box-office-collection-day-9-shah-rukh-khans-film-inches-towards-rs-500-crore-worldwide-12540646",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "INDIA",
+  "topic": "entertainment",
+  "fact": "The MCU epic becomes the highest-grossing Hollywood film in India.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "Avengers: Doomsday Box Office Collection: MCU Epic Becomes Highest Grossing Hollywood Film In India",
+   "url": "https://www.ndtvprofit.com/entertainment/cinema-hollywood-movie-avengers-doomsday-box-office-collection-day-16-highest-grossing-hollywood-film-in-india-friday-earnings-marvel-mcu-12540618",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ },
+ {
+  "word": "FILM",
+  "topic": "entertainment",
+  "fact": "Shah Rukh Khan's film moves closer to the 500 crore milestone globally.",
+  "prominence": "headline",
+  "prominence_rank": 0,
+  "source": {
+   "title": "King Box Office Collection Day 9: Shah Rukh Khan's Film Inches Towards Rs 500 Crore Worldwide",
+   "url": "https://www.ndtv.com/entertainment/king-box-office-collection-day-9-shah-rukh-khans-film-inches-towards-rs-500-crore-worldwide-12540646",
+   "published_date": "2027-01-02"
+  },
+  "in_headline": true
+ }
+]
