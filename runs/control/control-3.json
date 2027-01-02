@@ -1,0 +1,329 @@
+{
+ "puzzle_id": "control-3",
+ "news_date": "2027-01-02",
+ "desk_fallback": null,
+ "grid": [
+  "T#K#####I",
+  "EPIC####O",
+  "H#N#P###W",
+  "R#GEORGIA",
+  "A###R##N#",
+  "N###T##D#",
+  "###QAZVIN",
+  "####L##A#",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "TEHRAN",
+   "clue": "Middle Eastern capital launching retaliatory projectiles toward a regional rival",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Iran fires missiles after new joint US-Israeli attack",
+    "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "KING",
+   "clue": "Monarchical title for the Bollywood blockbuster closing in on five hundred crore worldwide",
+   "topic": "entertainment",
+   "source": {
+    "title": "King Box Office Collection Day 9: Shah Rukh Khan's Film Inches Towards Rs 500 Crore Worldwide",
+    "url": "https://www.ndtv.com/entertainment/king-box-office-collection-day-9-shah-rukh-khans-film-inches-towards-rs-500-crore-worldwide-12540646",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "IOWA",
+   "clue": "Midwestern state whose football squad suffered a dominant postseason defeat to Notre Dame",
+   "topic": "sports",
+   "source": {
+    "title": "Notre Dame dominated Iowa. So why did its CFP survival feel like a warning?",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/2027/01/01/notre-dame-football-cotton-bowl-iowa-cfp-flaws-playoff/93450826007/",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "EPIC",
+   "clue": "Superhero blockbuster that just became the highest grossing Hollywood film in India",
+   "topic": "entertainment",
+   "source": {
+    "title": "Avengers: Doomsday Box Office Collection: MCU Epic Becomes Highest Grossing Hollywood Film In India",
+    "url": "https://www.ndtvprofit.com/entertainment/cinema-hollywood-movie-avengers-doomsday-box-office-collection-day-16-highest-grossing-hollywood-film-in-india-friday-earnings-marvel-mcu-12540618",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "PORTAL",
+   "clue": "collegiate roster departures surge before the official transfer window even swings open",
+   "topic": "sports",
+   "source": {
+    "title": "South Carolina football's mass exodus raises bigger questions",
+    "url": "https://sports.yahoo.com/college-football/articles/south-carolina-footballs-mass-exodus-003936307.html",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "GEORGIA",
+   "clue": "top-seeded SEC powerhouse advances to the playoff semifinals following a dominant peach bowl victory",
+   "topic": "sports",
+   "source": {
+    "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+    "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "INDIA",
+   "clue": "latest superhero ensemble shatters regional box office records to dominate the subcontinent",
+   "topic": "entertainment",
+   "source": {
+    "title": "Avengers: Doomsday Box Office Collection: MCU Epic Becomes Highest Grossing Hollywood Film In India",
+    "url": "https://www.ndtvprofit.com/entertainment/cinema-hollywood-movie-avengers-doomsday-box-office-collection-day-16-highest-grossing-hollywood-film-in-india-friday-earnings-marvel-mcu-12540618",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "QAZVIN",
+   "clue": "middle eastern provincial target struck during renewed joint military aerial offensives",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+    "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+    "published_date": "2027-01-02"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "RANI"
+    },
+    {
+     "word": "3D",
+     "guess": "IOWA"
+    },
+    {
+     "word": "4A",
+     "guess": "THOR"
+    },
+    {
+     "word": "7D",
+     "guess": "MARVE"
+    },
+    {
+     "word": "1D",
+     "guess": "TEHRAN"
+    },
+    {
+     "word": "5D",
+     "guess": "ROSTER"
+    },
+    {
+     "word": "8A",
+     "guess": "HODEID"
+    },
+    {
+     "word": "6A",
+     "guess": "ALABAMA"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "RANI"
+    },
+    {
+     "word": "3D",
+     "guess": "IOWA"
+    },
+    {
+     "word": "4A",
+     "guess": "THOR"
+    },
+    {
+     "word": "7D",
+     "guess": "MARVE"
+    },
+    {
+     "word": "1D",
+     "guess": "TEHRAN"
+    },
+    {
+     "word": "5D",
+     "guess": "ROSTER"
+    },
+    {
+     "word": "8A",
+     "guess": "ALEPPO"
+    },
+    {
+     "word": "6A",
+     "guess": "ALABAMA"
+    },
+    {
+     "word": "4A",
+     "guess": "EPIC"
+    },
+    {
+     "word": "6A",
+     "guess": "ALABAMA"
+    },
+    {
+     "word": "2D",
+     "guess": "KING"
+    },
+    {
+     "word": "7D",
+     "guess": "TITAN"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "PROVIN"
+    },
+    {
+     "word": "6A",
+     "guess": "GEORGIA"
+    },
+    {
+     "word": "7D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "5D",
+     "guess": "ROSTER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "RANI"
+    },
+    {
+     "word": "3D",
+     "guess": "IOWA"
+    },
+    {
+     "word": "4A",
+     "guess": "THOR"
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "TEHRAN"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "ALEPPO"
+    },
+    {
+     "word": "6A",
+     "guess": "ALABAMA"
+    },
+    {
+     "word": "4A",
+     "guess": "EPIC"
+    },
+    {
+     "word": "6A",
+     "guess": "ALABAMA"
+    },
+    {
+     "word": "2D",
+     "guess": "KING"
+    },
+    {
+     "word": "7D",
+     "guess": "MARVE"
+    },
+    {
+     "word": "5D",
+     "guess": "ROSTER"
+    },
+    {
+     "word": "8A",
+     "guess": "TARGET"
+    },
+    {
+     "word": "6A",
+     "guess": "GEORGIA"
+    },
+    {
+     "word": "7D",
+     "guess": "INDIE"
+    },
+    {
+     "word": "5D",
+     "guess": "ROSTER"
+    },
+    {
+     "word": "8A",
+     "guess": "TEHRAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
