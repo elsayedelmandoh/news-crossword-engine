@@ -1,0 +1,257 @@
+{
+ "puzzle_id": "final-3",
+ "news_date": "2027-01-02",
+ "desk_fallback": null,
+ "grid": [
+  "###P#####",
+  "#BROADWAY",
+  "###R#####",
+  "#D#TEHRAN",
+  "IOWA#####",
+  "#N#L#R###",
+  "#A###OMAN",
+  "#L###S###",
+  "#DOWNEY##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "PORTAL",
+   "clue": "College athletic rosters face early turnover before the official transfer window opens",
+   "topic": "sports",
+   "source": {
+    "title": "South Carolina football's mass exodus raises bigger questions",
+    "url": "https://sports.yahoo.com/college-football/articles/south-carolina-footballs-mass-exodus-003936307.html",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "answer": "BROADWAY",
+   "clue": "Theatrical district producers forecast higher ticket sales despite upcoming industry hurdles",
+   "topic": "entertainment",
+   "source": {
+    "title": "Broadway Producers Predict Box Office Boom Amid Challenges In 2027",
+    "url": "https://www.forbes.com/sites/marchershberg/2027/01/01/broadway-producers-predict-box-office-boom-amid-challenges-in-2027/",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "answer": "DONALD",
+   "clue": "The American leader announced a fresh military campaign following recent Middle Eastern strikes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Iran fires missiles after new joint US-Israeli attack",
+    "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "TEHRAN",
+   "clue": "State television confirmed retaliatory missile launches directed toward Israel by regional armed forces",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Iran fires missiles after new joint US-Israeli attack",
+    "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "IOWA",
+   "clue": "College football playoff survival felt like a warning after a dominant victory over this state",
+   "topic": "sports",
+   "source": {
+    "title": "Notre Dame dominated Iowa. So why did its CFP survival feel like a warning?",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/2027/01/01/notre-dame-football-cotton-bowl-iowa-cfp-flaws-playoff/93450826007/",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "answer": "ROSE",
+   "clue": "Georgia advances to face the victors of this iconic New Year holiday game",
+   "topic": "sports",
+   "source": {
+    "title": "CFP Quarterfinal Recap: Chick-fil-A Peach Bowl",
+    "url": "https://collegefootballplayoff.com/sports/2027/1/2/QF-peach-recap",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "answer": "OMAN",
+   "clue": "Iran threatens to target any oil tanker docking in the Persian Gulf or this adjacent body of water",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
+    "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+    "published_date": "2027-01-02"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "DOWNEY",
+   "clue": "A blockbuster film starring this specific actor recently made history at the Indian box office",
+   "topic": "entertainment",
+   "source": {
+    "title": "'Avengers: Doomsday': Robert Downey Jr starrer creates history at Indian box office; becomes first Hollyw",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-robert-downey-jr-starrer-creates-history-at-indian-box-office-becomes-first-hollywood-film-to-cross-rs-600-crore-mark/articleshow/137236952.cms",
+    "published_date": "2027-01-02"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "IOWA"
+    },
+    {
+     "word": "6D",
+     "guess": "ROSE"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "BOMBER"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "IOWA"
+    },
+    {
+     "word": "6D",
+     "guess": "ROSE"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "ISRAEL"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "IOWA"
+    },
+    {
+     "word": "6D",
+     "guess": "ROSE"
+    },
+    {
+     "word": "7A",
+     "guess": "OMAN"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "BOMBER"
+    },
+    {
+     "word": "4A",
+     "guess": "SYRIAN"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": "BROADWAY"
+    },
+    {
+     "word": "1D",
+     "guess": "ROSTAS"
+    },
+    {
+     "word": "3D",
+     "guess": "DONALD"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "IRANNY"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "DASHER"
+    },
+    {
+     "word": "4A",
+     "guess": "SYRIAN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
